@@ -1,0 +1,252 @@
+database_name,discharge_year_of_data,file_name,data_element_number,data_element_name,starting_column,ending_column,non_zero_number_of_digits_after_decimal_point_for_numeric_data_element,data_element_type,data_element_label
+NIS,2010,Severity,1,HOSPID,1,5,NA,Num,HCUP hospital identification number
+NIS,2010,Severity,2,KEY,6,19,NA,Num,HCUP record identifier
+NIS,2010,Severity,3,APRDRG,20,23,NA,Num,All Patient Refined DRG
+NIS,2010,Severity,4,APRDRG_Risk_Mortality,24,25,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2010,Severity,5,APRDRG_Severity,26,27,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2010,Severity,6,CM_AIDS,28,29,NA,Num,AHRQ comorbidity measure: Acquired immune deficiency syndrome
+NIS,2010,Severity,7,CM_ALCOHOL,30,31,NA,Num,AHRQ comorbidity measure: Alcohol abuse
+NIS,2010,Severity,8,CM_ANEMDEF,32,33,NA,Num,AHRQ comorbidity measure: Deficiency anemias
+NIS,2010,Severity,9,CM_ARTH,34,35,NA,Num,AHRQ comorbidity measure: Rheumatoid arthritis/collagen vascular diseases
+NIS,2010,Severity,10,CM_BLDLOSS,36,37,NA,Num,AHRQ comorbidity measure: Chronic blood loss anemia
+NIS,2010,Severity,11,CM_CHF,38,39,NA,Num,AHRQ comorbidity measure: Congestive heart failure
+NIS,2010,Severity,12,CM_CHRNLUNG,40,41,NA,Num,AHRQ comorbidity measure: Chronic pulmonary disease
+NIS,2010,Severity,13,CM_COAG,42,43,NA,Num,AHRQ comorbidity measure: Coagulopathy
+NIS,2010,Severity,14,CM_DEPRESS,44,45,NA,Num,AHRQ comorbidity measure: Depression
+NIS,2010,Severity,15,CM_DM,46,47,NA,Num,"AHRQ comorbidity measure: Diabetes, uncomplicated"
+NIS,2010,Severity,16,CM_DMCX,48,49,NA,Num,AHRQ comorbidity measure: Diabetes with chronic complications
+NIS,2010,Severity,17,CM_DRUG,50,51,NA,Num,AHRQ comorbidity measure: Drug abuse
+NIS,2010,Severity,18,CM_HTN_C,52,53,NA,Num,AHRQ comorbidity measure: Hypertension (combine uncomplicated and complicated)
+NIS,2010,Severity,19,CM_HYPOTHY,54,55,NA,Num,AHRQ comorbidity measure: Hypothyroidism
+NIS,2010,Severity,20,CM_LIVER,56,57,NA,Num,AHRQ comorbidity measure: Liver disease
+NIS,2010,Severity,21,CM_LYMPH,58,59,NA,Num,AHRQ comorbidity measure: Lymphoma
+NIS,2010,Severity,22,CM_LYTES,60,61,NA,Num,AHRQ comorbidity measure: Fluid and electrolyte disorders
+NIS,2010,Severity,23,CM_METS,62,63,NA,Num,AHRQ comorbidity measure: Metastatic cancer
+NIS,2010,Severity,24,CM_NEURO,64,65,NA,Num,AHRQ comorbidity measure: Other neurological disorders
+NIS,2010,Severity,25,CM_OBESE,66,67,NA,Num,AHRQ comorbidity measure: Obesity
+NIS,2010,Severity,26,CM_PARA,68,69,NA,Num,AHRQ comorbidity measure: Paralysis
+NIS,2010,Severity,27,CM_PERIVASC,70,71,NA,Num,AHRQ comorbidity measure: Peripheral vascular disorders
+NIS,2010,Severity,28,CM_PSYCH,72,73,NA,Num,AHRQ comorbidity measure: Psychoses
+NIS,2010,Severity,29,CM_PULMCIRC,74,75,NA,Num,AHRQ comorbidity measure: Pulmonary circulation disorders
+NIS,2010,Severity,30,CM_RENLFAIL,76,77,NA,Num,AHRQ comorbidity measure: Renal failure
+NIS,2010,Severity,31,CM_TUMOR,78,79,NA,Num,AHRQ comorbidity measure: Solid tumor without metastasis
+NIS,2010,Severity,32,CM_ULCER,80,81,NA,Num,AHRQ comorbidity measure: Peptic ulcer disease excluding bleeding
+NIS,2010,Severity,33,CM_VALVE,82,83,NA,Num,AHRQ comorbidity measure: Valvular disease
+NIS,2010,Severity,34,CM_WGHTLOSS,84,85,NA,Num,AHRQ comorbidity measure: Weight loss
+NIS,2010,Severity,35,DS_DX_Category1,86,90,NA,Char,Disease Staging: Principal Disease Category
+NIS,2010,Severity,36,DS_Stage1,91,95,2,Num,Disease Staging: Principal Stage
+NIS,2011,Severity,1,HOSPID,1,5,NA,Num,HCUP hospital identification number
+NIS,2011,Severity,2,KEY,6,20,NA,Num,HCUP record identifier
+NIS,2011,Severity,3,APRDRG,21,24,NA,Num,All Patient Refined DRG
+NIS,2011,Severity,4,APRDRG_Risk_Mortality,25,26,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2011,Severity,5,APRDRG_Severity,27,28,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2011,Severity,6,CM_AIDS,29,30,NA,Num,AHRQ comorbidity measure: Acquired immune deficiency syndrome
+NIS,2011,Severity,7,CM_ALCOHOL,31,32,NA,Num,AHRQ comorbidity measure: Alcohol abuse
+NIS,2011,Severity,8,CM_ANEMDEF,33,34,NA,Num,AHRQ comorbidity measure: Deficiency anemias
+NIS,2011,Severity,9,CM_ARTH,35,36,NA,Num,AHRQ comorbidity measure: Rheumatoid arthritis/collagen vascular diseases
+NIS,2011,Severity,10,CM_BLDLOSS,37,38,NA,Num,AHRQ comorbidity measure: Chronic blood loss anemia
+NIS,2011,Severity,11,CM_CHF,39,40,NA,Num,AHRQ comorbidity measure: Congestive heart failure
+NIS,2011,Severity,12,CM_CHRNLUNG,41,42,NA,Num,AHRQ comorbidity measure: Chronic pulmonary disease
+NIS,2011,Severity,13,CM_COAG,43,44,NA,Num,AHRQ comorbidity measure: Coagulopathy
+NIS,2011,Severity,14,CM_DEPRESS,45,46,NA,Num,AHRQ comorbidity measure: Depression
+NIS,2011,Severity,15,CM_DM,47,48,NA,Num,"AHRQ comorbidity measure: Diabetes, uncomplicated"
+NIS,2011,Severity,16,CM_DMCX,49,50,NA,Num,AHRQ comorbidity measure: Diabetes with chronic complications
+NIS,2011,Severity,17,CM_DRUG,51,52,NA,Num,AHRQ comorbidity measure: Drug abuse
+NIS,2011,Severity,18,CM_HTN_C,53,54,NA,Num,AHRQ comorbidity measure: Hypertension (combine uncomplicated and complicated)
+NIS,2011,Severity,19,CM_HYPOTHY,55,56,NA,Num,AHRQ comorbidity measure: Hypothyroidism
+NIS,2011,Severity,20,CM_LIVER,57,58,NA,Num,AHRQ comorbidity measure: Liver disease
+NIS,2011,Severity,21,CM_LYMPH,59,60,NA,Num,AHRQ comorbidity measure: Lymphoma
+NIS,2011,Severity,22,CM_LYTES,61,62,NA,Num,AHRQ comorbidity measure: Fluid and electrolyte disorders
+NIS,2011,Severity,23,CM_METS,63,64,NA,Num,AHRQ comorbidity measure: Metastatic cancer
+NIS,2011,Severity,24,CM_NEURO,65,66,NA,Num,AHRQ comorbidity measure: Other neurological disorders
+NIS,2011,Severity,25,CM_OBESE,67,68,NA,Num,AHRQ comorbidity measure: Obesity
+NIS,2011,Severity,26,CM_PARA,69,70,NA,Num,AHRQ comorbidity measure: Paralysis
+NIS,2011,Severity,27,CM_PERIVASC,71,72,NA,Num,AHRQ comorbidity measure: Peripheral vascular disorders
+NIS,2011,Severity,28,CM_PSYCH,73,74,NA,Num,AHRQ comorbidity measure: Psychoses
+NIS,2011,Severity,29,CM_PULMCIRC,75,76,NA,Num,AHRQ comorbidity measure: Pulmonary circulation disorders
+NIS,2011,Severity,30,CM_RENLFAIL,77,78,NA,Num,AHRQ comorbidity measure: Renal failure
+NIS,2011,Severity,31,CM_TUMOR,79,80,NA,Num,AHRQ comorbidity measure: Solid tumor without metastasis
+NIS,2011,Severity,32,CM_ULCER,81,82,NA,Num,AHRQ comorbidity measure: Peptic ulcer disease excluding bleeding
+NIS,2011,Severity,33,CM_VALVE,83,84,NA,Num,AHRQ comorbidity measure: Valvular disease
+NIS,2011,Severity,34,CM_WGHTLOSS,85,86,NA,Num,AHRQ comorbidity measure: Weight loss
+NIS,2012,Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2012,Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2012,Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2012,Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2012,Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2012,Severity,6,CM_AIDS,24,25,NA,Num,AHRQ comorbidity measure: Acquired immune deficiency syndrome
+NIS,2012,Severity,7,CM_ALCOHOL,26,27,NA,Num,AHRQ comorbidity measure: Alcohol abuse
+NIS,2012,Severity,8,CM_ANEMDEF,28,29,NA,Num,AHRQ comorbidity measure: Deficiency anemias
+NIS,2012,Severity,9,CM_ARTH,30,31,NA,Num,AHRQ comorbidity measure: Rheumatoid arthritis/collagen vascular diseases
+NIS,2012,Severity,10,CM_BLDLOSS,32,33,NA,Num,AHRQ comorbidity measure: Chronic blood loss anemia
+NIS,2012,Severity,11,CM_CHF,34,35,NA,Num,AHRQ comorbidity measure: Congestive heart failure
+NIS,2012,Severity,12,CM_CHRNLUNG,36,37,NA,Num,AHRQ comorbidity measure: Chronic pulmonary disease
+NIS,2012,Severity,13,CM_COAG,38,39,NA,Num,AHRQ comorbidity measure: Coagulopathy
+NIS,2012,Severity,14,CM_DEPRESS,40,41,NA,Num,AHRQ comorbidity measure: Depression
+NIS,2012,Severity,15,CM_DM,42,43,NA,Num,"AHRQ comorbidity measure: Diabetes, uncomplicated"
+NIS,2012,Severity,16,CM_DMCX,44,45,NA,Num,AHRQ comorbidity measure: Diabetes with chronic complications
+NIS,2012,Severity,17,CM_DRUG,46,47,NA,Num,AHRQ comorbidity measure: Drug abuse
+NIS,2012,Severity,18,CM_HTN_C,48,49,NA,Num,AHRQ comorbidity measure: Hypertension (combine uncomplicated and complicated)
+NIS,2012,Severity,19,CM_HYPOTHY,50,51,NA,Num,AHRQ comorbidity measure: Hypothyroidism
+NIS,2012,Severity,20,CM_LIVER,52,53,NA,Num,AHRQ comorbidity measure: Liver disease
+NIS,2012,Severity,21,CM_LYMPH,54,55,NA,Num,AHRQ comorbidity measure: Lymphoma
+NIS,2012,Severity,22,CM_LYTES,56,57,NA,Num,AHRQ comorbidity measure: Fluid and electrolyte disorders
+NIS,2012,Severity,23,CM_METS,58,59,NA,Num,AHRQ comorbidity measure: Metastatic cancer
+NIS,2012,Severity,24,CM_NEURO,60,61,NA,Num,AHRQ comorbidity measure: Other neurological disorders
+NIS,2012,Severity,25,CM_OBESE,62,63,NA,Num,AHRQ comorbidity measure: Obesity
+NIS,2012,Severity,26,CM_PARA,64,65,NA,Num,AHRQ comorbidity measure: Paralysis
+NIS,2012,Severity,27,CM_PERIVASC,66,67,NA,Num,AHRQ comorbidity measure: Peripheral vascular disorders
+NIS,2012,Severity,28,CM_PSYCH,68,69,NA,Num,AHRQ comorbidity measure: Psychoses
+NIS,2012,Severity,29,CM_PULMCIRC,70,71,NA,Num,AHRQ comorbidity measure: Pulmonary circulation disorders
+NIS,2012,Severity,30,CM_RENLFAIL,72,73,NA,Num,AHRQ comorbidity measure: Renal failure
+NIS,2012,Severity,31,CM_TUMOR,74,75,NA,Num,AHRQ comorbidity measure: Solid tumor without metastasis
+NIS,2012,Severity,32,CM_ULCER,76,77,NA,Num,AHRQ comorbidity measure: Peptic ulcer disease excluding bleeding
+NIS,2012,Severity,33,CM_VALVE,78,79,NA,Num,AHRQ comorbidity measure: Valvular disease
+NIS,2012,Severity,34,CM_WGHTLOSS,80,81,NA,Num,AHRQ comorbidity measure: Weight loss
+NIS,2013,Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2013,Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2013,Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2013,Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2013,Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2013,Severity,6,CM_AIDS,24,25,NA,Num,AHRQ comorbidity measure: Acquired immune deficiency syndrome
+NIS,2013,Severity,7,CM_ALCOHOL,26,27,NA,Num,AHRQ comorbidity measure: Alcohol abuse
+NIS,2013,Severity,8,CM_ANEMDEF,28,29,NA,Num,AHRQ comorbidity measure: Deficiency anemias
+NIS,2013,Severity,9,CM_ARTH,30,31,NA,Num,AHRQ comorbidity measure: Rheumatoid arthritis/collagen vascular diseases
+NIS,2013,Severity,10,CM_BLDLOSS,32,33,NA,Num,AHRQ comorbidity measure: Chronic blood loss anemia
+NIS,2013,Severity,11,CM_CHF,34,35,NA,Num,AHRQ comorbidity measure: Congestive heart failure
+NIS,2013,Severity,12,CM_CHRNLUNG,36,37,NA,Num,AHRQ comorbidity measure: Chronic pulmonary disease
+NIS,2013,Severity,13,CM_COAG,38,39,NA,Num,AHRQ comorbidity measure: Coagulopathy
+NIS,2013,Severity,14,CM_DEPRESS,40,41,NA,Num,AHRQ comorbidity measure: Depression
+NIS,2013,Severity,15,CM_DM,42,43,NA,Num,"AHRQ comorbidity measure: Diabetes, uncomplicated"
+NIS,2013,Severity,16,CM_DMCX,44,45,NA,Num,AHRQ comorbidity measure: Diabetes with chronic complications
+NIS,2013,Severity,17,CM_DRUG,46,47,NA,Num,AHRQ comorbidity measure: Drug abuse
+NIS,2013,Severity,18,CM_HTN_C,48,49,NA,Num,AHRQ comorbidity measure: Hypertension (combine uncomplicated and complicated)
+NIS,2013,Severity,19,CM_HYPOTHY,50,51,NA,Num,AHRQ comorbidity measure: Hypothyroidism
+NIS,2013,Severity,20,CM_LIVER,52,53,NA,Num,AHRQ comorbidity measure: Liver disease
+NIS,2013,Severity,21,CM_LYMPH,54,55,NA,Num,AHRQ comorbidity measure: Lymphoma
+NIS,2013,Severity,22,CM_LYTES,56,57,NA,Num,AHRQ comorbidity measure: Fluid and electrolyte disorders
+NIS,2013,Severity,23,CM_METS,58,59,NA,Num,AHRQ comorbidity measure: Metastatic cancer
+NIS,2013,Severity,24,CM_NEURO,60,61,NA,Num,AHRQ comorbidity measure: Other neurological disorders
+NIS,2013,Severity,25,CM_OBESE,62,63,NA,Num,AHRQ comorbidity measure: Obesity
+NIS,2013,Severity,26,CM_PARA,64,65,NA,Num,AHRQ comorbidity measure: Paralysis
+NIS,2013,Severity,27,CM_PERIVASC,66,67,NA,Num,AHRQ comorbidity measure: Peripheral vascular disorders
+NIS,2013,Severity,28,CM_PSYCH,68,69,NA,Num,AHRQ comorbidity measure: Psychoses
+NIS,2013,Severity,29,CM_PULMCIRC,70,71,NA,Num,AHRQ comorbidity measure: Pulmonary circulation disorders
+NIS,2013,Severity,30,CM_RENLFAIL,72,73,NA,Num,AHRQ comorbidity measure: Renal failure
+NIS,2013,Severity,31,CM_TUMOR,74,75,NA,Num,AHRQ comorbidity measure: Solid tumor without metastasis
+NIS,2013,Severity,32,CM_ULCER,76,77,NA,Num,AHRQ comorbidity measure: Peptic ulcer disease excluding bleeding
+NIS,2013,Severity,33,CM_VALVE,78,79,NA,Num,AHRQ comorbidity measure: Valvular disease
+NIS,2013,Severity,34,CM_WGHTLOSS,80,81,NA,Num,AHRQ comorbidity measure: Weight loss
+NIS,2014,Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2014,Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2014,Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2014,Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2014,Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2014,Severity,6,CM_AIDS,24,25,NA,Num,AHRQ comorbidity measure: Acquired immune deficiency syndrome
+NIS,2014,Severity,7,CM_ALCOHOL,26,27,NA,Num,AHRQ comorbidity measure: Alcohol abuse
+NIS,2014,Severity,8,CM_ANEMDEF,28,29,NA,Num,AHRQ comorbidity measure: Deficiency anemias
+NIS,2014,Severity,9,CM_ARTH,30,31,NA,Num,AHRQ comorbidity measure: Rheumatoid arthritis/collagen vascular diseases
+NIS,2014,Severity,10,CM_BLDLOSS,32,33,NA,Num,AHRQ comorbidity measure: Chronic blood loss anemia
+NIS,2014,Severity,11,CM_CHF,34,35,NA,Num,AHRQ comorbidity measure: Congestive heart failure
+NIS,2014,Severity,12,CM_CHRNLUNG,36,37,NA,Num,AHRQ comorbidity measure: Chronic pulmonary disease
+NIS,2014,Severity,13,CM_COAG,38,39,NA,Num,AHRQ comorbidity measure: Coagulopathy
+NIS,2014,Severity,14,CM_DEPRESS,40,41,NA,Num,AHRQ comorbidity measure: Depression
+NIS,2014,Severity,15,CM_DM,42,43,NA,Num,"AHRQ comorbidity measure: Diabetes, uncomplicated"
+NIS,2014,Severity,16,CM_DMCX,44,45,NA,Num,AHRQ comorbidity measure: Diabetes with chronic complications
+NIS,2014,Severity,17,CM_DRUG,46,47,NA,Num,AHRQ comorbidity measure: Drug abuse
+NIS,2014,Severity,18,CM_HTN_C,48,49,NA,Num,AHRQ comorbidity measure: Hypertension (combine uncomplicated and complicated)
+NIS,2014,Severity,19,CM_HYPOTHY,50,51,NA,Num,AHRQ comorbidity measure: Hypothyroidism
+NIS,2014,Severity,20,CM_LIVER,52,53,NA,Num,AHRQ comorbidity measure: Liver disease
+NIS,2014,Severity,21,CM_LYMPH,54,55,NA,Num,AHRQ comorbidity measure: Lymphoma
+NIS,2014,Severity,22,CM_LYTES,56,57,NA,Num,AHRQ comorbidity measure: Fluid and electrolyte disorders
+NIS,2014,Severity,23,CM_METS,58,59,NA,Num,AHRQ comorbidity measure: Metastatic cancer
+NIS,2014,Severity,24,CM_NEURO,60,61,NA,Num,AHRQ comorbidity measure: Other neurological disorders
+NIS,2014,Severity,25,CM_OBESE,62,63,NA,Num,AHRQ comorbidity measure: Obesity
+NIS,2014,Severity,26,CM_PARA,64,65,NA,Num,AHRQ comorbidity measure: Paralysis
+NIS,2014,Severity,27,CM_PERIVASC,66,67,NA,Num,AHRQ comorbidity measure: Peripheral vascular disorders
+NIS,2014,Severity,28,CM_PSYCH,68,69,NA,Num,AHRQ comorbidity measure: Psychoses
+NIS,2014,Severity,29,CM_PULMCIRC,70,71,NA,Num,AHRQ comorbidity measure: Pulmonary circulation disorders
+NIS,2014,Severity,30,CM_RENLFAIL,72,73,NA,Num,AHRQ comorbidity measure: Renal failure
+NIS,2014,Severity,31,CM_TUMOR,74,75,NA,Num,AHRQ comorbidity measure: Solid tumor without metastasis
+NIS,2014,Severity,32,CM_ULCER,76,77,NA,Num,AHRQ comorbidity measure: Peptic ulcer disease excluding bleeding
+NIS,2014,Severity,33,CM_VALVE,78,79,NA,Num,AHRQ comorbidity measure: Valvular disease
+NIS,2014,Severity,34,CM_WGHTLOSS,80,81,NA,Num,AHRQ comorbidity measure: Weight loss
+NIS,2015,NIS_2015Q1Q3_Severity,1,APRDRG,1,4,NA,Num,All Patient Refined DRG
+NIS,2015,NIS_2015Q1Q3_Severity,2,APRDRG_Risk_Mortality,5,6,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2015,NIS_2015Q1Q3_Severity,3,APRDRG_Severity,7,8,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2015,NIS_2015Q1Q3_Severity,4,CM_AIDS,9,10,NA,Num,AHRQ comorbidity measure: Acquired immune deficiency syndrome
+NIS,2015,NIS_2015Q1Q3_Severity,5,CM_ALCOHOL,11,12,NA,Num,AHRQ comorbidity measure: Alcohol abuse
+NIS,2015,NIS_2015Q1Q3_Severity,6,CM_ANEMDEF,13,14,NA,Num,AHRQ comorbidity measure: Deficiency anemias
+NIS,2015,NIS_2015Q1Q3_Severity,7,CM_ARTH,15,16,NA,Num,AHRQ comorbidity measure: Rheumatoid arthritis/collagen vascular diseases
+NIS,2015,NIS_2015Q1Q3_Severity,8,CM_BLDLOSS,17,18,NA,Num,AHRQ comorbidity measure: Chronic blood loss anemia
+NIS,2015,NIS_2015Q1Q3_Severity,9,CM_CHF,19,20,NA,Num,AHRQ comorbidity measure: Congestive heart failure
+NIS,2015,NIS_2015Q1Q3_Severity,10,CM_CHRNLUNG,21,22,NA,Num,AHRQ comorbidity measure: Chronic pulmonary disease
+NIS,2015,NIS_2015Q1Q3_Severity,11,CM_COAG,23,24,NA,Num,AHRQ comorbidity measure: Coagulopathy
+NIS,2015,NIS_2015Q1Q3_Severity,12,CM_DEPRESS,25,26,NA,Num,AHRQ comorbidity measure: Depression
+NIS,2015,NIS_2015Q1Q3_Severity,13,CM_DM,27,28,NA,Num,"AHRQ comorbidity measure: Diabetes, uncomplicated"
+NIS,2015,NIS_2015Q1Q3_Severity,14,CM_DMCX,29,30,NA,Num,AHRQ comorbidity measure: Diabetes with chronic complications
+NIS,2015,NIS_2015Q1Q3_Severity,15,CM_DRUG,31,32,NA,Num,AHRQ comorbidity measure: Drug abuse
+NIS,2015,NIS_2015Q1Q3_Severity,16,CM_HTN_C,33,34,NA,Num,AHRQ comorbidity measure: Hypertension (combine uncomplicated and complicated)
+NIS,2015,NIS_2015Q1Q3_Severity,17,CM_HYPOTHY,35,36,NA,Num,AHRQ comorbidity measure: Hypothyroidism
+NIS,2015,NIS_2015Q1Q3_Severity,18,CM_LIVER,37,38,NA,Num,AHRQ comorbidity measure: Liver disease
+NIS,2015,NIS_2015Q1Q3_Severity,19,CM_LYMPH,39,40,NA,Num,AHRQ comorbidity measure: Lymphoma
+NIS,2015,NIS_2015Q1Q3_Severity,20,CM_LYTES,41,42,NA,Num,AHRQ comorbidity measure: Fluid and electrolyte disorders
+NIS,2015,NIS_2015Q1Q3_Severity,21,CM_METS,43,44,NA,Num,AHRQ comorbidity measure: Metastatic cancer
+NIS,2015,NIS_2015Q1Q3_Severity,22,CM_NEURO,45,46,NA,Num,AHRQ comorbidity measure: Other neurological disorders
+NIS,2015,NIS_2015Q1Q3_Severity,23,CM_OBESE,47,48,NA,Num,AHRQ comorbidity measure: Obesity
+NIS,2015,NIS_2015Q1Q3_Severity,24,CM_PARA,49,50,NA,Num,AHRQ comorbidity measure: Paralysis
+NIS,2015,NIS_2015Q1Q3_Severity,25,CM_PERIVASC,51,52,NA,Num,AHRQ comorbidity measure: Peripheral vascular disorders
+NIS,2015,NIS_2015Q1Q3_Severity,26,CM_PSYCH,53,54,NA,Num,AHRQ comorbidity measure: Psychoses
+NIS,2015,NIS_2015Q1Q3_Severity,27,CM_PULMCIRC,55,56,NA,Num,AHRQ comorbidity measure: Pulmonary circulation disorders
+NIS,2015,NIS_2015Q1Q3_Severity,28,CM_RENLFAIL,57,58,NA,Num,AHRQ comorbidity measure: Renal failure
+NIS,2015,NIS_2015Q1Q3_Severity,29,CM_TUMOR,59,60,NA,Num,AHRQ comorbidity measure: Solid tumor without metastasis
+NIS,2015,NIS_2015Q1Q3_Severity,30,CM_ULCER,61,62,NA,Num,AHRQ comorbidity measure: Peptic ulcer disease excluding bleeding
+NIS,2015,NIS_2015Q1Q3_Severity,31,CM_VALVE,63,64,NA,Num,AHRQ comorbidity measure: Valvular disease
+NIS,2015,NIS_2015Q1Q3_Severity,32,CM_WGHTLOSS,65,66,NA,Num,AHRQ comorbidity measure: Weight loss
+NIS,2015,NIS_2015Q1Q3_Severity,33,HOSP_NIS,67,71,NA,Num,NIS hospital number
+NIS,2015,NIS_2015Q1Q3_Severity,34,KEY_NIS,72,81,NA,Num,NIS record number
+NIS,2015,NIS_2015Q4_Severity,1,APRDRG,1,4,NA,Num,All Patient Refined DRG
+NIS,2015,NIS_2015Q4_Severity,2,APRDRG_Risk_Mortality,5,6,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2015,NIS_2015Q4_Severity,3,APRDRG_Severity,7,8,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2015,NIS_2015Q4_Severity,4,HOSP_NIS,9,13,NA,Num,NIS hospital number
+NIS,2015,NIS_2015Q4_Severity,5,KEY_NIS,14,23,NA,Num,NIS record number
+NIS,2016,NIS_2016_Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2016,NIS_2016_Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2016,NIS_2016_Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2016,NIS_2016_Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2016,NIS_2016_Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2017,NIS_2017_Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2017,NIS_2017_Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2017,NIS_2017_Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2017,NIS_2017_Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2017,NIS_2017_Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2018,NIS_2018_Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2018,NIS_2018_Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2018,NIS_2018_Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2018,NIS_2018_Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2018,NIS_2018_Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2019,NIS_2019_Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2019,NIS_2019_Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2019,NIS_2019_Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2019,NIS_2019_Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2019,NIS_2019_Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2020,NIS_2020_Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2020,NIS_2020_Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2020,NIS_2020_Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2020,NIS_2020_Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2020,NIS_2020_Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2021,NIS_2021_Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2021,NIS_2021_Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2021,NIS_2021_Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2021,NIS_2021_Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2021,NIS_2021_Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2022,NIS_2022_Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2022,NIS_2022_Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2022,NIS_2022_Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2022,NIS_2022_Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2022,NIS_2022_Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass
+NIS,2023,NIS_2023_Severity,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2023,NIS_2023_Severity,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2023,NIS_2023_Severity,3,APRDRG,16,19,NA,Num,All Patient Refined DRG
+NIS,2023,NIS_2023_Severity,4,APRDRG_Risk_Mortality,20,21,NA,Num,All Patient Refined DRG: Risk of Mortality Subclass
+NIS,2023,NIS_2023_Severity,5,APRDRG_Severity,22,23,NA,Num,All Patient Refined DRG: Severity of Illness Subclass

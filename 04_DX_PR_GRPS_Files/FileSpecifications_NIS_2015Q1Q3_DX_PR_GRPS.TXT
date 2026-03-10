@@ -1,0 +1,228 @@
+Data Set Name: NIS_2015Q1Q3_DX_PR_GRPS         
+Number of Observations: 5377720
+Total Record Length: 873
+Total Number of Data Elements: 208
+
+
+Columns   Description
+=======   ===========
+ 1-  3    Database name
+ 5-  8    Discharge year of data
+10- 35    File name
+37- 39    Data element number
+41- 69    Data element name
+71- 73    Starting column of data element in ASCII file
+75- 77    Ending column of data element in ASCII file
+79- 79    Non-zero number of digits after decimal point for numeric data element
+81- 84    Data element type (Num=numeric; Char=character)
+86-185    Data element label
+
+
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS      1 BODYSYSTEM1                     1   3   Num  Body system 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS      2 BODYSYSTEM2                     4   6   Num  Body system 2
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS      3 BODYSYSTEM3                     7   9   Num  Body system 3
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS      4 BODYSYSTEM4                    10  12   Num  Body system 4
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS      5 BODYSYSTEM5                    13  15   Num  Body system 5
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS      6 BODYSYSTEM6                    16  18   Num  Body system 6
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS      7 BODYSYSTEM7                    19  21   Num  Body system 7
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS      8 BODYSYSTEM8                    22  24   Num  Body system 8
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS      9 BODYSYSTEM9                    25  27   Num  Body system 9
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     10 BODYSYSTEM10                   28  30   Num  Body system 10
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     11 BODYSYSTEM11                   31  33   Num  Body system 11
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     12 BODYSYSTEM12                   34  36   Num  Body system 12
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     13 BODYSYSTEM13                   37  39   Num  Body system 13
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     14 BODYSYSTEM14                   40  42   Num  Body system 14
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     15 BODYSYSTEM15                   43  45   Num  Body system 15
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     16 BODYSYSTEM16                   46  48   Num  Body system 16
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     17 BODYSYSTEM17                   49  51   Num  Body system 17
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     18 BODYSYSTEM18                   52  54   Num  Body system 18
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     19 BODYSYSTEM19                   55  57   Num  Body system 19
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     20 BODYSYSTEM20                   58  60   Num  Body system 20
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     21 BODYSYSTEM21                   61  63   Num  Body system 21
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     22 BODYSYSTEM22                   64  66   Num  Body system 22
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     23 BODYSYSTEM23                   67  69   Num  Body system 23
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     24 BODYSYSTEM24                   70  72   Num  Body system 24
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     25 BODYSYSTEM25                   73  75   Num  Body system 25
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     26 BODYSYSTEM26                   76  78   Num  Body system 26
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     27 BODYSYSTEM27                   79  81   Num  Body system 27
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     28 BODYSYSTEM28                   82  84   Num  Body system 28
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     29 BODYSYSTEM29                   85  87   Num  Body system 29
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     30 BODYSYSTEM30                   88  90   Num  Body system 30
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     31 CHRON1                         91  93   Num  Chronic condition indicator 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     32 CHRON2                         94  96   Num  Chronic condition indicator 2
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     33 CHRON3                         97  99   Num  Chronic condition indicator 3
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     34 CHRON4                        100 102   Num  Chronic condition indicator 4
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     35 CHRON5                        103 105   Num  Chronic condition indicator 5
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     36 CHRON6                        106 108   Num  Chronic condition indicator 6
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     37 CHRON7                        109 111   Num  Chronic condition indicator 7
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     38 CHRON8                        112 114   Num  Chronic condition indicator 8
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     39 CHRON9                        115 117   Num  Chronic condition indicator 9
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     40 CHRON10                       118 120   Num  Chronic condition indicator 10
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     41 CHRON11                       121 123   Num  Chronic condition indicator 11
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     42 CHRON12                       124 126   Num  Chronic condition indicator 12
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     43 CHRON13                       127 129   Num  Chronic condition indicator 13
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     44 CHRON14                       130 132   Num  Chronic condition indicator 14
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     45 CHRON15                       133 135   Num  Chronic condition indicator 15
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     46 CHRON16                       136 138   Num  Chronic condition indicator 16
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     47 CHRON17                       139 141   Num  Chronic condition indicator 17
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     48 CHRON18                       142 144   Num  Chronic condition indicator 18
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     49 CHRON19                       145 147   Num  Chronic condition indicator 19
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     50 CHRON20                       148 150   Num  Chronic condition indicator 20
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     51 CHRON21                       151 153   Num  Chronic condition indicator 21
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     52 CHRON22                       154 156   Num  Chronic condition indicator 22
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     53 CHRON23                       157 159   Num  Chronic condition indicator 23
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     54 CHRON24                       160 162   Num  Chronic condition indicator 24
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     55 CHRON25                       163 165   Num  Chronic condition indicator 25
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     56 CHRON26                       166 168   Num  Chronic condition indicator 26
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     57 CHRON27                       169 171   Num  Chronic condition indicator 27
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     58 CHRON28                       172 174   Num  Chronic condition indicator 28
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     59 CHRON29                       175 177   Num  Chronic condition indicator 29
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     60 CHRON30                       178 180   Num  Chronic condition indicator 30
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     61 DRG                           181 183   Num  DRG in effect on discharge date
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     62 DRG_NoPOA                     184 186   Num  DRG in use on discharge date, calculated without POA
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     63 DRGVER                        187 188   Num  DRG grouper version used on discharge date
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     64 DX1                           189 195   Char Diagnosis 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     65 DX2                           196 202   Char Diagnosis 2
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     66 DX3                           203 209   Char Diagnosis 3
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     67 DX4                           210 216   Char Diagnosis 4
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     68 DX5                           217 223   Char Diagnosis 5
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     69 DX6                           224 230   Char Diagnosis 6
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     70 DX7                           231 237   Char Diagnosis 7
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     71 DX8                           238 244   Char Diagnosis 8
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     72 DX9                           245 251   Char Diagnosis 9
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     73 DX10                          252 258   Char Diagnosis 10
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     74 DX11                          259 265   Char Diagnosis 11
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     75 DX12                          266 272   Char Diagnosis 12
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     76 DX13                          273 279   Char Diagnosis 13
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     77 DX14                          280 286   Char Diagnosis 14
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     78 DX15                          287 293   Char Diagnosis 15
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     79 DX16                          294 300   Char Diagnosis 16
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     80 DX17                          301 307   Char Diagnosis 17
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     81 DX18                          308 314   Char Diagnosis 18
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     82 DX19                          315 321   Char Diagnosis 19
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     83 DX20                          322 328   Char Diagnosis 20
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     84 DX21                          329 335   Char Diagnosis 21
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     85 DX22                          336 342   Char Diagnosis 22
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     86 DX23                          343 349   Char Diagnosis 23
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     87 DX24                          350 356   Char Diagnosis 24
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     88 DX25                          357 363   Char Diagnosis 25
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     89 DX26                          364 370   Char Diagnosis 26
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     90 DX27                          371 377   Char Diagnosis 27
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     91 DX28                          378 384   Char Diagnosis 28
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     92 DX29                          385 391   Char Diagnosis 29
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     93 DX30                          392 398   Char Diagnosis 30
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     94 DXCCS1                        399 402   Num  CCS: diagnosis 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     95 DXCCS2                        403 406   Num  CCS: diagnosis 2
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     96 DXCCS3                        407 410   Num  CCS: diagnosis 3
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     97 DXCCS4                        411 414   Num  CCS: diagnosis 4
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     98 DXCCS5                        415 418   Num  CCS: diagnosis 5
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS     99 DXCCS6                        419 422   Num  CCS: diagnosis 6
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    100 DXCCS7                        423 426   Num  CCS: diagnosis 7
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    101 DXCCS8                        427 430   Num  CCS: diagnosis 8
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    102 DXCCS9                        431 434   Num  CCS: diagnosis 9
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    103 DXCCS10                       435 438   Num  CCS: diagnosis 10
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    104 DXCCS11                       439 442   Num  CCS: diagnosis 11
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    105 DXCCS12                       443 446   Num  CCS: diagnosis 12
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    106 DXCCS13                       447 450   Num  CCS: diagnosis 13
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    107 DXCCS14                       451 454   Num  CCS: diagnosis 14
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    108 DXCCS15                       455 458   Num  CCS: diagnosis 15
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    109 DXCCS16                       459 462   Num  CCS: diagnosis 16
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    110 DXCCS17                       463 466   Num  CCS: diagnosis 17
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    111 DXCCS18                       467 470   Num  CCS: diagnosis 18
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    112 DXCCS19                       471 474   Num  CCS: diagnosis 19
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    113 DXCCS20                       475 478   Num  CCS: diagnosis 20
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    114 DXCCS21                       479 482   Num  CCS: diagnosis 21
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    115 DXCCS22                       483 486   Num  CCS: diagnosis 22
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    116 DXCCS23                       487 490   Num  CCS: diagnosis 23
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    117 DXCCS24                       491 494   Num  CCS: diagnosis 24
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    118 DXCCS25                       495 498   Num  CCS: diagnosis 25
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    119 DXCCS26                       499 502   Num  CCS: diagnosis 26
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    120 DXCCS27                       503 506   Num  CCS: diagnosis 27
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    121 DXCCS28                       507 510   Num  CCS: diagnosis 28
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    122 DXCCS29                       511 514   Num  CCS: diagnosis 29
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    123 DXCCS30                       515 518   Num  CCS: diagnosis 30
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    124 DXMCCS1                       519 529   Char Multi-Level CCS:  Diagnosis 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    125 DXVER                         530 531   Num  Diagnosis Version
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    126 E_CCS1                        532 535   Num  CCS: E Code 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    127 E_CCS2                        536 539   Num  CCS: E Code 2
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    128 E_CCS3                        540 543   Num  CCS: E Code 3
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    129 E_CCS4                        544 547   Num  CCS: E Code 4
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    130 E_MCCS1                       548 558   Char Multi-Level CCS:  E Code 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    131 ECODE1                        559 565   Char E code 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    132 ECODE2                        566 572   Char E code 2
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    133 ECODE3                        573 579   Char E code 3
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    134 ECODE4                        580 586   Char E code 4
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    135 HOSP_NIS                      587 591   Num  NIS hospital number
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    136 HOSPBRTH                      592 593   Num  Indicator of birth in this hospital
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    137 KEY_NIS                       594 603   Num  NIS record number
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    138 MDC                           604 605   Num  MDC in effect on discharge date
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    139 MDC_NoPOA                     606 607   Num  MDC in use on discharge date, calculated without POA
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    140 NCHRONIC                      608 609   Num  Number of chronic conditions
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    141 NDX                           610 611   Num  Number of diagnoses on this record
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    142 NECODE                        612 614   Num  Number of E codes on this record
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    143 NEOMAT                        615 616   Num  Neonatal and/or maternal DX and/or PR
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    144 NPR                           617 618   Num  Number of procedures on this record
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    145 ORPROC                        619 620   Num  Major operating room procedure indicator
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    146 PCLASS1                       621 623   Num  Procedure class 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    147 PCLASS2                       624 626   Num  Procedure class 2
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    148 PCLASS3                       627 629   Num  Procedure class 3
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    149 PCLASS4                       630 632   Num  Procedure class 4
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    150 PCLASS5                       633 635   Num  Procedure class 5
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    151 PCLASS6                       636 638   Num  Procedure class 6
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    152 PCLASS7                       639 641   Num  Procedure class 7
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    153 PCLASS8                       642 644   Num  Procedure class 8
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    154 PCLASS9                       645 647   Num  Procedure class 9
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    155 PCLASS10                      648 650   Num  Procedure class 10
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    156 PCLASS11                      651 653   Num  Procedure class 11
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    157 PCLASS12                      654 656   Num  Procedure class 12
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    158 PCLASS13                      657 659   Num  Procedure class 13
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    159 PCLASS14                      660 662   Num  Procedure class 14
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    160 PCLASS15                      663 665   Num  Procedure class 15
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    161 PR1                           666 672   Char Procedure 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    162 PR2                           673 679   Char Procedure 2
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    163 PR3                           680 686   Char Procedure 3
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    164 PR4                           687 693   Char Procedure 4
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    165 PR5                           694 700   Char Procedure 5
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    166 PR6                           701 707   Char Procedure 6
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    167 PR7                           708 714   Char Procedure 7
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    168 PR8                           715 721   Char Procedure 8
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    169 PR9                           722 728   Char Procedure 9
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    170 PR10                          729 735   Char Procedure 10
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    171 PR11                          736 742   Char Procedure 11
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    172 PR12                          743 749   Char Procedure 12
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    173 PR13                          750 756   Char Procedure 13
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    174 PR14                          757 763   Char Procedure 14
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    175 PR15                          764 770   Char Procedure 15
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    176 PRCCS1                        771 773   Num  CCS: procedure 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    177 PRCCS2                        774 776   Num  CCS: procedure 2
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    178 PRCCS3                        777 779   Num  CCS: procedure 3
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    179 PRCCS4                        780 782   Num  CCS: procedure 4
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    180 PRCCS5                        783 785   Num  CCS: procedure 5
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    181 PRCCS6                        786 788   Num  CCS: procedure 6
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    182 PRCCS7                        789 791   Num  CCS: procedure 7
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    183 PRCCS8                        792 794   Num  CCS: procedure 8
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    184 PRCCS9                        795 797   Num  CCS: procedure 9
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    185 PRCCS10                       798 800   Num  CCS: procedure 10
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    186 PRCCS11                       801 803   Num  CCS: procedure 11
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    187 PRCCS12                       804 806   Num  CCS: procedure 12
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    188 PRCCS13                       807 809   Num  CCS: procedure 13
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    189 PRCCS14                       810 812   Num  CCS: procedure 14
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    190 PRCCS15                       813 815   Num  CCS: procedure 15
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    191 PRDAY1                        816 818   Num  Number of days from admission to PR1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    192 PRDAY2                        819 821   Num  Number of days from admission to PR2
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    193 PRDAY3                        822 824   Num  Number of days from admission to PR3
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    194 PRDAY4                        825 827   Num  Number of days from admission to PR4
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    195 PRDAY5                        828 830   Num  Number of days from admission to PR5
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    196 PRDAY6                        831 833   Num  Number of days from admission to PR6
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    197 PRDAY7                        834 836   Num  Number of days from admission to PR7
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    198 PRDAY8                        837 839   Num  Number of days from admission to PR8
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    199 PRDAY9                        840 842   Num  Number of days from admission to PR9
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    200 PRDAY10                       843 845   Num  Number of days from admission to PR10
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    201 PRDAY11                       846 848   Num  Number of days from admission to PR11
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    202 PRDAY12                       849 851   Num  Number of days from admission to PR12
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    203 PRDAY13                       852 854   Num  Number of days from admission to PR13
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    204 PRDAY14                       855 857   Num  Number of days from admission to PR14
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    205 PRDAY15                       858 860   Num  Number of days from admission to PR15
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    206 PRMCCS1                       861 868   Char Multi-Level CCS:  Procedure 1
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    207 PRVER                         869 870   Num  Procedure Version
+NIS 2015 NIS_2015Q1Q3_DX_PR_GRPS    208 SERVICELINE                   871 873   Num  Hospital Service Line

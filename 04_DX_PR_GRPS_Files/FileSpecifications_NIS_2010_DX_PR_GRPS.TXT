@@ -1,0 +1,90 @@
+Data Set Name: NIS_2010_DX_PR_GRPS             
+Number of Observations: 7800441
+Total Record Length: 244
+Total Number of Data Elements: 70
+
+
+Columns   Description
+=======   ===========
+ 1-  3    Database name
+ 5-  8    Discharge year of data
+10- 25    File name
+27- 29    Data element number
+31- 59    Data element name
+61- 63    Starting column of data element in ASCII file
+65- 67    Ending column of data element in ASCII file
+    69    Non-zero number of digits after decimal point for numeric data element
+71- 74    Data element type (Num=numeric; Char=character)
+76-175    Data element label
+
+
+NIS 2010 DX_PR_GRPS         1 HOSPID                          1   5   Num  HCUP hospital identification number
+NIS 2010 DX_PR_GRPS         2 KEY                             6  19   Num  HCUP record identifier
+NIS 2010 DX_PR_GRPS         3 CHRON1                         20  22   Num  Chronic condition indicator 1
+NIS 2010 DX_PR_GRPS         4 CHRON2                         23  25   Num  Chronic condition indicator 2
+NIS 2010 DX_PR_GRPS         5 CHRON3                         26  28   Num  Chronic condition indicator 3
+NIS 2010 DX_PR_GRPS         6 CHRON4                         29  31   Num  Chronic condition indicator 4
+NIS 2010 DX_PR_GRPS         7 CHRON5                         32  34   Num  Chronic condition indicator 5
+NIS 2010 DX_PR_GRPS         8 CHRON6                         35  37   Num  Chronic condition indicator 6
+NIS 2010 DX_PR_GRPS         9 CHRON7                         38  40   Num  Chronic condition indicator 7
+NIS 2010 DX_PR_GRPS        10 CHRON8                         41  43   Num  Chronic condition indicator 8
+NIS 2010 DX_PR_GRPS        11 CHRON9                         44  46   Num  Chronic condition indicator 9
+NIS 2010 DX_PR_GRPS        12 CHRON10                        47  49   Num  Chronic condition indicator 10
+NIS 2010 DX_PR_GRPS        13 CHRON11                        50  52   Num  Chronic condition indicator 11
+NIS 2010 DX_PR_GRPS        14 CHRON12                        53  55   Num  Chronic condition indicator 12
+NIS 2010 DX_PR_GRPS        15 CHRON13                        56  58   Num  Chronic condition indicator 13
+NIS 2010 DX_PR_GRPS        16 CHRON14                        59  61   Num  Chronic condition indicator 14
+NIS 2010 DX_PR_GRPS        17 CHRON15                        62  64   Num  Chronic condition indicator 15
+NIS 2010 DX_PR_GRPS        18 CHRON16                        65  67   Num  Chronic condition indicator 16
+NIS 2010 DX_PR_GRPS        19 CHRON17                        68  70   Num  Chronic condition indicator 17
+NIS 2010 DX_PR_GRPS        20 CHRON18                        71  73   Num  Chronic condition indicator 18
+NIS 2010 DX_PR_GRPS        21 CHRON19                        74  76   Num  Chronic condition indicator 19
+NIS 2010 DX_PR_GRPS        22 CHRON20                        77  79   Num  Chronic condition indicator 20
+NIS 2010 DX_PR_GRPS        23 CHRON21                        80  82   Num  Chronic condition indicator 21
+NIS 2010 DX_PR_GRPS        24 CHRON22                        83  85   Num  Chronic condition indicator 22
+NIS 2010 DX_PR_GRPS        25 CHRON23                        86  88   Num  Chronic condition indicator 23
+NIS 2010 DX_PR_GRPS        26 CHRON24                        89  91   Num  Chronic condition indicator 24
+NIS 2010 DX_PR_GRPS        27 CHRON25                        92  94   Num  Chronic condition indicator 25
+NIS 2010 DX_PR_GRPS        28 CHRONB1                        95  97   Num  Chronic condition body system 1
+NIS 2010 DX_PR_GRPS        29 CHRONB2                        98 100   Num  Chronic condition body system 2
+NIS 2010 DX_PR_GRPS        30 CHRONB3                       101 103   Num  Chronic condition body system 3
+NIS 2010 DX_PR_GRPS        31 CHRONB4                       104 106   Num  Chronic condition body system 4
+NIS 2010 DX_PR_GRPS        32 CHRONB5                       107 109   Num  Chronic condition body system 5
+NIS 2010 DX_PR_GRPS        33 CHRONB6                       110 112   Num  Chronic condition body system 6
+NIS 2010 DX_PR_GRPS        34 CHRONB7                       113 115   Num  Chronic condition body system 7
+NIS 2010 DX_PR_GRPS        35 CHRONB8                       116 118   Num  Chronic condition body system 8
+NIS 2010 DX_PR_GRPS        36 CHRONB9                       119 121   Num  Chronic condition body system 9
+NIS 2010 DX_PR_GRPS        37 CHRONB10                      122 124   Num  Chronic condition body system 10
+NIS 2010 DX_PR_GRPS        38 CHRONB11                      125 127   Num  Chronic condition body system 11
+NIS 2010 DX_PR_GRPS        39 CHRONB12                      128 130   Num  Chronic condition body system 12
+NIS 2010 DX_PR_GRPS        40 CHRONB13                      131 133   Num  Chronic condition body system 13
+NIS 2010 DX_PR_GRPS        41 CHRONB14                      134 136   Num  Chronic condition body system 14
+NIS 2010 DX_PR_GRPS        42 CHRONB15                      137 139   Num  Chronic condition body system 15
+NIS 2010 DX_PR_GRPS        43 CHRONB16                      140 142   Num  Chronic condition body system 16
+NIS 2010 DX_PR_GRPS        44 CHRONB17                      143 145   Num  Chronic condition body system 17
+NIS 2010 DX_PR_GRPS        45 CHRONB18                      146 148   Num  Chronic condition body system 18
+NIS 2010 DX_PR_GRPS        46 CHRONB19                      149 151   Num  Chronic condition body system 19
+NIS 2010 DX_PR_GRPS        47 CHRONB20                      152 154   Num  Chronic condition body system 20
+NIS 2010 DX_PR_GRPS        48 CHRONB21                      155 157   Num  Chronic condition body system 21
+NIS 2010 DX_PR_GRPS        49 CHRONB22                      158 160   Num  Chronic condition body system 22
+NIS 2010 DX_PR_GRPS        50 CHRONB23                      161 163   Num  Chronic condition body system 23
+NIS 2010 DX_PR_GRPS        51 CHRONB24                      164 166   Num  Chronic condition body system 24
+NIS 2010 DX_PR_GRPS        52 CHRONB25                      167 169   Num  Chronic condition body system 25
+NIS 2010 DX_PR_GRPS        53 DXMCCS1                       170 180   Char Multi-Level CCS:  Diagnosis 1
+NIS 2010 DX_PR_GRPS        54 E_MCCS1                       181 191   Char Multi-Level CCS:  E Code 1
+NIS 2010 DX_PR_GRPS        55 PCLASS1                       192 194   Num  Procedure class 1
+NIS 2010 DX_PR_GRPS        56 PCLASS2                       195 197   Num  Procedure class 2
+NIS 2010 DX_PR_GRPS        57 PCLASS3                       198 200   Num  Procedure class 3
+NIS 2010 DX_PR_GRPS        58 PCLASS4                       201 203   Num  Procedure class 4
+NIS 2010 DX_PR_GRPS        59 PCLASS5                       204 206   Num  Procedure class 5
+NIS 2010 DX_PR_GRPS        60 PCLASS6                       207 209   Num  Procedure class 6
+NIS 2010 DX_PR_GRPS        61 PCLASS7                       210 212   Num  Procedure class 7
+NIS 2010 DX_PR_GRPS        62 PCLASS8                       213 215   Num  Procedure class 8
+NIS 2010 DX_PR_GRPS        63 PCLASS9                       216 218   Num  Procedure class 9
+NIS 2010 DX_PR_GRPS        64 PCLASS10                      219 221   Num  Procedure class 10
+NIS 2010 DX_PR_GRPS        65 PCLASS11                      222 224   Num  Procedure class 11
+NIS 2010 DX_PR_GRPS        66 PCLASS12                      225 227   Num  Procedure class 12
+NIS 2010 DX_PR_GRPS        67 PCLASS13                      228 230   Num  Procedure class 13
+NIS 2010 DX_PR_GRPS        68 PCLASS14                      231 233   Num  Procedure class 14
+NIS 2010 DX_PR_GRPS        69 PCLASS15                      234 236   Num  Procedure class 15
+NIS 2010 DX_PR_GRPS        70 PRMCCS1                       237 244   Char Multi-Level CCS:  Procedure 1

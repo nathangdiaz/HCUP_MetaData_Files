@@ -1,0 +1,1744 @@
+database_name,discharge_year_of_data,file_name,data_element_number,data_element_name,starting_column,ending_column,non_zero_number_of_digits_after_decimal_point_for_numeric_data_element,data_element_type,data_element_label
+NIS,2010,Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2010,Core,2,AGEDAY,4,6,NA,Num,Age in days (when age < 1 year)
+NIS,2010,Core,3,AMONTH,7,8,NA,Num,Admission month
+NIS,2010,Core,4,ASOURCE,9,10,NA,Num,Admission source (uniform)
+NIS,2010,Core,5,ASOURCEUB92,11,11,NA,Char,Admission source (UB-92 standard coding)
+NIS,2010,Core,6,ASOURCE_X,12,15,NA,Char,Admission source (as received from source)
+NIS,2010,Core,7,ATYPE,16,17,NA,Num,Admission type
+NIS,2010,Core,8,AWEEKEND,18,19,NA,Num,Admission day is a weekend
+NIS,2010,Core,9,DIED,20,21,NA,Num,Died during hospitalization
+NIS,2010,Core,10,DISCWT,22,32,7,Num,Weight to discharges in AHA universe
+NIS,2010,Core,11,DISPUB04,33,34,NA,Num,Disposition of patient (UB-04 standard coding)
+NIS,2010,Core,12,DISPUNIFORM,35,36,NA,Num,Disposition of patient (uniform)
+NIS,2010,Core,13,DQTR,37,38,NA,Num,Discharge quarter
+NIS,2010,Core,14,DQTR_X,39,40,NA,Num,Discharge quarter (as received from source)
+NIS,2010,Core,15,DRG,41,43,NA,Num,DRG in effect on discharge date
+NIS,2010,Core,16,DRG24,44,46,NA,Num,"DRG, version 24"
+NIS,2010,Core,17,DRGVER,47,48,NA,Num,DRG grouper version used on discharge date
+NIS,2010,Core,18,DRG_NoPOA,49,51,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2010,Core,19,DSHOSPID,52,68,NA,Char,Data source hospital identifier
+NIS,2010,Core,20,DX1,69,73,NA,Char,Diagnosis 1
+NIS,2010,Core,21,DX2,74,78,NA,Char,Diagnosis 2
+NIS,2010,Core,22,DX3,79,83,NA,Char,Diagnosis 3
+NIS,2010,Core,23,DX4,84,88,NA,Char,Diagnosis 4
+NIS,2010,Core,24,DX5,89,93,NA,Char,Diagnosis 5
+NIS,2010,Core,25,DX6,94,98,NA,Char,Diagnosis 6
+NIS,2010,Core,26,DX7,99,103,NA,Char,Diagnosis 7
+NIS,2010,Core,27,DX8,104,108,NA,Char,Diagnosis 8
+NIS,2010,Core,28,DX9,109,113,NA,Char,Diagnosis 9
+NIS,2010,Core,29,DX10,114,118,NA,Char,Diagnosis 10
+NIS,2010,Core,30,DX11,119,123,NA,Char,Diagnosis 11
+NIS,2010,Core,31,DX12,124,128,NA,Char,Diagnosis 12
+NIS,2010,Core,32,DX13,129,133,NA,Char,Diagnosis 13
+NIS,2010,Core,33,DX14,134,138,NA,Char,Diagnosis 14
+NIS,2010,Core,34,DX15,139,143,NA,Char,Diagnosis 15
+NIS,2010,Core,35,DX16,144,148,NA,Char,Diagnosis 16
+NIS,2010,Core,36,DX17,149,153,NA,Char,Diagnosis 17
+NIS,2010,Core,37,DX18,154,158,NA,Char,Diagnosis 18
+NIS,2010,Core,38,DX19,159,163,NA,Char,Diagnosis 19
+NIS,2010,Core,39,DX20,164,168,NA,Char,Diagnosis 20
+NIS,2010,Core,40,DX21,169,173,NA,Char,Diagnosis 21
+NIS,2010,Core,41,DX22,174,178,NA,Char,Diagnosis 22
+NIS,2010,Core,42,DX23,179,183,NA,Char,Diagnosis 23
+NIS,2010,Core,43,DX24,184,188,NA,Char,Diagnosis 24
+NIS,2010,Core,44,DX25,189,193,NA,Char,Diagnosis 25
+NIS,2010,Core,45,DXCCS1,194,196,NA,Num,CCS: diagnosis 1
+NIS,2010,Core,46,DXCCS2,197,199,NA,Num,CCS: diagnosis 2
+NIS,2010,Core,47,DXCCS3,200,202,NA,Num,CCS: diagnosis 3
+NIS,2010,Core,48,DXCCS4,203,205,NA,Num,CCS: diagnosis 4
+NIS,2010,Core,49,DXCCS5,206,208,NA,Num,CCS: diagnosis 5
+NIS,2010,Core,50,DXCCS6,209,211,NA,Num,CCS: diagnosis 6
+NIS,2010,Core,51,DXCCS7,212,214,NA,Num,CCS: diagnosis 7
+NIS,2010,Core,52,DXCCS8,215,217,NA,Num,CCS: diagnosis 8
+NIS,2010,Core,53,DXCCS9,218,220,NA,Num,CCS: diagnosis 9
+NIS,2010,Core,54,DXCCS10,221,223,NA,Num,CCS: diagnosis 10
+NIS,2010,Core,55,DXCCS11,224,226,NA,Num,CCS: diagnosis 11
+NIS,2010,Core,56,DXCCS12,227,229,NA,Num,CCS: diagnosis 12
+NIS,2010,Core,57,DXCCS13,230,232,NA,Num,CCS: diagnosis 13
+NIS,2010,Core,58,DXCCS14,233,235,NA,Num,CCS: diagnosis 14
+NIS,2010,Core,59,DXCCS15,236,238,NA,Num,CCS: diagnosis 15
+NIS,2010,Core,60,DXCCS16,239,241,NA,Num,CCS: diagnosis 16
+NIS,2010,Core,61,DXCCS17,242,244,NA,Num,CCS: diagnosis 17
+NIS,2010,Core,62,DXCCS18,245,247,NA,Num,CCS: diagnosis 18
+NIS,2010,Core,63,DXCCS19,248,250,NA,Num,CCS: diagnosis 19
+NIS,2010,Core,64,DXCCS20,251,253,NA,Num,CCS: diagnosis 20
+NIS,2010,Core,65,DXCCS21,254,256,NA,Num,CCS: diagnosis 21
+NIS,2010,Core,66,DXCCS22,257,259,NA,Num,CCS: diagnosis 22
+NIS,2010,Core,67,DXCCS23,260,262,NA,Num,CCS: diagnosis 23
+NIS,2010,Core,68,DXCCS24,263,265,NA,Num,CCS: diagnosis 24
+NIS,2010,Core,69,DXCCS25,266,268,NA,Num,CCS: diagnosis 25
+NIS,2010,Core,70,ECODE1,269,273,NA,Char,E code 1
+NIS,2010,Core,71,ECODE2,274,278,NA,Char,E code 2
+NIS,2010,Core,72,ECODE3,279,283,NA,Char,E code 3
+NIS,2010,Core,73,ECODE4,284,288,NA,Char,E code 4
+NIS,2010,Core,74,ELECTIVE,289,290,NA,Num,Elective versus non-elective admission
+NIS,2010,Core,75,E_CCS1,291,294,NA,Num,CCS: E Code 1
+NIS,2010,Core,76,E_CCS2,295,298,NA,Num,CCS: E Code 2
+NIS,2010,Core,77,E_CCS3,299,302,NA,Num,CCS: E Code 3
+NIS,2010,Core,78,E_CCS4,303,306,NA,Num,CCS: E Code 4
+NIS,2010,Core,79,FEMALE,307,308,NA,Num,Indicator of sex
+NIS,2010,Core,80,HCUP_ED,309,311,NA,Num,HCUP Emergency Department service indicator
+NIS,2010,Core,81,HOSPBRTH,312,313,NA,Num,Indicator of birth in this hospital
+NIS,2010,Core,82,HOSPID,314,318,NA,Num,HCUP hospital identification number
+NIS,2010,Core,83,HOSPST,319,320,NA,Char,Hospital state postal code
+NIS,2010,Core,84,KEY,321,334,NA,Num,HCUP record identifier
+NIS,2010,Core,85,LOS,335,339,NA,Num,Length of stay (cleaned)
+NIS,2010,Core,86,LOS_X,340,345,NA,Num,Length of stay (as received from source)
+NIS,2010,Core,87,MDC,346,347,NA,Num,MDC in effect on discharge date
+NIS,2010,Core,88,MDC24,348,349,NA,Num,"MDC, version 24"
+NIS,2010,Core,89,MDC_NoPOA,350,351,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2010,Core,90,NCHRONIC,352,353,NA,Num,Number of chronic conditions
+NIS,2010,Core,91,NDX,354,355,NA,Num,Number of diagnoses on this record
+NIS,2010,Core,92,NECODE,356,358,NA,Num,Number of E codes on this record
+NIS,2010,Core,93,NEOMAT,359,360,NA,Num,Neonatal and/or maternal DX and/or PR
+NIS,2010,Core,94,NIS_STRATUM,361,364,NA,Num,Stratum used to sample hospital
+NIS,2010,Core,95,NPR,365,366,NA,Num,Number of procedures on this record
+NIS,2010,Core,96,ORPROC,367,368,NA,Num,Major operating room procedure indicator
+NIS,2010,Core,97,PAY1,369,370,NA,Num,Primary expected payer (uniform)
+NIS,2010,Core,98,PAY1_X,371,380,NA,Char,Primary expected payer (as received from source)
+NIS,2010,Core,99,PAY2,381,382,NA,Num,Secondary expected payer (uniform)
+NIS,2010,Core,100,PAY2_X,383,392,NA,Char,Secondary expected payer (as received from source)
+NIS,2010,Core,101,PL_NCHS2006,393,395,NA,Num,Patient Location: NCHS Urban-Rural Code (V2006)
+NIS,2010,Core,102,PR1,396,399,NA,Char,Procedure 1
+NIS,2010,Core,103,PR2,400,403,NA,Char,Procedure 2
+NIS,2010,Core,104,PR3,404,407,NA,Char,Procedure 3
+NIS,2010,Core,105,PR4,408,411,NA,Char,Procedure 4
+NIS,2010,Core,106,PR5,412,415,NA,Char,Procedure 5
+NIS,2010,Core,107,PR6,416,419,NA,Char,Procedure 6
+NIS,2010,Core,108,PR7,420,423,NA,Char,Procedure 7
+NIS,2010,Core,109,PR8,424,427,NA,Char,Procedure 8
+NIS,2010,Core,110,PR9,428,431,NA,Char,Procedure 9
+NIS,2010,Core,111,PR10,432,435,NA,Char,Procedure 10
+NIS,2010,Core,112,PR11,436,439,NA,Char,Procedure 11
+NIS,2010,Core,113,PR12,440,443,NA,Char,Procedure 12
+NIS,2010,Core,114,PR13,444,447,NA,Char,Procedure 13
+NIS,2010,Core,115,PR14,448,451,NA,Char,Procedure 14
+NIS,2010,Core,116,PR15,452,455,NA,Char,Procedure 15
+NIS,2010,Core,117,PRCCS1,456,458,NA,Num,CCS: procedure 1
+NIS,2010,Core,118,PRCCS2,459,461,NA,Num,CCS: procedure 2
+NIS,2010,Core,119,PRCCS3,462,464,NA,Num,CCS: procedure 3
+NIS,2010,Core,120,PRCCS4,465,467,NA,Num,CCS: procedure 4
+NIS,2010,Core,121,PRCCS5,468,470,NA,Num,CCS: procedure 5
+NIS,2010,Core,122,PRCCS6,471,473,NA,Num,CCS: procedure 6
+NIS,2010,Core,123,PRCCS7,474,476,NA,Num,CCS: procedure 7
+NIS,2010,Core,124,PRCCS8,477,479,NA,Num,CCS: procedure 8
+NIS,2010,Core,125,PRCCS9,480,482,NA,Num,CCS: procedure 9
+NIS,2010,Core,126,PRCCS10,483,485,NA,Num,CCS: procedure 10
+NIS,2010,Core,127,PRCCS11,486,488,NA,Num,CCS: procedure 11
+NIS,2010,Core,128,PRCCS12,489,491,NA,Num,CCS: procedure 12
+NIS,2010,Core,129,PRCCS13,492,494,NA,Num,CCS: procedure 13
+NIS,2010,Core,130,PRCCS14,495,497,NA,Num,CCS: procedure 14
+NIS,2010,Core,131,PRCCS15,498,500,NA,Num,CCS: procedure 15
+NIS,2010,Core,132,PRDAY1,501,503,NA,Num,Number of days from admission to PR1
+NIS,2010,Core,133,PRDAY2,504,506,NA,Num,Number of days from admission to PR2
+NIS,2010,Core,134,PRDAY3,507,509,NA,Num,Number of days from admission to PR3
+NIS,2010,Core,135,PRDAY4,510,512,NA,Num,Number of days from admission to PR4
+NIS,2010,Core,136,PRDAY5,513,515,NA,Num,Number of days from admission to PR5
+NIS,2010,Core,137,PRDAY6,516,518,NA,Num,Number of days from admission to PR6
+NIS,2010,Core,138,PRDAY7,519,521,NA,Num,Number of days from admission to PR7
+NIS,2010,Core,139,PRDAY8,522,524,NA,Num,Number of days from admission to PR8
+NIS,2010,Core,140,PRDAY9,525,527,NA,Num,Number of days from admission to PR9
+NIS,2010,Core,141,PRDAY10,528,530,NA,Num,Number of days from admission to PR10
+NIS,2010,Core,142,PRDAY11,531,533,NA,Num,Number of days from admission to PR11
+NIS,2010,Core,143,PRDAY12,534,536,NA,Num,Number of days from admission to PR12
+NIS,2010,Core,144,PRDAY13,537,539,NA,Num,Number of days from admission to PR13
+NIS,2010,Core,145,PRDAY14,540,542,NA,Num,Number of days from admission to PR14
+NIS,2010,Core,146,PRDAY15,543,545,NA,Num,Number of days from admission to PR15
+NIS,2010,Core,147,PointOfOriginUB04,546,546,NA,Char,"Point of origin for admission or visit, UB-04 standard coding"
+NIS,2010,Core,148,PointOfOrigin_X,547,554,NA,Char,"Point of origin for admission or visit, as received from source"
+NIS,2010,Core,149,RACE,555,556,NA,Num,Race (uniform)
+NIS,2010,Core,150,TOTCHG,557,566,NA,Num,Total charges (cleaned)
+NIS,2010,Core,151,TOTCHG_X,567,581,2,Num,Total charges (as received from source)
+NIS,2010,Core,152,TRAN_IN,582,583,NA,Num,Transfer in indicator
+NIS,2010,Core,153,TRAN_OUT,584,585,NA,Num,Transfer out indicator
+NIS,2010,Core,154,YEAR,586,589,NA,Num,Calendar year
+NIS,2010,Core,155,ZIPINC_QRTL,590,591,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2011,Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2011,Core,2,AGEDAY,4,6,NA,Num,Age in days (when age < 1 year)
+NIS,2011,Core,3,AMONTH,7,8,NA,Num,Admission month
+NIS,2011,Core,4,ASOURCE,9,10,NA,Num,Admission source (uniform)
+NIS,2011,Core,5,ASOURCEUB92,11,11,NA,Char,Admission source (UB-92 standard coding)
+NIS,2011,Core,6,ASOURCE_X,12,14,NA,Char,Admission source (as received from source)
+NIS,2011,Core,7,ATYPE,15,16,NA,Num,Admission type
+NIS,2011,Core,8,AWEEKEND,17,18,NA,Num,Admission day is a weekend
+NIS,2011,Core,9,DIED,19,20,NA,Num,Died during hospitalization
+NIS,2011,Core,10,DISCWT,21,31,7,Num,Weight to discharges in AHA universe
+NIS,2011,Core,11,DISPUB04,32,33,NA,Num,Disposition of patient (UB-04 standard coding)
+NIS,2011,Core,12,DISPUNIFORM,34,35,NA,Num,Disposition of patient (uniform)
+NIS,2011,Core,13,DQTR,36,37,NA,Num,Discharge quarter
+NIS,2011,Core,14,DQTR_X,38,39,NA,Num,Discharge quarter (as received from source)
+NIS,2011,Core,15,DRG,40,42,NA,Num,DRG in effect on discharge date
+NIS,2011,Core,16,DRG24,43,45,NA,Num,"DRG, version 24"
+NIS,2011,Core,17,DRGVER,46,47,NA,Num,DRG grouper version used on discharge date
+NIS,2011,Core,18,DRG_NoPOA,48,50,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2011,Core,19,DSHOSPID,51,67,NA,Char,Data source hospital identifier
+NIS,2011,Core,20,DX1,68,72,NA,Char,Diagnosis 1
+NIS,2011,Core,21,DX2,73,77,NA,Char,Diagnosis 2
+NIS,2011,Core,22,DX3,78,82,NA,Char,Diagnosis 3
+NIS,2011,Core,23,DX4,83,87,NA,Char,Diagnosis 4
+NIS,2011,Core,24,DX5,88,92,NA,Char,Diagnosis 5
+NIS,2011,Core,25,DX6,93,97,NA,Char,Diagnosis 6
+NIS,2011,Core,26,DX7,98,102,NA,Char,Diagnosis 7
+NIS,2011,Core,27,DX8,103,107,NA,Char,Diagnosis 8
+NIS,2011,Core,28,DX9,108,112,NA,Char,Diagnosis 9
+NIS,2011,Core,29,DX10,113,117,NA,Char,Diagnosis 10
+NIS,2011,Core,30,DX11,118,122,NA,Char,Diagnosis 11
+NIS,2011,Core,31,DX12,123,127,NA,Char,Diagnosis 12
+NIS,2011,Core,32,DX13,128,132,NA,Char,Diagnosis 13
+NIS,2011,Core,33,DX14,133,137,NA,Char,Diagnosis 14
+NIS,2011,Core,34,DX15,138,142,NA,Char,Diagnosis 15
+NIS,2011,Core,35,DX16,143,147,NA,Char,Diagnosis 16
+NIS,2011,Core,36,DX17,148,152,NA,Char,Diagnosis 17
+NIS,2011,Core,37,DX18,153,157,NA,Char,Diagnosis 18
+NIS,2011,Core,38,DX19,158,162,NA,Char,Diagnosis 19
+NIS,2011,Core,39,DX20,163,167,NA,Char,Diagnosis 20
+NIS,2011,Core,40,DX21,168,172,NA,Char,Diagnosis 21
+NIS,2011,Core,41,DX22,173,177,NA,Char,Diagnosis 22
+NIS,2011,Core,42,DX23,178,182,NA,Char,Diagnosis 23
+NIS,2011,Core,43,DX24,183,187,NA,Char,Diagnosis 24
+NIS,2011,Core,44,DX25,188,192,NA,Char,Diagnosis 25
+NIS,2011,Core,45,DXCCS1,193,195,NA,Num,CCS: diagnosis 1
+NIS,2011,Core,46,DXCCS2,196,198,NA,Num,CCS: diagnosis 2
+NIS,2011,Core,47,DXCCS3,199,201,NA,Num,CCS: diagnosis 3
+NIS,2011,Core,48,DXCCS4,202,204,NA,Num,CCS: diagnosis 4
+NIS,2011,Core,49,DXCCS5,205,207,NA,Num,CCS: diagnosis 5
+NIS,2011,Core,50,DXCCS6,208,210,NA,Num,CCS: diagnosis 6
+NIS,2011,Core,51,DXCCS7,211,213,NA,Num,CCS: diagnosis 7
+NIS,2011,Core,52,DXCCS8,214,216,NA,Num,CCS: diagnosis 8
+NIS,2011,Core,53,DXCCS9,217,219,NA,Num,CCS: diagnosis 9
+NIS,2011,Core,54,DXCCS10,220,222,NA,Num,CCS: diagnosis 10
+NIS,2011,Core,55,DXCCS11,223,225,NA,Num,CCS: diagnosis 11
+NIS,2011,Core,56,DXCCS12,226,228,NA,Num,CCS: diagnosis 12
+NIS,2011,Core,57,DXCCS13,229,231,NA,Num,CCS: diagnosis 13
+NIS,2011,Core,58,DXCCS14,232,234,NA,Num,CCS: diagnosis 14
+NIS,2011,Core,59,DXCCS15,235,237,NA,Num,CCS: diagnosis 15
+NIS,2011,Core,60,DXCCS16,238,240,NA,Num,CCS: diagnosis 16
+NIS,2011,Core,61,DXCCS17,241,243,NA,Num,CCS: diagnosis 17
+NIS,2011,Core,62,DXCCS18,244,246,NA,Num,CCS: diagnosis 18
+NIS,2011,Core,63,DXCCS19,247,249,NA,Num,CCS: diagnosis 19
+NIS,2011,Core,64,DXCCS20,250,252,NA,Num,CCS: diagnosis 20
+NIS,2011,Core,65,DXCCS21,253,255,NA,Num,CCS: diagnosis 21
+NIS,2011,Core,66,DXCCS22,256,258,NA,Num,CCS: diagnosis 22
+NIS,2011,Core,67,DXCCS23,259,261,NA,Num,CCS: diagnosis 23
+NIS,2011,Core,68,DXCCS24,262,264,NA,Num,CCS: diagnosis 24
+NIS,2011,Core,69,DXCCS25,265,267,NA,Num,CCS: diagnosis 25
+NIS,2011,Core,70,ECODE1,268,272,NA,Char,E code 1
+NIS,2011,Core,71,ECODE2,273,277,NA,Char,E code 2
+NIS,2011,Core,72,ECODE3,278,282,NA,Char,E code 3
+NIS,2011,Core,73,ECODE4,283,287,NA,Char,E code 4
+NIS,2011,Core,74,ELECTIVE,288,289,NA,Num,Elective versus non-elective admission
+NIS,2011,Core,75,E_CCS1,290,293,NA,Num,CCS: E Code 1
+NIS,2011,Core,76,E_CCS2,294,297,NA,Num,CCS: E Code 2
+NIS,2011,Core,77,E_CCS3,298,301,NA,Num,CCS: E Code 3
+NIS,2011,Core,78,E_CCS4,302,305,NA,Num,CCS: E Code 4
+NIS,2011,Core,79,FEMALE,306,307,NA,Num,Indicator of sex
+NIS,2011,Core,80,HCUP_ED,308,310,NA,Num,HCUP Emergency Department service indicator
+NIS,2011,Core,81,HOSPBRTH,311,312,NA,Num,Indicator of birth in this hospital
+NIS,2011,Core,82,HOSPID,313,317,NA,Num,HCUP hospital identification number
+NIS,2011,Core,83,HOSPST,318,319,NA,Char,Hospital state postal code
+NIS,2011,Core,84,KEY,320,334,NA,Num,HCUP record identifier
+NIS,2011,Core,85,LOS,335,339,NA,Num,Length of stay (cleaned)
+NIS,2011,Core,86,LOS_X,340,345,NA,Num,Length of stay (as received from source)
+NIS,2011,Core,87,MDC,346,347,NA,Num,MDC in effect on discharge date
+NIS,2011,Core,88,MDC24,348,349,NA,Num,"MDC, version 24"
+NIS,2011,Core,89,MDC_NoPOA,350,351,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2011,Core,90,NCHRONIC,352,353,NA,Num,Number of chronic conditions
+NIS,2011,Core,91,NDX,354,355,NA,Num,Number of diagnoses on this record
+NIS,2011,Core,92,NECODE,356,358,NA,Num,Number of E codes on this record
+NIS,2011,Core,93,NEOMAT,359,360,NA,Num,Neonatal and/or maternal DX and/or PR
+NIS,2011,Core,94,NIS_STRATUM,361,364,NA,Num,Stratum used to sample hospital
+NIS,2011,Core,95,NPR,365,366,NA,Num,Number of procedures on this record
+NIS,2011,Core,96,ORPROC,367,368,NA,Num,Major operating room procedure indicator
+NIS,2011,Core,97,PAY1,369,370,NA,Num,Primary expected payer (uniform)
+NIS,2011,Core,98,PAY1_X,371,380,NA,Char,Primary expected payer (as received from source)
+NIS,2011,Core,99,PAY2,381,382,NA,Num,Secondary expected payer (uniform)
+NIS,2011,Core,100,PAY2_X,383,392,NA,Char,Secondary expected payer (as received from source)
+NIS,2011,Core,101,PL_NCHS2006,393,395,NA,Num,Patient Location: NCHS Urban-Rural Code (V2006)
+NIS,2011,Core,102,PR1,396,399,NA,Char,Procedure 1
+NIS,2011,Core,103,PR2,400,403,NA,Char,Procedure 2
+NIS,2011,Core,104,PR3,404,407,NA,Char,Procedure 3
+NIS,2011,Core,105,PR4,408,411,NA,Char,Procedure 4
+NIS,2011,Core,106,PR5,412,415,NA,Char,Procedure 5
+NIS,2011,Core,107,PR6,416,419,NA,Char,Procedure 6
+NIS,2011,Core,108,PR7,420,423,NA,Char,Procedure 7
+NIS,2011,Core,109,PR8,424,427,NA,Char,Procedure 8
+NIS,2011,Core,110,PR9,428,431,NA,Char,Procedure 9
+NIS,2011,Core,111,PR10,432,435,NA,Char,Procedure 10
+NIS,2011,Core,112,PR11,436,439,NA,Char,Procedure 11
+NIS,2011,Core,113,PR12,440,443,NA,Char,Procedure 12
+NIS,2011,Core,114,PR13,444,447,NA,Char,Procedure 13
+NIS,2011,Core,115,PR14,448,451,NA,Char,Procedure 14
+NIS,2011,Core,116,PR15,452,455,NA,Char,Procedure 15
+NIS,2011,Core,117,PRCCS1,456,458,NA,Num,CCS: procedure 1
+NIS,2011,Core,118,PRCCS2,459,461,NA,Num,CCS: procedure 2
+NIS,2011,Core,119,PRCCS3,462,464,NA,Num,CCS: procedure 3
+NIS,2011,Core,120,PRCCS4,465,467,NA,Num,CCS: procedure 4
+NIS,2011,Core,121,PRCCS5,468,470,NA,Num,CCS: procedure 5
+NIS,2011,Core,122,PRCCS6,471,473,NA,Num,CCS: procedure 6
+NIS,2011,Core,123,PRCCS7,474,476,NA,Num,CCS: procedure 7
+NIS,2011,Core,124,PRCCS8,477,479,NA,Num,CCS: procedure 8
+NIS,2011,Core,125,PRCCS9,480,482,NA,Num,CCS: procedure 9
+NIS,2011,Core,126,PRCCS10,483,485,NA,Num,CCS: procedure 10
+NIS,2011,Core,127,PRCCS11,486,488,NA,Num,CCS: procedure 11
+NIS,2011,Core,128,PRCCS12,489,491,NA,Num,CCS: procedure 12
+NIS,2011,Core,129,PRCCS13,492,494,NA,Num,CCS: procedure 13
+NIS,2011,Core,130,PRCCS14,495,497,NA,Num,CCS: procedure 14
+NIS,2011,Core,131,PRCCS15,498,500,NA,Num,CCS: procedure 15
+NIS,2011,Core,132,PRDAY1,501,503,NA,Num,Number of days from admission to PR1
+NIS,2011,Core,133,PRDAY2,504,506,NA,Num,Number of days from admission to PR2
+NIS,2011,Core,134,PRDAY3,507,509,NA,Num,Number of days from admission to PR3
+NIS,2011,Core,135,PRDAY4,510,512,NA,Num,Number of days from admission to PR4
+NIS,2011,Core,136,PRDAY5,513,515,NA,Num,Number of days from admission to PR5
+NIS,2011,Core,137,PRDAY6,516,518,NA,Num,Number of days from admission to PR6
+NIS,2011,Core,138,PRDAY7,519,521,NA,Num,Number of days from admission to PR7
+NIS,2011,Core,139,PRDAY8,522,524,NA,Num,Number of days from admission to PR8
+NIS,2011,Core,140,PRDAY9,525,527,NA,Num,Number of days from admission to PR9
+NIS,2011,Core,141,PRDAY10,528,530,NA,Num,Number of days from admission to PR10
+NIS,2011,Core,142,PRDAY11,531,533,NA,Num,Number of days from admission to PR11
+NIS,2011,Core,143,PRDAY12,534,536,NA,Num,Number of days from admission to PR12
+NIS,2011,Core,144,PRDAY13,537,539,NA,Num,Number of days from admission to PR13
+NIS,2011,Core,145,PRDAY14,540,542,NA,Num,Number of days from admission to PR14
+NIS,2011,Core,146,PRDAY15,543,545,NA,Num,Number of days from admission to PR15
+NIS,2011,Core,147,PointOfOriginUB04,546,546,NA,Char,"Point of origin for admission or visit, UB-04 standard coding"
+NIS,2011,Core,148,PointOfOrigin_X,547,554,NA,Char,"Point of origin for admission or visit, as received from source"
+NIS,2011,Core,149,RACE,555,556,NA,Num,Race (uniform)
+NIS,2011,Core,150,TOTCHG,557,566,NA,Num,Total charges (cleaned)
+NIS,2011,Core,151,TOTCHG_X,567,581,2,Num,Total charges (as received from source)
+NIS,2011,Core,152,TRAN_IN,582,583,NA,Num,Transfer in indicator
+NIS,2011,Core,153,TRAN_OUT,584,585,NA,Num,Transfer out indicator
+NIS,2011,Core,154,YEAR,586,589,NA,Num,Calendar year
+NIS,2011,Core,155,ZIPINC_QRTL,590,591,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2012,Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2012,Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2012,Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2012,Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2012,Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2012,Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2012,Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2012,Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2012,Core,9,DRG,27,29,NA,Num,DRG in effect on discharge date
+NIS,2012,Core,10,DRG24,30,32,NA,Num,"DRG, version 24"
+NIS,2012,Core,11,DRGVER,33,34,NA,Num,DRG grouper version used on discharge date
+NIS,2012,Core,12,DRG_NoPOA,35,37,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2012,Core,13,DX1,38,42,NA,Char,Diagnosis 1
+NIS,2012,Core,14,DX2,43,47,NA,Char,Diagnosis 2
+NIS,2012,Core,15,DX3,48,52,NA,Char,Diagnosis 3
+NIS,2012,Core,16,DX4,53,57,NA,Char,Diagnosis 4
+NIS,2012,Core,17,DX5,58,62,NA,Char,Diagnosis 5
+NIS,2012,Core,18,DX6,63,67,NA,Char,Diagnosis 6
+NIS,2012,Core,19,DX7,68,72,NA,Char,Diagnosis 7
+NIS,2012,Core,20,DX8,73,77,NA,Char,Diagnosis 8
+NIS,2012,Core,21,DX9,78,82,NA,Char,Diagnosis 9
+NIS,2012,Core,22,DX10,83,87,NA,Char,Diagnosis 10
+NIS,2012,Core,23,DX11,88,92,NA,Char,Diagnosis 11
+NIS,2012,Core,24,DX12,93,97,NA,Char,Diagnosis 12
+NIS,2012,Core,25,DX13,98,102,NA,Char,Diagnosis 13
+NIS,2012,Core,26,DX14,103,107,NA,Char,Diagnosis 14
+NIS,2012,Core,27,DX15,108,112,NA,Char,Diagnosis 15
+NIS,2012,Core,28,DX16,113,117,NA,Char,Diagnosis 16
+NIS,2012,Core,29,DX17,118,122,NA,Char,Diagnosis 17
+NIS,2012,Core,30,DX18,123,127,NA,Char,Diagnosis 18
+NIS,2012,Core,31,DX19,128,132,NA,Char,Diagnosis 19
+NIS,2012,Core,32,DX20,133,137,NA,Char,Diagnosis 20
+NIS,2012,Core,33,DX21,138,142,NA,Char,Diagnosis 21
+NIS,2012,Core,34,DX22,143,147,NA,Char,Diagnosis 22
+NIS,2012,Core,35,DX23,148,152,NA,Char,Diagnosis 23
+NIS,2012,Core,36,DX24,153,157,NA,Char,Diagnosis 24
+NIS,2012,Core,37,DX25,158,162,NA,Char,Diagnosis 25
+NIS,2012,Core,38,DXCCS1,163,165,NA,Num,CCS: diagnosis 1
+NIS,2012,Core,39,DXCCS2,166,168,NA,Num,CCS: diagnosis 2
+NIS,2012,Core,40,DXCCS3,169,171,NA,Num,CCS: diagnosis 3
+NIS,2012,Core,41,DXCCS4,172,174,NA,Num,CCS: diagnosis 4
+NIS,2012,Core,42,DXCCS5,175,177,NA,Num,CCS: diagnosis 5
+NIS,2012,Core,43,DXCCS6,178,180,NA,Num,CCS: diagnosis 6
+NIS,2012,Core,44,DXCCS7,181,183,NA,Num,CCS: diagnosis 7
+NIS,2012,Core,45,DXCCS8,184,186,NA,Num,CCS: diagnosis 8
+NIS,2012,Core,46,DXCCS9,187,189,NA,Num,CCS: diagnosis 9
+NIS,2012,Core,47,DXCCS10,190,192,NA,Num,CCS: diagnosis 10
+NIS,2012,Core,48,DXCCS11,193,195,NA,Num,CCS: diagnosis 11
+NIS,2012,Core,49,DXCCS12,196,198,NA,Num,CCS: diagnosis 12
+NIS,2012,Core,50,DXCCS13,199,201,NA,Num,CCS: diagnosis 13
+NIS,2012,Core,51,DXCCS14,202,204,NA,Num,CCS: diagnosis 14
+NIS,2012,Core,52,DXCCS15,205,207,NA,Num,CCS: diagnosis 15
+NIS,2012,Core,53,DXCCS16,208,210,NA,Num,CCS: diagnosis 16
+NIS,2012,Core,54,DXCCS17,211,213,NA,Num,CCS: diagnosis 17
+NIS,2012,Core,55,DXCCS18,214,216,NA,Num,CCS: diagnosis 18
+NIS,2012,Core,56,DXCCS19,217,219,NA,Num,CCS: diagnosis 19
+NIS,2012,Core,57,DXCCS20,220,222,NA,Num,CCS: diagnosis 20
+NIS,2012,Core,58,DXCCS21,223,225,NA,Num,CCS: diagnosis 21
+NIS,2012,Core,59,DXCCS22,226,228,NA,Num,CCS: diagnosis 22
+NIS,2012,Core,60,DXCCS23,229,231,NA,Num,CCS: diagnosis 23
+NIS,2012,Core,61,DXCCS24,232,234,NA,Num,CCS: diagnosis 24
+NIS,2012,Core,62,DXCCS25,235,237,NA,Num,CCS: diagnosis 25
+NIS,2012,Core,63,ECODE1,238,242,NA,Char,E code 1
+NIS,2012,Core,64,ECODE2,243,247,NA,Char,E code 2
+NIS,2012,Core,65,ECODE3,248,252,NA,Char,E code 3
+NIS,2012,Core,66,ECODE4,253,257,NA,Char,E code 4
+NIS,2012,Core,67,ELECTIVE,258,259,NA,Num,Elective versus non-elective admission
+NIS,2012,Core,68,E_CCS1,260,263,NA,Num,CCS: E Code 1
+NIS,2012,Core,69,E_CCS2,264,267,NA,Num,CCS: E Code 2
+NIS,2012,Core,70,E_CCS3,268,271,NA,Num,CCS: E Code 3
+NIS,2012,Core,71,E_CCS4,272,275,NA,Num,CCS: E Code 4
+NIS,2012,Core,72,FEMALE,276,277,NA,Num,Indicator of sex
+NIS,2012,Core,73,HCUP_ED,278,280,NA,Num,HCUP Emergency Department service indicator
+NIS,2012,Core,74,HOSPBRTH,281,282,NA,Num,Indicator of birth in this hospital
+NIS,2012,Core,75,HOSP_DIVISION,283,284,NA,Num,Census division of hospital
+NIS,2012,Core,76,HOSP_NIS,285,289,NA,Num,NIS hospital number
+NIS,2012,Core,77,KEY_NIS,290,299,NA,Num,NIS record number
+NIS,2012,Core,78,LOS,300,304,NA,Num,Length of stay (cleaned)
+NIS,2012,Core,79,MDC,305,306,NA,Num,MDC in effect on discharge date
+NIS,2012,Core,80,MDC24,307,308,NA,Num,"MDC, version 24"
+NIS,2012,Core,81,MDC_NoPOA,309,310,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2012,Core,82,NCHRONIC,311,312,NA,Num,Number of chronic conditions
+NIS,2012,Core,83,NDX,313,314,NA,Num,Number of diagnoses on this record
+NIS,2012,Core,84,NECODE,315,317,NA,Num,Number of E codes on this record
+NIS,2012,Core,85,NEOMAT,318,319,NA,Num,Neonatal and/or maternal DX and/or PR
+NIS,2012,Core,86,NIS_STRATUM,320,323,NA,Num,NIS hospital stratum
+NIS,2012,Core,87,NPR,324,325,NA,Num,Number of procedures on this record
+NIS,2012,Core,88,ORPROC,326,327,NA,Num,Major operating room procedure indicator
+NIS,2012,Core,89,PAY1,328,329,NA,Num,Primary expected payer (uniform)
+NIS,2012,Core,90,PL_NCHS2006,330,332,NA,Num,Patient Location: NCHS Urban-Rural Code (V2006)
+NIS,2012,Core,91,PR1,333,336,NA,Char,Procedure 1
+NIS,2012,Core,92,PR2,337,340,NA,Char,Procedure 2
+NIS,2012,Core,93,PR3,341,344,NA,Char,Procedure 3
+NIS,2012,Core,94,PR4,345,348,NA,Char,Procedure 4
+NIS,2012,Core,95,PR5,349,352,NA,Char,Procedure 5
+NIS,2012,Core,96,PR6,353,356,NA,Char,Procedure 6
+NIS,2012,Core,97,PR7,357,360,NA,Char,Procedure 7
+NIS,2012,Core,98,PR8,361,364,NA,Char,Procedure 8
+NIS,2012,Core,99,PR9,365,368,NA,Char,Procedure 9
+NIS,2012,Core,100,PR10,369,372,NA,Char,Procedure 10
+NIS,2012,Core,101,PR11,373,376,NA,Char,Procedure 11
+NIS,2012,Core,102,PR12,377,380,NA,Char,Procedure 12
+NIS,2012,Core,103,PR13,381,384,NA,Char,Procedure 13
+NIS,2012,Core,104,PR14,385,388,NA,Char,Procedure 14
+NIS,2012,Core,105,PR15,389,392,NA,Char,Procedure 15
+NIS,2012,Core,106,PRCCS1,393,395,NA,Num,CCS: procedure 1
+NIS,2012,Core,107,PRCCS2,396,398,NA,Num,CCS: procedure 2
+NIS,2012,Core,108,PRCCS3,399,401,NA,Num,CCS: procedure 3
+NIS,2012,Core,109,PRCCS4,402,404,NA,Num,CCS: procedure 4
+NIS,2012,Core,110,PRCCS5,405,407,NA,Num,CCS: procedure 5
+NIS,2012,Core,111,PRCCS6,408,410,NA,Num,CCS: procedure 6
+NIS,2012,Core,112,PRCCS7,411,413,NA,Num,CCS: procedure 7
+NIS,2012,Core,113,PRCCS8,414,416,NA,Num,CCS: procedure 8
+NIS,2012,Core,114,PRCCS9,417,419,NA,Num,CCS: procedure 9
+NIS,2012,Core,115,PRCCS10,420,422,NA,Num,CCS: procedure 10
+NIS,2012,Core,116,PRCCS11,423,425,NA,Num,CCS: procedure 11
+NIS,2012,Core,117,PRCCS12,426,428,NA,Num,CCS: procedure 12
+NIS,2012,Core,118,PRCCS13,429,431,NA,Num,CCS: procedure 13
+NIS,2012,Core,119,PRCCS14,432,434,NA,Num,CCS: procedure 14
+NIS,2012,Core,120,PRCCS15,435,437,NA,Num,CCS: procedure 15
+NIS,2012,Core,121,PRDAY1,438,440,NA,Num,Number of days from admission to PR1
+NIS,2012,Core,122,PRDAY2,441,443,NA,Num,Number of days from admission to PR2
+NIS,2012,Core,123,PRDAY3,444,446,NA,Num,Number of days from admission to PR3
+NIS,2012,Core,124,PRDAY4,447,449,NA,Num,Number of days from admission to PR4
+NIS,2012,Core,125,PRDAY5,450,452,NA,Num,Number of days from admission to PR5
+NIS,2012,Core,126,PRDAY6,453,455,NA,Num,Number of days from admission to PR6
+NIS,2012,Core,127,PRDAY7,456,458,NA,Num,Number of days from admission to PR7
+NIS,2012,Core,128,PRDAY8,459,461,NA,Num,Number of days from admission to PR8
+NIS,2012,Core,129,PRDAY9,462,464,NA,Num,Number of days from admission to PR9
+NIS,2012,Core,130,PRDAY10,465,467,NA,Num,Number of days from admission to PR10
+NIS,2012,Core,131,PRDAY11,468,470,NA,Num,Number of days from admission to PR11
+NIS,2012,Core,132,PRDAY12,471,473,NA,Num,Number of days from admission to PR12
+NIS,2012,Core,133,PRDAY13,474,476,NA,Num,Number of days from admission to PR13
+NIS,2012,Core,134,PRDAY14,477,479,NA,Num,Number of days from admission to PR14
+NIS,2012,Core,135,PRDAY15,480,482,NA,Num,Number of days from admission to PR15
+NIS,2012,Core,136,RACE,483,484,NA,Num,Race (uniform)
+NIS,2012,Core,137,TOTCHG,485,494,NA,Num,Total charges (cleaned)
+NIS,2012,Core,138,TRAN_IN,495,496,NA,Num,Transfer in indicator
+NIS,2012,Core,139,TRAN_OUT,497,498,NA,Num,Transfer out indicator
+NIS,2012,Core,140,YEAR,499,502,NA,Num,Calendar year
+NIS,2012,Core,141,ZIPINC_QRTL,503,504,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2013,Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2013,Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2013,Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2013,Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2013,Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2013,Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2013,Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2013,Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2013,Core,9,DRG,27,29,NA,Num,DRG in effect on discharge date
+NIS,2013,Core,10,DRG24,30,32,NA,Num,"DRG, version 24"
+NIS,2013,Core,11,DRGVER,33,34,NA,Num,DRG grouper version used on discharge date
+NIS,2013,Core,12,DRG_NoPOA,35,37,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2013,Core,13,DX1,38,42,NA,Char,Diagnosis 1
+NIS,2013,Core,14,DX2,43,47,NA,Char,Diagnosis 2
+NIS,2013,Core,15,DX3,48,52,NA,Char,Diagnosis 3
+NIS,2013,Core,16,DX4,53,57,NA,Char,Diagnosis 4
+NIS,2013,Core,17,DX5,58,62,NA,Char,Diagnosis 5
+NIS,2013,Core,18,DX6,63,67,NA,Char,Diagnosis 6
+NIS,2013,Core,19,DX7,68,72,NA,Char,Diagnosis 7
+NIS,2013,Core,20,DX8,73,77,NA,Char,Diagnosis 8
+NIS,2013,Core,21,DX9,78,82,NA,Char,Diagnosis 9
+NIS,2013,Core,22,DX10,83,87,NA,Char,Diagnosis 10
+NIS,2013,Core,23,DX11,88,92,NA,Char,Diagnosis 11
+NIS,2013,Core,24,DX12,93,97,NA,Char,Diagnosis 12
+NIS,2013,Core,25,DX13,98,102,NA,Char,Diagnosis 13
+NIS,2013,Core,26,DX14,103,107,NA,Char,Diagnosis 14
+NIS,2013,Core,27,DX15,108,112,NA,Char,Diagnosis 15
+NIS,2013,Core,28,DX16,113,117,NA,Char,Diagnosis 16
+NIS,2013,Core,29,DX17,118,122,NA,Char,Diagnosis 17
+NIS,2013,Core,30,DX18,123,127,NA,Char,Diagnosis 18
+NIS,2013,Core,31,DX19,128,132,NA,Char,Diagnosis 19
+NIS,2013,Core,32,DX20,133,137,NA,Char,Diagnosis 20
+NIS,2013,Core,33,DX21,138,142,NA,Char,Diagnosis 21
+NIS,2013,Core,34,DX22,143,147,NA,Char,Diagnosis 22
+NIS,2013,Core,35,DX23,148,152,NA,Char,Diagnosis 23
+NIS,2013,Core,36,DX24,153,157,NA,Char,Diagnosis 24
+NIS,2013,Core,37,DX25,158,162,NA,Char,Diagnosis 25
+NIS,2013,Core,38,DXCCS1,163,165,NA,Num,CCS: diagnosis 1
+NIS,2013,Core,39,DXCCS2,166,168,NA,Num,CCS: diagnosis 2
+NIS,2013,Core,40,DXCCS3,169,171,NA,Num,CCS: diagnosis 3
+NIS,2013,Core,41,DXCCS4,172,174,NA,Num,CCS: diagnosis 4
+NIS,2013,Core,42,DXCCS5,175,177,NA,Num,CCS: diagnosis 5
+NIS,2013,Core,43,DXCCS6,178,180,NA,Num,CCS: diagnosis 6
+NIS,2013,Core,44,DXCCS7,181,183,NA,Num,CCS: diagnosis 7
+NIS,2013,Core,45,DXCCS8,184,186,NA,Num,CCS: diagnosis 8
+NIS,2013,Core,46,DXCCS9,187,189,NA,Num,CCS: diagnosis 9
+NIS,2013,Core,47,DXCCS10,190,192,NA,Num,CCS: diagnosis 10
+NIS,2013,Core,48,DXCCS11,193,195,NA,Num,CCS: diagnosis 11
+NIS,2013,Core,49,DXCCS12,196,198,NA,Num,CCS: diagnosis 12
+NIS,2013,Core,50,DXCCS13,199,201,NA,Num,CCS: diagnosis 13
+NIS,2013,Core,51,DXCCS14,202,204,NA,Num,CCS: diagnosis 14
+NIS,2013,Core,52,DXCCS15,205,207,NA,Num,CCS: diagnosis 15
+NIS,2013,Core,53,DXCCS16,208,210,NA,Num,CCS: diagnosis 16
+NIS,2013,Core,54,DXCCS17,211,213,NA,Num,CCS: diagnosis 17
+NIS,2013,Core,55,DXCCS18,214,216,NA,Num,CCS: diagnosis 18
+NIS,2013,Core,56,DXCCS19,217,219,NA,Num,CCS: diagnosis 19
+NIS,2013,Core,57,DXCCS20,220,222,NA,Num,CCS: diagnosis 20
+NIS,2013,Core,58,DXCCS21,223,225,NA,Num,CCS: diagnosis 21
+NIS,2013,Core,59,DXCCS22,226,228,NA,Num,CCS: diagnosis 22
+NIS,2013,Core,60,DXCCS23,229,231,NA,Num,CCS: diagnosis 23
+NIS,2013,Core,61,DXCCS24,232,234,NA,Num,CCS: diagnosis 24
+NIS,2013,Core,62,DXCCS25,235,237,NA,Num,CCS: diagnosis 25
+NIS,2013,Core,63,ECODE1,238,242,NA,Char,E code 1
+NIS,2013,Core,64,ECODE2,243,247,NA,Char,E code 2
+NIS,2013,Core,65,ECODE3,248,252,NA,Char,E code 3
+NIS,2013,Core,66,ECODE4,253,257,NA,Char,E code 4
+NIS,2013,Core,67,ELECTIVE,258,259,NA,Num,Elective versus non-elective admission
+NIS,2013,Core,68,E_CCS1,260,263,NA,Num,CCS: E Code 1
+NIS,2013,Core,69,E_CCS2,264,267,NA,Num,CCS: E Code 2
+NIS,2013,Core,70,E_CCS3,268,271,NA,Num,CCS: E Code 3
+NIS,2013,Core,71,E_CCS4,272,275,NA,Num,CCS: E Code 4
+NIS,2013,Core,72,FEMALE,276,277,NA,Num,Indicator of sex
+NIS,2013,Core,73,HCUP_ED,278,280,NA,Num,HCUP Emergency Department service indicator
+NIS,2013,Core,74,HOSPBRTH,281,282,NA,Num,Indicator of birth in this hospital
+NIS,2013,Core,75,HOSP_DIVISION,283,284,NA,Num,Census Division of hospital
+NIS,2013,Core,76,HOSP_NIS,285,289,NA,Num,NIS hospital number
+NIS,2013,Core,77,KEY_NIS,290,299,NA,Num,NIS record number
+NIS,2013,Core,78,LOS,300,304,NA,Num,Length of stay (cleaned)
+NIS,2013,Core,79,MDC,305,306,NA,Num,MDC in effect on discharge date
+NIS,2013,Core,80,MDC24,307,308,NA,Num,"MDC, version 24"
+NIS,2013,Core,81,MDC_NoPOA,309,310,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2013,Core,82,NCHRONIC,311,312,NA,Num,Number of chronic conditions
+NIS,2013,Core,83,NDX,313,314,NA,Num,Number of diagnoses on this record
+NIS,2013,Core,84,NECODE,315,317,NA,Num,Number of E codes on this record
+NIS,2013,Core,85,NEOMAT,318,319,NA,Num,Neonatal and/or maternal DX and/or PR
+NIS,2013,Core,86,NIS_STRATUM,320,323,NA,Num,NIS hospital stratum
+NIS,2013,Core,87,NPR,324,325,NA,Num,Number of procedures on this record
+NIS,2013,Core,88,ORPROC,326,327,NA,Num,Major operating room procedure indicator
+NIS,2013,Core,89,PAY1,328,329,NA,Num,Primary expected payer (uniform)
+NIS,2013,Core,90,PL_NCHS,330,332,NA,Num,Patient Location: NCHS Urban-Rural Code
+NIS,2013,Core,91,PR1,333,336,NA,Char,Procedure 1
+NIS,2013,Core,92,PR2,337,340,NA,Char,Procedure 2
+NIS,2013,Core,93,PR3,341,344,NA,Char,Procedure 3
+NIS,2013,Core,94,PR4,345,348,NA,Char,Procedure 4
+NIS,2013,Core,95,PR5,349,352,NA,Char,Procedure 5
+NIS,2013,Core,96,PR6,353,356,NA,Char,Procedure 6
+NIS,2013,Core,97,PR7,357,360,NA,Char,Procedure 7
+NIS,2013,Core,98,PR8,361,364,NA,Char,Procedure 8
+NIS,2013,Core,99,PR9,365,368,NA,Char,Procedure 9
+NIS,2013,Core,100,PR10,369,372,NA,Char,Procedure 10
+NIS,2013,Core,101,PR11,373,376,NA,Char,Procedure 11
+NIS,2013,Core,102,PR12,377,380,NA,Char,Procedure 12
+NIS,2013,Core,103,PR13,381,384,NA,Char,Procedure 13
+NIS,2013,Core,104,PR14,385,388,NA,Char,Procedure 14
+NIS,2013,Core,105,PR15,389,392,NA,Char,Procedure 15
+NIS,2013,Core,106,PRCCS1,393,395,NA,Num,CCS: procedure 1
+NIS,2013,Core,107,PRCCS2,396,398,NA,Num,CCS: procedure 2
+NIS,2013,Core,108,PRCCS3,399,401,NA,Num,CCS: procedure 3
+NIS,2013,Core,109,PRCCS4,402,404,NA,Num,CCS: procedure 4
+NIS,2013,Core,110,PRCCS5,405,407,NA,Num,CCS: procedure 5
+NIS,2013,Core,111,PRCCS6,408,410,NA,Num,CCS: procedure 6
+NIS,2013,Core,112,PRCCS7,411,413,NA,Num,CCS: procedure 7
+NIS,2013,Core,113,PRCCS8,414,416,NA,Num,CCS: procedure 8
+NIS,2013,Core,114,PRCCS9,417,419,NA,Num,CCS: procedure 9
+NIS,2013,Core,115,PRCCS10,420,422,NA,Num,CCS: procedure 10
+NIS,2013,Core,116,PRCCS11,423,425,NA,Num,CCS: procedure 11
+NIS,2013,Core,117,PRCCS12,426,428,NA,Num,CCS: procedure 12
+NIS,2013,Core,118,PRCCS13,429,431,NA,Num,CCS: procedure 13
+NIS,2013,Core,119,PRCCS14,432,434,NA,Num,CCS: procedure 14
+NIS,2013,Core,120,PRCCS15,435,437,NA,Num,CCS: procedure 15
+NIS,2013,Core,121,PRDAY1,438,440,NA,Num,Number of days from admission to PR1
+NIS,2013,Core,122,PRDAY2,441,443,NA,Num,Number of days from admission to PR2
+NIS,2013,Core,123,PRDAY3,444,446,NA,Num,Number of days from admission to PR3
+NIS,2013,Core,124,PRDAY4,447,449,NA,Num,Number of days from admission to PR4
+NIS,2013,Core,125,PRDAY5,450,452,NA,Num,Number of days from admission to PR5
+NIS,2013,Core,126,PRDAY6,453,455,NA,Num,Number of days from admission to PR6
+NIS,2013,Core,127,PRDAY7,456,458,NA,Num,Number of days from admission to PR7
+NIS,2013,Core,128,PRDAY8,459,461,NA,Num,Number of days from admission to PR8
+NIS,2013,Core,129,PRDAY9,462,464,NA,Num,Number of days from admission to PR9
+NIS,2013,Core,130,PRDAY10,465,467,NA,Num,Number of days from admission to PR10
+NIS,2013,Core,131,PRDAY11,468,470,NA,Num,Number of days from admission to PR11
+NIS,2013,Core,132,PRDAY12,471,473,NA,Num,Number of days from admission to PR12
+NIS,2013,Core,133,PRDAY13,474,476,NA,Num,Number of days from admission to PR13
+NIS,2013,Core,134,PRDAY14,477,479,NA,Num,Number of days from admission to PR14
+NIS,2013,Core,135,PRDAY15,480,482,NA,Num,Number of days from admission to PR15
+NIS,2013,Core,136,RACE,483,484,NA,Num,Race (uniform)
+NIS,2013,Core,137,TOTCHG,485,494,NA,Num,Total charges (cleaned)
+NIS,2013,Core,138,TRAN_IN,495,496,NA,Num,Transfer in indicator
+NIS,2013,Core,139,TRAN_OUT,497,498,NA,Num,Transfer out indicator
+NIS,2013,Core,140,YEAR,499,502,NA,Num,Calendar year
+NIS,2013,Core,141,ZIPINC_QRTL,503,504,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2014,Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2014,Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2014,Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2014,Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2014,Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2014,Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2014,Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2014,Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2014,Core,9,DRG,27,29,NA,Num,DRG in effect on discharge date
+NIS,2014,Core,10,DRG24,30,32,NA,Num,"DRG, version 24"
+NIS,2014,Core,11,DRGVER,33,34,NA,Num,DRG grouper version used on discharge date
+NIS,2014,Core,12,DRG_NoPOA,35,37,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2014,Core,13,DX1,38,42,NA,Char,Diagnosis 1
+NIS,2014,Core,14,DX2,43,47,NA,Char,Diagnosis 2
+NIS,2014,Core,15,DX3,48,52,NA,Char,Diagnosis 3
+NIS,2014,Core,16,DX4,53,57,NA,Char,Diagnosis 4
+NIS,2014,Core,17,DX5,58,62,NA,Char,Diagnosis 5
+NIS,2014,Core,18,DX6,63,67,NA,Char,Diagnosis 6
+NIS,2014,Core,19,DX7,68,72,NA,Char,Diagnosis 7
+NIS,2014,Core,20,DX8,73,77,NA,Char,Diagnosis 8
+NIS,2014,Core,21,DX9,78,82,NA,Char,Diagnosis 9
+NIS,2014,Core,22,DX10,83,87,NA,Char,Diagnosis 10
+NIS,2014,Core,23,DX11,88,92,NA,Char,Diagnosis 11
+NIS,2014,Core,24,DX12,93,97,NA,Char,Diagnosis 12
+NIS,2014,Core,25,DX13,98,102,NA,Char,Diagnosis 13
+NIS,2014,Core,26,DX14,103,107,NA,Char,Diagnosis 14
+NIS,2014,Core,27,DX15,108,112,NA,Char,Diagnosis 15
+NIS,2014,Core,28,DX16,113,117,NA,Char,Diagnosis 16
+NIS,2014,Core,29,DX17,118,122,NA,Char,Diagnosis 17
+NIS,2014,Core,30,DX18,123,127,NA,Char,Diagnosis 18
+NIS,2014,Core,31,DX19,128,132,NA,Char,Diagnosis 19
+NIS,2014,Core,32,DX20,133,137,NA,Char,Diagnosis 20
+NIS,2014,Core,33,DX21,138,142,NA,Char,Diagnosis 21
+NIS,2014,Core,34,DX22,143,147,NA,Char,Diagnosis 22
+NIS,2014,Core,35,DX23,148,152,NA,Char,Diagnosis 23
+NIS,2014,Core,36,DX24,153,157,NA,Char,Diagnosis 24
+NIS,2014,Core,37,DX25,158,162,NA,Char,Diagnosis 25
+NIS,2014,Core,38,DX26,163,167,NA,Char,Diagnosis 26
+NIS,2014,Core,39,DX27,168,172,NA,Char,Diagnosis 27
+NIS,2014,Core,40,DX28,173,177,NA,Char,Diagnosis 28
+NIS,2014,Core,41,DX29,178,182,NA,Char,Diagnosis 29
+NIS,2014,Core,42,DX30,183,187,NA,Char,Diagnosis 30
+NIS,2014,Core,43,DXCCS1,188,190,NA,Num,CCS: diagnosis 1
+NIS,2014,Core,44,DXCCS2,191,193,NA,Num,CCS: diagnosis 2
+NIS,2014,Core,45,DXCCS3,194,196,NA,Num,CCS: diagnosis 3
+NIS,2014,Core,46,DXCCS4,197,199,NA,Num,CCS: diagnosis 4
+NIS,2014,Core,47,DXCCS5,200,202,NA,Num,CCS: diagnosis 5
+NIS,2014,Core,48,DXCCS6,203,205,NA,Num,CCS: diagnosis 6
+NIS,2014,Core,49,DXCCS7,206,208,NA,Num,CCS: diagnosis 7
+NIS,2014,Core,50,DXCCS8,209,211,NA,Num,CCS: diagnosis 8
+NIS,2014,Core,51,DXCCS9,212,214,NA,Num,CCS: diagnosis 9
+NIS,2014,Core,52,DXCCS10,215,217,NA,Num,CCS: diagnosis 10
+NIS,2014,Core,53,DXCCS11,218,220,NA,Num,CCS: diagnosis 11
+NIS,2014,Core,54,DXCCS12,221,223,NA,Num,CCS: diagnosis 12
+NIS,2014,Core,55,DXCCS13,224,226,NA,Num,CCS: diagnosis 13
+NIS,2014,Core,56,DXCCS14,227,229,NA,Num,CCS: diagnosis 14
+NIS,2014,Core,57,DXCCS15,230,232,NA,Num,CCS: diagnosis 15
+NIS,2014,Core,58,DXCCS16,233,235,NA,Num,CCS: diagnosis 16
+NIS,2014,Core,59,DXCCS17,236,238,NA,Num,CCS: diagnosis 17
+NIS,2014,Core,60,DXCCS18,239,241,NA,Num,CCS: diagnosis 18
+NIS,2014,Core,61,DXCCS19,242,244,NA,Num,CCS: diagnosis 19
+NIS,2014,Core,62,DXCCS20,245,247,NA,Num,CCS: diagnosis 20
+NIS,2014,Core,63,DXCCS21,248,250,NA,Num,CCS: diagnosis 21
+NIS,2014,Core,64,DXCCS22,251,253,NA,Num,CCS: diagnosis 22
+NIS,2014,Core,65,DXCCS23,254,256,NA,Num,CCS: diagnosis 23
+NIS,2014,Core,66,DXCCS24,257,259,NA,Num,CCS: diagnosis 24
+NIS,2014,Core,67,DXCCS25,260,262,NA,Num,CCS: diagnosis 25
+NIS,2014,Core,68,DXCCS26,263,265,NA,Num,CCS: diagnosis 26
+NIS,2014,Core,69,DXCCS27,266,268,NA,Num,CCS: diagnosis 27
+NIS,2014,Core,70,DXCCS28,269,271,NA,Num,CCS: diagnosis 28
+NIS,2014,Core,71,DXCCS29,272,274,NA,Num,CCS: diagnosis 29
+NIS,2014,Core,72,DXCCS30,275,277,NA,Num,CCS: diagnosis 30
+NIS,2014,Core,73,ECODE1,278,282,NA,Char,E code 1
+NIS,2014,Core,74,ECODE2,283,287,NA,Char,E code 2
+NIS,2014,Core,75,ECODE3,288,292,NA,Char,E code 3
+NIS,2014,Core,76,ECODE4,293,297,NA,Char,E code 4
+NIS,2014,Core,77,ELECTIVE,298,299,NA,Num,Elective versus non-elective admission
+NIS,2014,Core,78,E_CCS1,300,303,NA,Num,CCS: E Code 1
+NIS,2014,Core,79,E_CCS2,304,307,NA,Num,CCS: E Code 2
+NIS,2014,Core,80,E_CCS3,308,311,NA,Num,CCS: E Code 3
+NIS,2014,Core,81,E_CCS4,312,315,NA,Num,CCS: E Code 4
+NIS,2014,Core,82,FEMALE,316,317,NA,Num,Indicator of sex
+NIS,2014,Core,83,HCUP_ED,318,320,NA,Num,HCUP Emergency Department service indicator
+NIS,2014,Core,84,HOSPBRTH,321,322,NA,Num,Indicator of birth in this hospital
+NIS,2014,Core,85,HOSP_DIVISION,323,324,NA,Num,Census Division of hospital
+NIS,2014,Core,86,HOSP_NIS,325,329,NA,Num,NIS hospital number
+NIS,2014,Core,87,KEY_NIS,330,339,NA,Num,NIS record number
+NIS,2014,Core,88,LOS,340,344,NA,Num,Length of stay (cleaned)
+NIS,2014,Core,89,MDC,345,346,NA,Num,MDC in effect on discharge date
+NIS,2014,Core,90,MDC24,347,348,NA,Num,"MDC, version 24"
+NIS,2014,Core,91,MDC_NoPOA,349,350,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2014,Core,92,NCHRONIC,351,352,NA,Num,Number of chronic conditions
+NIS,2014,Core,93,NDX,353,354,NA,Num,Number of diagnoses on this record
+NIS,2014,Core,94,NECODE,355,357,NA,Num,Number of E codes on this record
+NIS,2014,Core,95,NEOMAT,358,359,NA,Num,Neonatal and/or maternal DX and/or PR
+NIS,2014,Core,96,NIS_STRATUM,360,363,NA,Num,NIS hospital stratum
+NIS,2014,Core,97,NPR,364,365,NA,Num,Number of procedures on this record
+NIS,2014,Core,98,ORPROC,366,367,NA,Num,Major operating room procedure indicator
+NIS,2014,Core,99,PAY1,368,369,NA,Num,Primary expected payer (uniform)
+NIS,2014,Core,100,PL_NCHS,370,372,NA,Num,Patient Location: NCHS Urban-Rural Code
+NIS,2014,Core,101,PR1,373,376,NA,Char,Procedure 1
+NIS,2014,Core,102,PR2,377,380,NA,Char,Procedure 2
+NIS,2014,Core,103,PR3,381,384,NA,Char,Procedure 3
+NIS,2014,Core,104,PR4,385,388,NA,Char,Procedure 4
+NIS,2014,Core,105,PR5,389,392,NA,Char,Procedure 5
+NIS,2014,Core,106,PR6,393,396,NA,Char,Procedure 6
+NIS,2014,Core,107,PR7,397,400,NA,Char,Procedure 7
+NIS,2014,Core,108,PR8,401,404,NA,Char,Procedure 8
+NIS,2014,Core,109,PR9,405,408,NA,Char,Procedure 9
+NIS,2014,Core,110,PR10,409,412,NA,Char,Procedure 10
+NIS,2014,Core,111,PR11,413,416,NA,Char,Procedure 11
+NIS,2014,Core,112,PR12,417,420,NA,Char,Procedure 12
+NIS,2014,Core,113,PR13,421,424,NA,Char,Procedure 13
+NIS,2014,Core,114,PR14,425,428,NA,Char,Procedure 14
+NIS,2014,Core,115,PR15,429,432,NA,Char,Procedure 15
+NIS,2014,Core,116,PRCCS1,433,435,NA,Num,CCS: procedure 1
+NIS,2014,Core,117,PRCCS2,436,438,NA,Num,CCS: procedure 2
+NIS,2014,Core,118,PRCCS3,439,441,NA,Num,CCS: procedure 3
+NIS,2014,Core,119,PRCCS4,442,444,NA,Num,CCS: procedure 4
+NIS,2014,Core,120,PRCCS5,445,447,NA,Num,CCS: procedure 5
+NIS,2014,Core,121,PRCCS6,448,450,NA,Num,CCS: procedure 6
+NIS,2014,Core,122,PRCCS7,451,453,NA,Num,CCS: procedure 7
+NIS,2014,Core,123,PRCCS8,454,456,NA,Num,CCS: procedure 8
+NIS,2014,Core,124,PRCCS9,457,459,NA,Num,CCS: procedure 9
+NIS,2014,Core,125,PRCCS10,460,462,NA,Num,CCS: procedure 10
+NIS,2014,Core,126,PRCCS11,463,465,NA,Num,CCS: procedure 11
+NIS,2014,Core,127,PRCCS12,466,468,NA,Num,CCS: procedure 12
+NIS,2014,Core,128,PRCCS13,469,471,NA,Num,CCS: procedure 13
+NIS,2014,Core,129,PRCCS14,472,474,NA,Num,CCS: procedure 14
+NIS,2014,Core,130,PRCCS15,475,477,NA,Num,CCS: procedure 15
+NIS,2014,Core,131,PRDAY1,478,480,NA,Num,Number of days from admission to PR1
+NIS,2014,Core,132,PRDAY2,481,483,NA,Num,Number of days from admission to PR2
+NIS,2014,Core,133,PRDAY3,484,486,NA,Num,Number of days from admission to PR3
+NIS,2014,Core,134,PRDAY4,487,489,NA,Num,Number of days from admission to PR4
+NIS,2014,Core,135,PRDAY5,490,492,NA,Num,Number of days from admission to PR5
+NIS,2014,Core,136,PRDAY6,493,495,NA,Num,Number of days from admission to PR6
+NIS,2014,Core,137,PRDAY7,496,498,NA,Num,Number of days from admission to PR7
+NIS,2014,Core,138,PRDAY8,499,501,NA,Num,Number of days from admission to PR8
+NIS,2014,Core,139,PRDAY9,502,504,NA,Num,Number of days from admission to PR9
+NIS,2014,Core,140,PRDAY10,505,507,NA,Num,Number of days from admission to PR10
+NIS,2014,Core,141,PRDAY11,508,510,NA,Num,Number of days from admission to PR11
+NIS,2014,Core,142,PRDAY12,511,513,NA,Num,Number of days from admission to PR12
+NIS,2014,Core,143,PRDAY13,514,516,NA,Num,Number of days from admission to PR13
+NIS,2014,Core,144,PRDAY14,517,519,NA,Num,Number of days from admission to PR14
+NIS,2014,Core,145,PRDAY15,520,522,NA,Num,Number of days from admission to PR15
+NIS,2014,Core,146,RACE,523,524,NA,Num,Race (uniform)
+NIS,2014,Core,147,SERVICELINE,525,527,NA,Num,Hospital Service Line
+NIS,2014,Core,148,TOTCHG,528,537,NA,Num,Total charges (cleaned)
+NIS,2014,Core,149,TRAN_IN,538,539,NA,Num,Transfer in indicator
+NIS,2014,Core,150,TRAN_OUT,540,541,NA,Num,Transfer out indicator
+NIS,2014,Core,151,YEAR,542,545,NA,Num,Calendar year
+NIS,2014,Core,152,ZIPINC_QRTL,546,547,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2015,NIS_2015_Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2015,NIS_2015_Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2015,NIS_2015_Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2015,NIS_2015_Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2015,NIS_2015_Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2015,NIS_2015_Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2015,NIS_2015_Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2015,NIS_2015_Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2015,NIS_2015_Core,9,ELECTIVE,27,28,NA,Num,Elective versus non-elective admission
+NIS,2015,NIS_2015_Core,10,FEMALE,29,30,NA,Num,Indicator of sex
+NIS,2015,NIS_2015_Core,11,HCUP_ED,31,33,NA,Num,HCUP Emergency Department service indicator
+NIS,2015,NIS_2015_Core,12,HOSP_DIVISION,34,35,NA,Num,Census Division of hospital
+NIS,2015,NIS_2015_Core,13,HOSP_NIS,36,40,NA,Num,NIS hospital number
+NIS,2015,NIS_2015_Core,14,KEY_NIS,41,50,NA,Num,NIS record number
+NIS,2015,NIS_2015_Core,15,LOS,51,55,NA,Num,Length of stay (cleaned)
+NIS,2015,NIS_2015_Core,16,NIS_STRATUM,56,59,NA,Num,NIS hospital stratum
+NIS,2015,NIS_2015_Core,17,PAY1,60,61,NA,Num,Primary expected payer (uniform)
+NIS,2015,NIS_2015_Core,18,PL_NCHS,62,64,NA,Num,Patient Location: NCHS Urban-Rural Code
+NIS,2015,NIS_2015_Core,19,RACE,65,66,NA,Num,Race (uniform)
+NIS,2015,NIS_2015_Core,20,TOTCHG,67,76,NA,Num,Total charges (cleaned)
+NIS,2015,NIS_2015_Core,21,TRAN_IN,77,78,NA,Num,Transfer in indicator
+NIS,2015,NIS_2015_Core,22,TRAN_OUT,79,80,NA,Num,Transfer out indicator
+NIS,2015,NIS_2015_Core,23,YEAR,81,84,NA,Num,Calendar year
+NIS,2015,NIS_2015_Core,24,ZIPINC_QRTL,85,86,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2016,NIS_2016_Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2016,NIS_2016_Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2016,NIS_2016_Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2016,NIS_2016_Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2016,NIS_2016_Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2016,NIS_2016_Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2016,NIS_2016_Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2016,NIS_2016_Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2016,NIS_2016_Core,9,DRG,27,29,NA,Num,DRG in effect on discharge date
+NIS,2016,NIS_2016_Core,10,DRGVER,30,31,NA,Num,DRG grouper version used on discharge date
+NIS,2016,NIS_2016_Core,11,DRG_NoPOA,32,34,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2016,NIS_2016_Core,12,DXVER,35,36,NA,Num,Diagnosis Version
+NIS,2016,NIS_2016_Core,13,ELECTIVE,37,38,NA,Num,Elective versus non-elective admission
+NIS,2016,NIS_2016_Core,14,FEMALE,39,40,NA,Num,Indicator of sex
+NIS,2016,NIS_2016_Core,15,HCUP_ED,41,43,NA,Num,HCUP Emergency Department service indicator
+NIS,2016,NIS_2016_Core,16,HOSP_DIVISION,44,45,NA,Num,Census Division of hospital
+NIS,2016,NIS_2016_Core,17,HOSP_NIS,46,50,NA,Num,NIS hospital number
+NIS,2016,NIS_2016_Core,18,I10_DX1,51,57,NA,Char,ICD-10-CM Diagnosis 1
+NIS,2016,NIS_2016_Core,19,I10_DX2,58,64,NA,Char,ICD-10-CM Diagnosis 2
+NIS,2016,NIS_2016_Core,20,I10_DX3,65,71,NA,Char,ICD-10-CM Diagnosis 3
+NIS,2016,NIS_2016_Core,21,I10_DX4,72,78,NA,Char,ICD-10-CM Diagnosis 4
+NIS,2016,NIS_2016_Core,22,I10_DX5,79,85,NA,Char,ICD-10-CM Diagnosis 5
+NIS,2016,NIS_2016_Core,23,I10_DX6,86,92,NA,Char,ICD-10-CM Diagnosis 6
+NIS,2016,NIS_2016_Core,24,I10_DX7,93,99,NA,Char,ICD-10-CM Diagnosis 7
+NIS,2016,NIS_2016_Core,25,I10_DX8,100,106,NA,Char,ICD-10-CM Diagnosis 8
+NIS,2016,NIS_2016_Core,26,I10_DX9,107,113,NA,Char,ICD-10-CM Diagnosis 9
+NIS,2016,NIS_2016_Core,27,I10_DX10,114,120,NA,Char,ICD-10-CM Diagnosis 10
+NIS,2016,NIS_2016_Core,28,I10_DX11,121,127,NA,Char,ICD-10-CM Diagnosis 11
+NIS,2016,NIS_2016_Core,29,I10_DX12,128,134,NA,Char,ICD-10-CM Diagnosis 12
+NIS,2016,NIS_2016_Core,30,I10_DX13,135,141,NA,Char,ICD-10-CM Diagnosis 13
+NIS,2016,NIS_2016_Core,31,I10_DX14,142,148,NA,Char,ICD-10-CM Diagnosis 14
+NIS,2016,NIS_2016_Core,32,I10_DX15,149,155,NA,Char,ICD-10-CM Diagnosis 15
+NIS,2016,NIS_2016_Core,33,I10_DX16,156,162,NA,Char,ICD-10-CM Diagnosis 16
+NIS,2016,NIS_2016_Core,34,I10_DX17,163,169,NA,Char,ICD-10-CM Diagnosis 17
+NIS,2016,NIS_2016_Core,35,I10_DX18,170,176,NA,Char,ICD-10-CM Diagnosis 18
+NIS,2016,NIS_2016_Core,36,I10_DX19,177,183,NA,Char,ICD-10-CM Diagnosis 19
+NIS,2016,NIS_2016_Core,37,I10_DX20,184,190,NA,Char,ICD-10-CM Diagnosis 20
+NIS,2016,NIS_2016_Core,38,I10_DX21,191,197,NA,Char,ICD-10-CM Diagnosis 21
+NIS,2016,NIS_2016_Core,39,I10_DX22,198,204,NA,Char,ICD-10-CM Diagnosis 22
+NIS,2016,NIS_2016_Core,40,I10_DX23,205,211,NA,Char,ICD-10-CM Diagnosis 23
+NIS,2016,NIS_2016_Core,41,I10_DX24,212,218,NA,Char,ICD-10-CM Diagnosis 24
+NIS,2016,NIS_2016_Core,42,I10_DX25,219,225,NA,Char,ICD-10-CM Diagnosis 25
+NIS,2016,NIS_2016_Core,43,I10_DX26,226,232,NA,Char,ICD-10-CM Diagnosis 26
+NIS,2016,NIS_2016_Core,44,I10_DX27,233,239,NA,Char,ICD-10-CM Diagnosis 27
+NIS,2016,NIS_2016_Core,45,I10_DX28,240,246,NA,Char,ICD-10-CM Diagnosis 28
+NIS,2016,NIS_2016_Core,46,I10_DX29,247,253,NA,Char,ICD-10-CM Diagnosis 29
+NIS,2016,NIS_2016_Core,47,I10_DX30,254,260,NA,Char,ICD-10-CM Diagnosis 30
+NIS,2016,NIS_2016_Core,48,I10_ECAUSE1,261,267,NA,Char,ICD-10-CM External cause 1
+NIS,2016,NIS_2016_Core,49,I10_ECAUSE2,268,274,NA,Char,ICD-10-CM External cause 2
+NIS,2016,NIS_2016_Core,50,I10_ECAUSE3,275,281,NA,Char,ICD-10-CM External cause 3
+NIS,2016,NIS_2016_Core,51,I10_ECAUSE4,282,288,NA,Char,ICD-10-CM External cause 4
+NIS,2016,NIS_2016_Core,52,I10_NDX,289,290,NA,Num,ICD-10-CM Number of diagnoses on this record
+NIS,2016,NIS_2016_Core,53,I10_NECAUSE,291,293,NA,Num,ICD-10-CM Number of External cause codes on this record
+NIS,2016,NIS_2016_Core,54,I10_NPR,294,295,NA,Num,ICD-10-PCS Number of procedures on this record
+NIS,2016,NIS_2016_Core,55,I10_PR1,296,302,NA,Char,ICD-10-PCS Procedure 1
+NIS,2016,NIS_2016_Core,56,I10_PR2,303,309,NA,Char,ICD-10-PCS Procedure 2
+NIS,2016,NIS_2016_Core,57,I10_PR3,310,316,NA,Char,ICD-10-PCS Procedure 3
+NIS,2016,NIS_2016_Core,58,I10_PR4,317,323,NA,Char,ICD-10-PCS Procedure 4
+NIS,2016,NIS_2016_Core,59,I10_PR5,324,330,NA,Char,ICD-10-PCS Procedure 5
+NIS,2016,NIS_2016_Core,60,I10_PR6,331,337,NA,Char,ICD-10-PCS Procedure 6
+NIS,2016,NIS_2016_Core,61,I10_PR7,338,344,NA,Char,ICD-10-PCS Procedure 7
+NIS,2016,NIS_2016_Core,62,I10_PR8,345,351,NA,Char,ICD-10-PCS Procedure 8
+NIS,2016,NIS_2016_Core,63,I10_PR9,352,358,NA,Char,ICD-10-PCS Procedure 9
+NIS,2016,NIS_2016_Core,64,I10_PR10,359,365,NA,Char,ICD-10-PCS Procedure 10
+NIS,2016,NIS_2016_Core,65,I10_PR11,366,372,NA,Char,ICD-10-PCS Procedure 11
+NIS,2016,NIS_2016_Core,66,I10_PR12,373,379,NA,Char,ICD-10-PCS Procedure 12
+NIS,2016,NIS_2016_Core,67,I10_PR13,380,386,NA,Char,ICD-10-PCS Procedure 13
+NIS,2016,NIS_2016_Core,68,I10_PR14,387,393,NA,Char,ICD-10-PCS Procedure 14
+NIS,2016,NIS_2016_Core,69,I10_PR15,394,400,NA,Char,ICD-10-PCS Procedure 15
+NIS,2016,NIS_2016_Core,70,KEY_NIS,401,410,NA,Num,NIS record number
+NIS,2016,NIS_2016_Core,71,LOS,411,415,NA,Num,Length of stay (cleaned)
+NIS,2016,NIS_2016_Core,72,MDC,416,417,NA,Num,MDC in effect on discharge date
+NIS,2016,NIS_2016_Core,73,MDC_NoPOA,418,419,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2016,NIS_2016_Core,74,NIS_STRATUM,420,423,NA,Num,NIS hospital stratum
+NIS,2016,NIS_2016_Core,75,PAY1,424,425,NA,Num,Primary expected payer (uniform)
+NIS,2016,NIS_2016_Core,76,PL_NCHS,426,428,NA,Num,Patient Location: NCHS Urban-Rural Code
+NIS,2016,NIS_2016_Core,77,PRDAY1,429,431,NA,Num,Number of days from admission to I10_PR1
+NIS,2016,NIS_2016_Core,78,PRDAY2,432,434,NA,Num,Number of days from admission to I10_PR2
+NIS,2016,NIS_2016_Core,79,PRDAY3,435,437,NA,Num,Number of days from admission to I10_PR3
+NIS,2016,NIS_2016_Core,80,PRDAY4,438,440,NA,Num,Number of days from admission to I10_PR4
+NIS,2016,NIS_2016_Core,81,PRDAY5,441,443,NA,Num,Number of days from admission to I10_PR5
+NIS,2016,NIS_2016_Core,82,PRDAY6,444,446,NA,Num,Number of days from admission to I10_PR6
+NIS,2016,NIS_2016_Core,83,PRDAY7,447,449,NA,Num,Number of days from admission to I10_PR7
+NIS,2016,NIS_2016_Core,84,PRDAY8,450,452,NA,Num,Number of days from admission to I10_PR8
+NIS,2016,NIS_2016_Core,85,PRDAY9,453,455,NA,Num,Number of days from admission to I10_PR9
+NIS,2016,NIS_2016_Core,86,PRDAY10,456,458,NA,Num,Number of days from admission to I10_PR10
+NIS,2016,NIS_2016_Core,87,PRDAY11,459,461,NA,Num,Number of days from admission to I10_PR11
+NIS,2016,NIS_2016_Core,88,PRDAY12,462,464,NA,Num,Number of days from admission to I10_PR12
+NIS,2016,NIS_2016_Core,89,PRDAY13,465,467,NA,Num,Number of days from admission to I10_PR13
+NIS,2016,NIS_2016_Core,90,PRDAY14,468,470,NA,Num,Number of days from admission to I10_PR14
+NIS,2016,NIS_2016_Core,91,PRDAY15,471,473,NA,Num,Number of days from admission to I10_PR15
+NIS,2016,NIS_2016_Core,92,PRVER,474,475,NA,Num,Procedure Version
+NIS,2016,NIS_2016_Core,93,RACE,476,477,NA,Num,Race (uniform)
+NIS,2016,NIS_2016_Core,94,TOTCHG,478,487,NA,Num,Total charges (cleaned)
+NIS,2016,NIS_2016_Core,95,TRAN_IN,488,489,NA,Num,Transfer in indicator
+NIS,2016,NIS_2016_Core,96,TRAN_OUT,490,491,NA,Num,Transfer out indicator
+NIS,2016,NIS_2016_Core,97,YEAR,492,495,NA,Num,Calendar year
+NIS,2016,NIS_2016_Core,98,ZIPINC_QRTL,496,497,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2017,NIS_2017_Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2017,NIS_2017_Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2017,NIS_2017_Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2017,NIS_2017_Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2017,NIS_2017_Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2017,NIS_2017_Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2017,NIS_2017_Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2017,NIS_2017_Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2017,NIS_2017_Core,9,DRG,27,29,NA,Num,DRG in effect on discharge date
+NIS,2017,NIS_2017_Core,10,DRGVER,30,31,NA,Num,DRG grouper version used on discharge date
+NIS,2017,NIS_2017_Core,11,DRG_NoPOA,32,34,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2017,NIS_2017_Core,12,DXVER,35,36,NA,Num,Diagnosis Version
+NIS,2017,NIS_2017_Core,13,ELECTIVE,37,38,NA,Num,Elective versus non-elective admission
+NIS,2017,NIS_2017_Core,14,FEMALE,39,40,NA,Num,Indicator of sex
+NIS,2017,NIS_2017_Core,15,HCUP_ED,41,43,NA,Num,HCUP Emergency Department service indicator
+NIS,2017,NIS_2017_Core,16,HOSP_DIVISION,44,45,NA,Num,Census Division of hospital
+NIS,2017,NIS_2017_Core,17,HOSP_NIS,46,50,NA,Num,NIS hospital number
+NIS,2017,NIS_2017_Core,18,I10_DX1,51,57,NA,Char,ICD-10-CM Diagnosis 1
+NIS,2017,NIS_2017_Core,19,I10_DX2,58,64,NA,Char,ICD-10-CM Diagnosis 2
+NIS,2017,NIS_2017_Core,20,I10_DX3,65,71,NA,Char,ICD-10-CM Diagnosis 3
+NIS,2017,NIS_2017_Core,21,I10_DX4,72,78,NA,Char,ICD-10-CM Diagnosis 4
+NIS,2017,NIS_2017_Core,22,I10_DX5,79,85,NA,Char,ICD-10-CM Diagnosis 5
+NIS,2017,NIS_2017_Core,23,I10_DX6,86,92,NA,Char,ICD-10-CM Diagnosis 6
+NIS,2017,NIS_2017_Core,24,I10_DX7,93,99,NA,Char,ICD-10-CM Diagnosis 7
+NIS,2017,NIS_2017_Core,25,I10_DX8,100,106,NA,Char,ICD-10-CM Diagnosis 8
+NIS,2017,NIS_2017_Core,26,I10_DX9,107,113,NA,Char,ICD-10-CM Diagnosis 9
+NIS,2017,NIS_2017_Core,27,I10_DX10,114,120,NA,Char,ICD-10-CM Diagnosis 10
+NIS,2017,NIS_2017_Core,28,I10_DX11,121,127,NA,Char,ICD-10-CM Diagnosis 11
+NIS,2017,NIS_2017_Core,29,I10_DX12,128,134,NA,Char,ICD-10-CM Diagnosis 12
+NIS,2017,NIS_2017_Core,30,I10_DX13,135,141,NA,Char,ICD-10-CM Diagnosis 13
+NIS,2017,NIS_2017_Core,31,I10_DX14,142,148,NA,Char,ICD-10-CM Diagnosis 14
+NIS,2017,NIS_2017_Core,32,I10_DX15,149,155,NA,Char,ICD-10-CM Diagnosis 15
+NIS,2017,NIS_2017_Core,33,I10_DX16,156,162,NA,Char,ICD-10-CM Diagnosis 16
+NIS,2017,NIS_2017_Core,34,I10_DX17,163,169,NA,Char,ICD-10-CM Diagnosis 17
+NIS,2017,NIS_2017_Core,35,I10_DX18,170,176,NA,Char,ICD-10-CM Diagnosis 18
+NIS,2017,NIS_2017_Core,36,I10_DX19,177,183,NA,Char,ICD-10-CM Diagnosis 19
+NIS,2017,NIS_2017_Core,37,I10_DX20,184,190,NA,Char,ICD-10-CM Diagnosis 20
+NIS,2017,NIS_2017_Core,38,I10_DX21,191,197,NA,Char,ICD-10-CM Diagnosis 21
+NIS,2017,NIS_2017_Core,39,I10_DX22,198,204,NA,Char,ICD-10-CM Diagnosis 22
+NIS,2017,NIS_2017_Core,40,I10_DX23,205,211,NA,Char,ICD-10-CM Diagnosis 23
+NIS,2017,NIS_2017_Core,41,I10_DX24,212,218,NA,Char,ICD-10-CM Diagnosis 24
+NIS,2017,NIS_2017_Core,42,I10_DX25,219,225,NA,Char,ICD-10-CM Diagnosis 25
+NIS,2017,NIS_2017_Core,43,I10_DX26,226,232,NA,Char,ICD-10-CM Diagnosis 26
+NIS,2017,NIS_2017_Core,44,I10_DX27,233,239,NA,Char,ICD-10-CM Diagnosis 27
+NIS,2017,NIS_2017_Core,45,I10_DX28,240,246,NA,Char,ICD-10-CM Diagnosis 28
+NIS,2017,NIS_2017_Core,46,I10_DX29,247,253,NA,Char,ICD-10-CM Diagnosis 29
+NIS,2017,NIS_2017_Core,47,I10_DX30,254,260,NA,Char,ICD-10-CM Diagnosis 30
+NIS,2017,NIS_2017_Core,48,I10_DX31,261,267,NA,Char,ICD-10-CM Diagnosis 31
+NIS,2017,NIS_2017_Core,49,I10_DX32,268,274,NA,Char,ICD-10-CM Diagnosis 32
+NIS,2017,NIS_2017_Core,50,I10_DX33,275,281,NA,Char,ICD-10-CM Diagnosis 33
+NIS,2017,NIS_2017_Core,51,I10_DX34,282,288,NA,Char,ICD-10-CM Diagnosis 34
+NIS,2017,NIS_2017_Core,52,I10_DX35,289,295,NA,Char,ICD-10-CM Diagnosis 35
+NIS,2017,NIS_2017_Core,53,I10_DX36,296,302,NA,Char,ICD-10-CM Diagnosis 36
+NIS,2017,NIS_2017_Core,54,I10_DX37,303,309,NA,Char,ICD-10-CM Diagnosis 37
+NIS,2017,NIS_2017_Core,55,I10_DX38,310,316,NA,Char,ICD-10-CM Diagnosis 38
+NIS,2017,NIS_2017_Core,56,I10_DX39,317,323,NA,Char,ICD-10-CM Diagnosis 39
+NIS,2017,NIS_2017_Core,57,I10_DX40,324,330,NA,Char,ICD-10-CM Diagnosis 40
+NIS,2017,NIS_2017_Core,58,I10_NDX,331,332,NA,Num,ICD-10-CM Number of diagnoses on this record
+NIS,2017,NIS_2017_Core,59,I10_NPR,333,334,NA,Num,ICD-10-PCS Number of procedures on this record
+NIS,2017,NIS_2017_Core,60,I10_PR1,335,341,NA,Char,ICD-10-PCS Procedure 1
+NIS,2017,NIS_2017_Core,61,I10_PR2,342,348,NA,Char,ICD-10-PCS Procedure 2
+NIS,2017,NIS_2017_Core,62,I10_PR3,349,355,NA,Char,ICD-10-PCS Procedure 3
+NIS,2017,NIS_2017_Core,63,I10_PR4,356,362,NA,Char,ICD-10-PCS Procedure 4
+NIS,2017,NIS_2017_Core,64,I10_PR5,363,369,NA,Char,ICD-10-PCS Procedure 5
+NIS,2017,NIS_2017_Core,65,I10_PR6,370,376,NA,Char,ICD-10-PCS Procedure 6
+NIS,2017,NIS_2017_Core,66,I10_PR7,377,383,NA,Char,ICD-10-PCS Procedure 7
+NIS,2017,NIS_2017_Core,67,I10_PR8,384,390,NA,Char,ICD-10-PCS Procedure 8
+NIS,2017,NIS_2017_Core,68,I10_PR9,391,397,NA,Char,ICD-10-PCS Procedure 9
+NIS,2017,NIS_2017_Core,69,I10_PR10,398,404,NA,Char,ICD-10-PCS Procedure 10
+NIS,2017,NIS_2017_Core,70,I10_PR11,405,411,NA,Char,ICD-10-PCS Procedure 11
+NIS,2017,NIS_2017_Core,71,I10_PR12,412,418,NA,Char,ICD-10-PCS Procedure 12
+NIS,2017,NIS_2017_Core,72,I10_PR13,419,425,NA,Char,ICD-10-PCS Procedure 13
+NIS,2017,NIS_2017_Core,73,I10_PR14,426,432,NA,Char,ICD-10-PCS Procedure 14
+NIS,2017,NIS_2017_Core,74,I10_PR15,433,439,NA,Char,ICD-10-PCS Procedure 15
+NIS,2017,NIS_2017_Core,75,I10_PR16,440,446,NA,Char,ICD-10-PCS Procedure 16
+NIS,2017,NIS_2017_Core,76,I10_PR17,447,453,NA,Char,ICD-10-PCS Procedure 17
+NIS,2017,NIS_2017_Core,77,I10_PR18,454,460,NA,Char,ICD-10-PCS Procedure 18
+NIS,2017,NIS_2017_Core,78,I10_PR19,461,467,NA,Char,ICD-10-PCS Procedure 19
+NIS,2017,NIS_2017_Core,79,I10_PR20,468,474,NA,Char,ICD-10-PCS Procedure 20
+NIS,2017,NIS_2017_Core,80,I10_PR21,475,481,NA,Char,ICD-10-PCS Procedure 21
+NIS,2017,NIS_2017_Core,81,I10_PR22,482,488,NA,Char,ICD-10-PCS Procedure 22
+NIS,2017,NIS_2017_Core,82,I10_PR23,489,495,NA,Char,ICD-10-PCS Procedure 23
+NIS,2017,NIS_2017_Core,83,I10_PR24,496,502,NA,Char,ICD-10-PCS Procedure 24
+NIS,2017,NIS_2017_Core,84,I10_PR25,503,509,NA,Char,ICD-10-PCS Procedure 25
+NIS,2017,NIS_2017_Core,85,KEY_NIS,510,519,NA,Num,NIS record number
+NIS,2017,NIS_2017_Core,86,LOS,520,524,NA,Num,Length of stay (cleaned)
+NIS,2017,NIS_2017_Core,87,MDC,525,526,NA,Num,MDC in effect on discharge date
+NIS,2017,NIS_2017_Core,88,MDC_NoPOA,527,528,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2017,NIS_2017_Core,89,NIS_STRATUM,529,532,NA,Num,NIS hospital stratum
+NIS,2017,NIS_2017_Core,90,PAY1,533,534,NA,Num,Primary expected payer (uniform)
+NIS,2017,NIS_2017_Core,91,PL_NCHS,535,537,NA,Num,Patient Location: NCHS Urban-Rural Code
+NIS,2017,NIS_2017_Core,92,PRDAY1,538,540,NA,Num,Number of days from admission to I10_PR1
+NIS,2017,NIS_2017_Core,93,PRDAY2,541,543,NA,Num,Number of days from admission to I10_PR2
+NIS,2017,NIS_2017_Core,94,PRDAY3,544,546,NA,Num,Number of days from admission to I10_PR3
+NIS,2017,NIS_2017_Core,95,PRDAY4,547,549,NA,Num,Number of days from admission to I10_PR4
+NIS,2017,NIS_2017_Core,96,PRDAY5,550,552,NA,Num,Number of days from admission to I10_PR5
+NIS,2017,NIS_2017_Core,97,PRDAY6,553,555,NA,Num,Number of days from admission to I10_PR6
+NIS,2017,NIS_2017_Core,98,PRDAY7,556,558,NA,Num,Number of days from admission to I10_PR7
+NIS,2017,NIS_2017_Core,99,PRDAY8,559,561,NA,Num,Number of days from admission to I10_PR8
+NIS,2017,NIS_2017_Core,100,PRDAY9,562,564,NA,Num,Number of days from admission to I10_PR9
+NIS,2017,NIS_2017_Core,101,PRDAY10,565,567,NA,Num,Number of days from admission to I10_PR10
+NIS,2017,NIS_2017_Core,102,PRDAY11,568,570,NA,Num,Number of days from admission to I10_PR11
+NIS,2017,NIS_2017_Core,103,PRDAY12,571,573,NA,Num,Number of days from admission to I10_PR12
+NIS,2017,NIS_2017_Core,104,PRDAY13,574,576,NA,Num,Number of days from admission to I10_PR13
+NIS,2017,NIS_2017_Core,105,PRDAY14,577,579,NA,Num,Number of days from admission to I10_PR14
+NIS,2017,NIS_2017_Core,106,PRDAY15,580,582,NA,Num,Number of days from admission to I10_PR15
+NIS,2017,NIS_2017_Core,107,PRDAY16,583,585,NA,Num,Number of days from admission to I10_PR16
+NIS,2017,NIS_2017_Core,108,PRDAY17,586,588,NA,Num,Number of days from admission to I10_PR17
+NIS,2017,NIS_2017_Core,109,PRDAY18,589,591,NA,Num,Number of days from admission to I10_PR18
+NIS,2017,NIS_2017_Core,110,PRDAY19,592,594,NA,Num,Number of days from admission to I10_PR19
+NIS,2017,NIS_2017_Core,111,PRDAY20,595,597,NA,Num,Number of days from admission to I10_PR20
+NIS,2017,NIS_2017_Core,112,PRDAY21,598,600,NA,Num,Number of days from admission to I10_PR21
+NIS,2017,NIS_2017_Core,113,PRDAY22,601,603,NA,Num,Number of days from admission to I10_PR22
+NIS,2017,NIS_2017_Core,114,PRDAY23,604,606,NA,Num,Number of days from admission to I10_PR23
+NIS,2017,NIS_2017_Core,115,PRDAY24,607,609,NA,Num,Number of days from admission to I10_PR24
+NIS,2017,NIS_2017_Core,116,PRDAY25,610,612,NA,Num,Number of days from admission to I10_PR25
+NIS,2017,NIS_2017_Core,117,PRVER,613,614,NA,Num,Procedure Version
+NIS,2017,NIS_2017_Core,118,RACE,615,616,NA,Num,Race (uniform)
+NIS,2017,NIS_2017_Core,119,TOTCHG,617,626,NA,Num,Total charges (cleaned)
+NIS,2017,NIS_2017_Core,120,TRAN_IN,627,628,NA,Num,Transfer in indicator
+NIS,2017,NIS_2017_Core,121,TRAN_OUT,629,630,NA,Num,Transfer out indicator
+NIS,2017,NIS_2017_Core,122,YEAR,631,634,NA,Num,Calendar year
+NIS,2017,NIS_2017_Core,123,ZIPINC_QRTL,635,636,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2018,NIS_2018_Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2018,NIS_2018_Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2018,NIS_2018_Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2018,NIS_2018_Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2018,NIS_2018_Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2018,NIS_2018_Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2018,NIS_2018_Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2018,NIS_2018_Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2018,NIS_2018_Core,9,DRG,27,29,NA,Num,DRG in effect on discharge date
+NIS,2018,NIS_2018_Core,10,DRGVER,30,31,NA,Num,DRG grouper version used on discharge date
+NIS,2018,NIS_2018_Core,11,DRG_NoPOA,32,34,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2018,NIS_2018_Core,12,ELECTIVE,35,36,NA,Num,Elective versus non-elective admission
+NIS,2018,NIS_2018_Core,13,FEMALE,37,38,NA,Num,Indicator of sex
+NIS,2018,NIS_2018_Core,14,HCUP_ED,39,41,NA,Num,HCUP Emergency Department service indicator
+NIS,2018,NIS_2018_Core,15,HOSP_DIVISION,42,43,NA,Num,Census Division of hospital
+NIS,2018,NIS_2018_Core,16,HOSP_NIS,44,48,NA,Num,NIS hospital number
+NIS,2018,NIS_2018_Core,17,I10_DX1,49,55,NA,Char,ICD-10-CM Diagnosis 1
+NIS,2018,NIS_2018_Core,18,I10_DX2,56,62,NA,Char,ICD-10-CM Diagnosis 2
+NIS,2018,NIS_2018_Core,19,I10_DX3,63,69,NA,Char,ICD-10-CM Diagnosis 3
+NIS,2018,NIS_2018_Core,20,I10_DX4,70,76,NA,Char,ICD-10-CM Diagnosis 4
+NIS,2018,NIS_2018_Core,21,I10_DX5,77,83,NA,Char,ICD-10-CM Diagnosis 5
+NIS,2018,NIS_2018_Core,22,I10_DX6,84,90,NA,Char,ICD-10-CM Diagnosis 6
+NIS,2018,NIS_2018_Core,23,I10_DX7,91,97,NA,Char,ICD-10-CM Diagnosis 7
+NIS,2018,NIS_2018_Core,24,I10_DX8,98,104,NA,Char,ICD-10-CM Diagnosis 8
+NIS,2018,NIS_2018_Core,25,I10_DX9,105,111,NA,Char,ICD-10-CM Diagnosis 9
+NIS,2018,NIS_2018_Core,26,I10_DX10,112,118,NA,Char,ICD-10-CM Diagnosis 10
+NIS,2018,NIS_2018_Core,27,I10_DX11,119,125,NA,Char,ICD-10-CM Diagnosis 11
+NIS,2018,NIS_2018_Core,28,I10_DX12,126,132,NA,Char,ICD-10-CM Diagnosis 12
+NIS,2018,NIS_2018_Core,29,I10_DX13,133,139,NA,Char,ICD-10-CM Diagnosis 13
+NIS,2018,NIS_2018_Core,30,I10_DX14,140,146,NA,Char,ICD-10-CM Diagnosis 14
+NIS,2018,NIS_2018_Core,31,I10_DX15,147,153,NA,Char,ICD-10-CM Diagnosis 15
+NIS,2018,NIS_2018_Core,32,I10_DX16,154,160,NA,Char,ICD-10-CM Diagnosis 16
+NIS,2018,NIS_2018_Core,33,I10_DX17,161,167,NA,Char,ICD-10-CM Diagnosis 17
+NIS,2018,NIS_2018_Core,34,I10_DX18,168,174,NA,Char,ICD-10-CM Diagnosis 18
+NIS,2018,NIS_2018_Core,35,I10_DX19,175,181,NA,Char,ICD-10-CM Diagnosis 19
+NIS,2018,NIS_2018_Core,36,I10_DX20,182,188,NA,Char,ICD-10-CM Diagnosis 20
+NIS,2018,NIS_2018_Core,37,I10_DX21,189,195,NA,Char,ICD-10-CM Diagnosis 21
+NIS,2018,NIS_2018_Core,38,I10_DX22,196,202,NA,Char,ICD-10-CM Diagnosis 22
+NIS,2018,NIS_2018_Core,39,I10_DX23,203,209,NA,Char,ICD-10-CM Diagnosis 23
+NIS,2018,NIS_2018_Core,40,I10_DX24,210,216,NA,Char,ICD-10-CM Diagnosis 24
+NIS,2018,NIS_2018_Core,41,I10_DX25,217,223,NA,Char,ICD-10-CM Diagnosis 25
+NIS,2018,NIS_2018_Core,42,I10_DX26,224,230,NA,Char,ICD-10-CM Diagnosis 26
+NIS,2018,NIS_2018_Core,43,I10_DX27,231,237,NA,Char,ICD-10-CM Diagnosis 27
+NIS,2018,NIS_2018_Core,44,I10_DX28,238,244,NA,Char,ICD-10-CM Diagnosis 28
+NIS,2018,NIS_2018_Core,45,I10_DX29,245,251,NA,Char,ICD-10-CM Diagnosis 29
+NIS,2018,NIS_2018_Core,46,I10_DX30,252,258,NA,Char,ICD-10-CM Diagnosis 30
+NIS,2018,NIS_2018_Core,47,I10_DX31,259,265,NA,Char,ICD-10-CM Diagnosis 31
+NIS,2018,NIS_2018_Core,48,I10_DX32,266,272,NA,Char,ICD-10-CM Diagnosis 32
+NIS,2018,NIS_2018_Core,49,I10_DX33,273,279,NA,Char,ICD-10-CM Diagnosis 33
+NIS,2018,NIS_2018_Core,50,I10_DX34,280,286,NA,Char,ICD-10-CM Diagnosis 34
+NIS,2018,NIS_2018_Core,51,I10_DX35,287,293,NA,Char,ICD-10-CM Diagnosis 35
+NIS,2018,NIS_2018_Core,52,I10_DX36,294,300,NA,Char,ICD-10-CM Diagnosis 36
+NIS,2018,NIS_2018_Core,53,I10_DX37,301,307,NA,Char,ICD-10-CM Diagnosis 37
+NIS,2018,NIS_2018_Core,54,I10_DX38,308,314,NA,Char,ICD-10-CM Diagnosis 38
+NIS,2018,NIS_2018_Core,55,I10_DX39,315,321,NA,Char,ICD-10-CM Diagnosis 39
+NIS,2018,NIS_2018_Core,56,I10_DX40,322,328,NA,Char,ICD-10-CM Diagnosis 40
+NIS,2018,NIS_2018_Core,57,I10_NDX,329,330,NA,Num,ICD-10-CM Number of diagnoses on this record
+NIS,2018,NIS_2018_Core,58,I10_NPR,331,332,NA,Num,ICD-10-PCS Number of procedures on this record
+NIS,2018,NIS_2018_Core,59,I10_PR1,333,339,NA,Char,ICD-10-PCS Procedure 1
+NIS,2018,NIS_2018_Core,60,I10_PR2,340,346,NA,Char,ICD-10-PCS Procedure 2
+NIS,2018,NIS_2018_Core,61,I10_PR3,347,353,NA,Char,ICD-10-PCS Procedure 3
+NIS,2018,NIS_2018_Core,62,I10_PR4,354,360,NA,Char,ICD-10-PCS Procedure 4
+NIS,2018,NIS_2018_Core,63,I10_PR5,361,367,NA,Char,ICD-10-PCS Procedure 5
+NIS,2018,NIS_2018_Core,64,I10_PR6,368,374,NA,Char,ICD-10-PCS Procedure 6
+NIS,2018,NIS_2018_Core,65,I10_PR7,375,381,NA,Char,ICD-10-PCS Procedure 7
+NIS,2018,NIS_2018_Core,66,I10_PR8,382,388,NA,Char,ICD-10-PCS Procedure 8
+NIS,2018,NIS_2018_Core,67,I10_PR9,389,395,NA,Char,ICD-10-PCS Procedure 9
+NIS,2018,NIS_2018_Core,68,I10_PR10,396,402,NA,Char,ICD-10-PCS Procedure 10
+NIS,2018,NIS_2018_Core,69,I10_PR11,403,409,NA,Char,ICD-10-PCS Procedure 11
+NIS,2018,NIS_2018_Core,70,I10_PR12,410,416,NA,Char,ICD-10-PCS Procedure 12
+NIS,2018,NIS_2018_Core,71,I10_PR13,417,423,NA,Char,ICD-10-PCS Procedure 13
+NIS,2018,NIS_2018_Core,72,I10_PR14,424,430,NA,Char,ICD-10-PCS Procedure 14
+NIS,2018,NIS_2018_Core,73,I10_PR15,431,437,NA,Char,ICD-10-PCS Procedure 15
+NIS,2018,NIS_2018_Core,74,I10_PR16,438,444,NA,Char,ICD-10-PCS Procedure 16
+NIS,2018,NIS_2018_Core,75,I10_PR17,445,451,NA,Char,ICD-10-PCS Procedure 17
+NIS,2018,NIS_2018_Core,76,I10_PR18,452,458,NA,Char,ICD-10-PCS Procedure 18
+NIS,2018,NIS_2018_Core,77,I10_PR19,459,465,NA,Char,ICD-10-PCS Procedure 19
+NIS,2018,NIS_2018_Core,78,I10_PR20,466,472,NA,Char,ICD-10-PCS Procedure 20
+NIS,2018,NIS_2018_Core,79,I10_PR21,473,479,NA,Char,ICD-10-PCS Procedure 21
+NIS,2018,NIS_2018_Core,80,I10_PR22,480,486,NA,Char,ICD-10-PCS Procedure 22
+NIS,2018,NIS_2018_Core,81,I10_PR23,487,493,NA,Char,ICD-10-PCS Procedure 23
+NIS,2018,NIS_2018_Core,82,I10_PR24,494,500,NA,Char,ICD-10-PCS Procedure 24
+NIS,2018,NIS_2018_Core,83,I10_PR25,501,507,NA,Char,ICD-10-PCS Procedure 25
+NIS,2018,NIS_2018_Core,84,KEY_NIS,508,517,NA,Num,NIS record number
+NIS,2018,NIS_2018_Core,85,LOS,518,522,NA,Num,Length of stay (cleaned)
+NIS,2018,NIS_2018_Core,86,MDC,523,524,NA,Num,MDC in effect on discharge date
+NIS,2018,NIS_2018_Core,87,MDC_NoPOA,525,526,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2018,NIS_2018_Core,88,NIS_STRATUM,527,530,NA,Num,NIS hospital stratum
+NIS,2018,NIS_2018_Core,89,PAY1,531,532,NA,Num,Primary expected payer (uniform)
+NIS,2018,NIS_2018_Core,90,PL_NCHS,533,535,NA,Num,Patient Location: NCHS Urban-Rural Code
+NIS,2018,NIS_2018_Core,91,PRDAY1,536,538,NA,Num,Number of days from admission to I10_PR1
+NIS,2018,NIS_2018_Core,92,PRDAY2,539,541,NA,Num,Number of days from admission to I10_PR2
+NIS,2018,NIS_2018_Core,93,PRDAY3,542,544,NA,Num,Number of days from admission to I10_PR3
+NIS,2018,NIS_2018_Core,94,PRDAY4,545,547,NA,Num,Number of days from admission to I10_PR4
+NIS,2018,NIS_2018_Core,95,PRDAY5,548,550,NA,Num,Number of days from admission to I10_PR5
+NIS,2018,NIS_2018_Core,96,PRDAY6,551,553,NA,Num,Number of days from admission to I10_PR6
+NIS,2018,NIS_2018_Core,97,PRDAY7,554,556,NA,Num,Number of days from admission to I10_PR7
+NIS,2018,NIS_2018_Core,98,PRDAY8,557,559,NA,Num,Number of days from admission to I10_PR8
+NIS,2018,NIS_2018_Core,99,PRDAY9,560,562,NA,Num,Number of days from admission to I10_PR9
+NIS,2018,NIS_2018_Core,100,PRDAY10,563,565,NA,Num,Number of days from admission to I10_PR10
+NIS,2018,NIS_2018_Core,101,PRDAY11,566,568,NA,Num,Number of days from admission to I10_PR11
+NIS,2018,NIS_2018_Core,102,PRDAY12,569,571,NA,Num,Number of days from admission to I10_PR12
+NIS,2018,NIS_2018_Core,103,PRDAY13,572,574,NA,Num,Number of days from admission to I10_PR13
+NIS,2018,NIS_2018_Core,104,PRDAY14,575,577,NA,Num,Number of days from admission to I10_PR14
+NIS,2018,NIS_2018_Core,105,PRDAY15,578,580,NA,Num,Number of days from admission to I10_PR15
+NIS,2018,NIS_2018_Core,106,PRDAY16,581,583,NA,Num,Number of days from admission to I10_PR16
+NIS,2018,NIS_2018_Core,107,PRDAY17,584,586,NA,Num,Number of days from admission to I10_PR17
+NIS,2018,NIS_2018_Core,108,PRDAY18,587,589,NA,Num,Number of days from admission to I10_PR18
+NIS,2018,NIS_2018_Core,109,PRDAY19,590,592,NA,Num,Number of days from admission to I10_PR19
+NIS,2018,NIS_2018_Core,110,PRDAY20,593,595,NA,Num,Number of days from admission to I10_PR20
+NIS,2018,NIS_2018_Core,111,PRDAY21,596,598,NA,Num,Number of days from admission to I10_PR21
+NIS,2018,NIS_2018_Core,112,PRDAY22,599,601,NA,Num,Number of days from admission to I10_PR22
+NIS,2018,NIS_2018_Core,113,PRDAY23,602,604,NA,Num,Number of days from admission to I10_PR23
+NIS,2018,NIS_2018_Core,114,PRDAY24,605,607,NA,Num,Number of days from admission to I10_PR24
+NIS,2018,NIS_2018_Core,115,PRDAY25,608,610,NA,Num,Number of days from admission to I10_PR25
+NIS,2018,NIS_2018_Core,116,RACE,611,612,NA,Num,Race (uniform)
+NIS,2018,NIS_2018_Core,117,TOTCHG,613,622,NA,Num,Total charges (cleaned)
+NIS,2018,NIS_2018_Core,118,TRAN_IN,623,624,NA,Num,Transfer in indicator
+NIS,2018,NIS_2018_Core,119,TRAN_OUT,625,626,NA,Num,Transfer out indicator
+NIS,2018,NIS_2018_Core,120,YEAR,627,630,NA,Num,Calendar year
+NIS,2018,NIS_2018_Core,121,ZIPINC_QRTL,631,632,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2019,NIS_2019_Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2019,NIS_2019_Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2019,NIS_2019_Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2019,NIS_2019_Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2019,NIS_2019_Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2019,NIS_2019_Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2019,NIS_2019_Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2019,NIS_2019_Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2019,NIS_2019_Core,9,DRG,27,29,NA,Num,DRG in effect on discharge date
+NIS,2019,NIS_2019_Core,10,DRGVER,30,31,NA,Num,DRG grouper version used on discharge date
+NIS,2019,NIS_2019_Core,11,DRG_NoPOA,32,34,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2019,NIS_2019_Core,12,ELECTIVE,35,36,NA,Num,Elective versus non-elective admission
+NIS,2019,NIS_2019_Core,13,FEMALE,37,38,NA,Num,Indicator of sex
+NIS,2019,NIS_2019_Core,14,HCUP_ED,39,41,NA,Num,HCUP Emergency Department service indicator
+NIS,2019,NIS_2019_Core,15,HOSP_DIVISION,42,43,NA,Num,Census Division of hospital
+NIS,2019,NIS_2019_Core,16,HOSP_NIS,44,48,NA,Num,NIS hospital number
+NIS,2019,NIS_2019_Core,17,I10_BIRTH,49,51,NA,Num,ICD-10-CM Birth Indicator
+NIS,2019,NIS_2019_Core,18,I10_DELIVERY,52,54,NA,Num,ICD-10-CM Delivery Indicator
+NIS,2019,NIS_2019_Core,19,I10_DX1,55,61,NA,Char,ICD-10-CM Diagnosis 1
+NIS,2019,NIS_2019_Core,20,I10_DX2,62,68,NA,Char,ICD-10-CM Diagnosis 2
+NIS,2019,NIS_2019_Core,21,I10_DX3,69,75,NA,Char,ICD-10-CM Diagnosis 3
+NIS,2019,NIS_2019_Core,22,I10_DX4,76,82,NA,Char,ICD-10-CM Diagnosis 4
+NIS,2019,NIS_2019_Core,23,I10_DX5,83,89,NA,Char,ICD-10-CM Diagnosis 5
+NIS,2019,NIS_2019_Core,24,I10_DX6,90,96,NA,Char,ICD-10-CM Diagnosis 6
+NIS,2019,NIS_2019_Core,25,I10_DX7,97,103,NA,Char,ICD-10-CM Diagnosis 7
+NIS,2019,NIS_2019_Core,26,I10_DX8,104,110,NA,Char,ICD-10-CM Diagnosis 8
+NIS,2019,NIS_2019_Core,27,I10_DX9,111,117,NA,Char,ICD-10-CM Diagnosis 9
+NIS,2019,NIS_2019_Core,28,I10_DX10,118,124,NA,Char,ICD-10-CM Diagnosis 10
+NIS,2019,NIS_2019_Core,29,I10_DX11,125,131,NA,Char,ICD-10-CM Diagnosis 11
+NIS,2019,NIS_2019_Core,30,I10_DX12,132,138,NA,Char,ICD-10-CM Diagnosis 12
+NIS,2019,NIS_2019_Core,31,I10_DX13,139,145,NA,Char,ICD-10-CM Diagnosis 13
+NIS,2019,NIS_2019_Core,32,I10_DX14,146,152,NA,Char,ICD-10-CM Diagnosis 14
+NIS,2019,NIS_2019_Core,33,I10_DX15,153,159,NA,Char,ICD-10-CM Diagnosis 15
+NIS,2019,NIS_2019_Core,34,I10_DX16,160,166,NA,Char,ICD-10-CM Diagnosis 16
+NIS,2019,NIS_2019_Core,35,I10_DX17,167,173,NA,Char,ICD-10-CM Diagnosis 17
+NIS,2019,NIS_2019_Core,36,I10_DX18,174,180,NA,Char,ICD-10-CM Diagnosis 18
+NIS,2019,NIS_2019_Core,37,I10_DX19,181,187,NA,Char,ICD-10-CM Diagnosis 19
+NIS,2019,NIS_2019_Core,38,I10_DX20,188,194,NA,Char,ICD-10-CM Diagnosis 20
+NIS,2019,NIS_2019_Core,39,I10_DX21,195,201,NA,Char,ICD-10-CM Diagnosis 21
+NIS,2019,NIS_2019_Core,40,I10_DX22,202,208,NA,Char,ICD-10-CM Diagnosis 22
+NIS,2019,NIS_2019_Core,41,I10_DX23,209,215,NA,Char,ICD-10-CM Diagnosis 23
+NIS,2019,NIS_2019_Core,42,I10_DX24,216,222,NA,Char,ICD-10-CM Diagnosis 24
+NIS,2019,NIS_2019_Core,43,I10_DX25,223,229,NA,Char,ICD-10-CM Diagnosis 25
+NIS,2019,NIS_2019_Core,44,I10_DX26,230,236,NA,Char,ICD-10-CM Diagnosis 26
+NIS,2019,NIS_2019_Core,45,I10_DX27,237,243,NA,Char,ICD-10-CM Diagnosis 27
+NIS,2019,NIS_2019_Core,46,I10_DX28,244,250,NA,Char,ICD-10-CM Diagnosis 28
+NIS,2019,NIS_2019_Core,47,I10_DX29,251,257,NA,Char,ICD-10-CM Diagnosis 29
+NIS,2019,NIS_2019_Core,48,I10_DX30,258,264,NA,Char,ICD-10-CM Diagnosis 30
+NIS,2019,NIS_2019_Core,49,I10_DX31,265,271,NA,Char,ICD-10-CM Diagnosis 31
+NIS,2019,NIS_2019_Core,50,I10_DX32,272,278,NA,Char,ICD-10-CM Diagnosis 32
+NIS,2019,NIS_2019_Core,51,I10_DX33,279,285,NA,Char,ICD-10-CM Diagnosis 33
+NIS,2019,NIS_2019_Core,52,I10_DX34,286,292,NA,Char,ICD-10-CM Diagnosis 34
+NIS,2019,NIS_2019_Core,53,I10_DX35,293,299,NA,Char,ICD-10-CM Diagnosis 35
+NIS,2019,NIS_2019_Core,54,I10_DX36,300,306,NA,Char,ICD-10-CM Diagnosis 36
+NIS,2019,NIS_2019_Core,55,I10_DX37,307,313,NA,Char,ICD-10-CM Diagnosis 37
+NIS,2019,NIS_2019_Core,56,I10_DX38,314,320,NA,Char,ICD-10-CM Diagnosis 38
+NIS,2019,NIS_2019_Core,57,I10_DX39,321,327,NA,Char,ICD-10-CM Diagnosis 39
+NIS,2019,NIS_2019_Core,58,I10_DX40,328,334,NA,Char,ICD-10-CM Diagnosis 40
+NIS,2019,NIS_2019_Core,59,I10_INJURY,335,336,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NIS,2019,NIS_2019_Core,60,I10_MULTINJURY,337,338,NA,Num,Multiple ICD-10-CM injuries reported on record
+NIS,2019,NIS_2019_Core,61,I10_NDX,339,340,NA,Num,ICD-10-CM Number of diagnoses on this record
+NIS,2019,NIS_2019_Core,62,I10_NPR,341,342,NA,Num,ICD-10-PCS Number of procedures on this record
+NIS,2019,NIS_2019_Core,63,I10_PR1,343,349,NA,Char,ICD-10-PCS Procedure 1
+NIS,2019,NIS_2019_Core,64,I10_PR2,350,356,NA,Char,ICD-10-PCS Procedure 2
+NIS,2019,NIS_2019_Core,65,I10_PR3,357,363,NA,Char,ICD-10-PCS Procedure 3
+NIS,2019,NIS_2019_Core,66,I10_PR4,364,370,NA,Char,ICD-10-PCS Procedure 4
+NIS,2019,NIS_2019_Core,67,I10_PR5,371,377,NA,Char,ICD-10-PCS Procedure 5
+NIS,2019,NIS_2019_Core,68,I10_PR6,378,384,NA,Char,ICD-10-PCS Procedure 6
+NIS,2019,NIS_2019_Core,69,I10_PR7,385,391,NA,Char,ICD-10-PCS Procedure 7
+NIS,2019,NIS_2019_Core,70,I10_PR8,392,398,NA,Char,ICD-10-PCS Procedure 8
+NIS,2019,NIS_2019_Core,71,I10_PR9,399,405,NA,Char,ICD-10-PCS Procedure 9
+NIS,2019,NIS_2019_Core,72,I10_PR10,406,412,NA,Char,ICD-10-PCS Procedure 10
+NIS,2019,NIS_2019_Core,73,I10_PR11,413,419,NA,Char,ICD-10-PCS Procedure 11
+NIS,2019,NIS_2019_Core,74,I10_PR12,420,426,NA,Char,ICD-10-PCS Procedure 12
+NIS,2019,NIS_2019_Core,75,I10_PR13,427,433,NA,Char,ICD-10-PCS Procedure 13
+NIS,2019,NIS_2019_Core,76,I10_PR14,434,440,NA,Char,ICD-10-PCS Procedure 14
+NIS,2019,NIS_2019_Core,77,I10_PR15,441,447,NA,Char,ICD-10-PCS Procedure 15
+NIS,2019,NIS_2019_Core,78,I10_PR16,448,454,NA,Char,ICD-10-PCS Procedure 16
+NIS,2019,NIS_2019_Core,79,I10_PR17,455,461,NA,Char,ICD-10-PCS Procedure 17
+NIS,2019,NIS_2019_Core,80,I10_PR18,462,468,NA,Char,ICD-10-PCS Procedure 18
+NIS,2019,NIS_2019_Core,81,I10_PR19,469,475,NA,Char,ICD-10-PCS Procedure 19
+NIS,2019,NIS_2019_Core,82,I10_PR20,476,482,NA,Char,ICD-10-PCS Procedure 20
+NIS,2019,NIS_2019_Core,83,I10_PR21,483,489,NA,Char,ICD-10-PCS Procedure 21
+NIS,2019,NIS_2019_Core,84,I10_PR22,490,496,NA,Char,ICD-10-PCS Procedure 22
+NIS,2019,NIS_2019_Core,85,I10_PR23,497,503,NA,Char,ICD-10-PCS Procedure 23
+NIS,2019,NIS_2019_Core,86,I10_PR24,504,510,NA,Char,ICD-10-PCS Procedure 24
+NIS,2019,NIS_2019_Core,87,I10_PR25,511,517,NA,Char,ICD-10-PCS Procedure 25
+NIS,2019,NIS_2019_Core,88,I10_SERVICELINE,518,520,NA,Num,ICD-10-CM/PCS Hospital Service Line
+NIS,2019,NIS_2019_Core,89,KEY_NIS,521,530,NA,Num,NIS record number
+NIS,2019,NIS_2019_Core,90,LOS,531,535,NA,Num,Length of stay (cleaned)
+NIS,2019,NIS_2019_Core,91,MDC,536,537,NA,Num,MDC in effect on discharge date
+NIS,2019,NIS_2019_Core,92,MDC_NoPOA,538,539,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2019,NIS_2019_Core,93,NIS_STRATUM,540,543,NA,Num,NIS hospital stratum
+NIS,2019,NIS_2019_Core,94,PAY1,544,545,NA,Num,Primary expected payer (uniform)
+NIS,2019,NIS_2019_Core,95,PCLASS_ORPROC,546,547,NA,Num,Indicates operating room (major diagnostic or therapeutic) procedure on the record
+NIS,2019,NIS_2019_Core,96,PL_NCHS,548,550,NA,Num,Patient Location: NCHS Urban-Rural Code
+NIS,2019,NIS_2019_Core,97,PRDAY1,551,553,NA,Num,Number of days from admission to I10_PR1
+NIS,2019,NIS_2019_Core,98,PRDAY2,554,556,NA,Num,Number of days from admission to I10_PR2
+NIS,2019,NIS_2019_Core,99,PRDAY3,557,559,NA,Num,Number of days from admission to I10_PR3
+NIS,2019,NIS_2019_Core,100,PRDAY4,560,562,NA,Num,Number of days from admission to I10_PR4
+NIS,2019,NIS_2019_Core,101,PRDAY5,563,565,NA,Num,Number of days from admission to I10_PR5
+NIS,2019,NIS_2019_Core,102,PRDAY6,566,568,NA,Num,Number of days from admission to I10_PR6
+NIS,2019,NIS_2019_Core,103,PRDAY7,569,571,NA,Num,Number of days from admission to I10_PR7
+NIS,2019,NIS_2019_Core,104,PRDAY8,572,574,NA,Num,Number of days from admission to I10_PR8
+NIS,2019,NIS_2019_Core,105,PRDAY9,575,577,NA,Num,Number of days from admission to I10_PR9
+NIS,2019,NIS_2019_Core,106,PRDAY10,578,580,NA,Num,Number of days from admission to I10_PR10
+NIS,2019,NIS_2019_Core,107,PRDAY11,581,583,NA,Num,Number of days from admission to I10_PR11
+NIS,2019,NIS_2019_Core,108,PRDAY12,584,586,NA,Num,Number of days from admission to I10_PR12
+NIS,2019,NIS_2019_Core,109,PRDAY13,587,589,NA,Num,Number of days from admission to I10_PR13
+NIS,2019,NIS_2019_Core,110,PRDAY14,590,592,NA,Num,Number of days from admission to I10_PR14
+NIS,2019,NIS_2019_Core,111,PRDAY15,593,595,NA,Num,Number of days from admission to I10_PR15
+NIS,2019,NIS_2019_Core,112,PRDAY16,596,598,NA,Num,Number of days from admission to I10_PR16
+NIS,2019,NIS_2019_Core,113,PRDAY17,599,601,NA,Num,Number of days from admission to I10_PR17
+NIS,2019,NIS_2019_Core,114,PRDAY18,602,604,NA,Num,Number of days from admission to I10_PR18
+NIS,2019,NIS_2019_Core,115,PRDAY19,605,607,NA,Num,Number of days from admission to I10_PR19
+NIS,2019,NIS_2019_Core,116,PRDAY20,608,610,NA,Num,Number of days from admission to I10_PR20
+NIS,2019,NIS_2019_Core,117,PRDAY21,611,613,NA,Num,Number of days from admission to I10_PR21
+NIS,2019,NIS_2019_Core,118,PRDAY22,614,616,NA,Num,Number of days from admission to I10_PR22
+NIS,2019,NIS_2019_Core,119,PRDAY23,617,619,NA,Num,Number of days from admission to I10_PR23
+NIS,2019,NIS_2019_Core,120,PRDAY24,620,622,NA,Num,Number of days from admission to I10_PR24
+NIS,2019,NIS_2019_Core,121,PRDAY25,623,625,NA,Num,Number of days from admission to I10_PR25
+NIS,2019,NIS_2019_Core,122,RACE,626,627,NA,Num,Race (uniform)
+NIS,2019,NIS_2019_Core,123,TOTCHG,628,637,NA,Num,Total charges (cleaned)
+NIS,2019,NIS_2019_Core,124,TRAN_IN,638,639,NA,Num,Transfer in indicator
+NIS,2019,NIS_2019_Core,125,TRAN_OUT,640,641,NA,Num,Transfer out indicator
+NIS,2019,NIS_2019_Core,126,YEAR,642,645,NA,Num,Calendar year
+NIS,2019,NIS_2019_Core,127,ZIPINC_QRTL,646,647,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2020,NIS_2020_Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2020,NIS_2020_Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2020,NIS_2020_Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2020,NIS_2020_Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2020,NIS_2020_Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2020,NIS_2020_Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2020,NIS_2020_Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2020,NIS_2020_Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2020,NIS_2020_Core,9,DRG,27,29,NA,Num,DRG in effect on discharge date
+NIS,2020,NIS_2020_Core,10,DRGVER,30,31,NA,Num,DRG grouper version used on discharge date
+NIS,2020,NIS_2020_Core,11,DRG_NoPOA,32,34,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2020,NIS_2020_Core,12,ELECTIVE,35,36,NA,Num,Elective versus non-elective admission
+NIS,2020,NIS_2020_Core,13,FEMALE,37,38,NA,Num,Indicator of sex
+NIS,2020,NIS_2020_Core,14,HCUP_ED,39,41,NA,Num,HCUP Emergency Department service indicator
+NIS,2020,NIS_2020_Core,15,HOSP_DIVISION,42,43,NA,Num,Census Division of hospital
+NIS,2020,NIS_2020_Core,16,HOSP_NIS,44,48,NA,Num,NIS hospital number
+NIS,2020,NIS_2020_Core,17,I10_BIRTH,49,51,NA,Num,ICD-10-CM Birth Indicator
+NIS,2020,NIS_2020_Core,18,I10_DELIVERY,52,54,NA,Num,ICD-10-CM Delivery Indicator
+NIS,2020,NIS_2020_Core,19,I10_DX1,55,61,NA,Char,ICD-10-CM Diagnosis 1
+NIS,2020,NIS_2020_Core,20,I10_DX2,62,68,NA,Char,ICD-10-CM Diagnosis 2
+NIS,2020,NIS_2020_Core,21,I10_DX3,69,75,NA,Char,ICD-10-CM Diagnosis 3
+NIS,2020,NIS_2020_Core,22,I10_DX4,76,82,NA,Char,ICD-10-CM Diagnosis 4
+NIS,2020,NIS_2020_Core,23,I10_DX5,83,89,NA,Char,ICD-10-CM Diagnosis 5
+NIS,2020,NIS_2020_Core,24,I10_DX6,90,96,NA,Char,ICD-10-CM Diagnosis 6
+NIS,2020,NIS_2020_Core,25,I10_DX7,97,103,NA,Char,ICD-10-CM Diagnosis 7
+NIS,2020,NIS_2020_Core,26,I10_DX8,104,110,NA,Char,ICD-10-CM Diagnosis 8
+NIS,2020,NIS_2020_Core,27,I10_DX9,111,117,NA,Char,ICD-10-CM Diagnosis 9
+NIS,2020,NIS_2020_Core,28,I10_DX10,118,124,NA,Char,ICD-10-CM Diagnosis 10
+NIS,2020,NIS_2020_Core,29,I10_DX11,125,131,NA,Char,ICD-10-CM Diagnosis 11
+NIS,2020,NIS_2020_Core,30,I10_DX12,132,138,NA,Char,ICD-10-CM Diagnosis 12
+NIS,2020,NIS_2020_Core,31,I10_DX13,139,145,NA,Char,ICD-10-CM Diagnosis 13
+NIS,2020,NIS_2020_Core,32,I10_DX14,146,152,NA,Char,ICD-10-CM Diagnosis 14
+NIS,2020,NIS_2020_Core,33,I10_DX15,153,159,NA,Char,ICD-10-CM Diagnosis 15
+NIS,2020,NIS_2020_Core,34,I10_DX16,160,166,NA,Char,ICD-10-CM Diagnosis 16
+NIS,2020,NIS_2020_Core,35,I10_DX17,167,173,NA,Char,ICD-10-CM Diagnosis 17
+NIS,2020,NIS_2020_Core,36,I10_DX18,174,180,NA,Char,ICD-10-CM Diagnosis 18
+NIS,2020,NIS_2020_Core,37,I10_DX19,181,187,NA,Char,ICD-10-CM Diagnosis 19
+NIS,2020,NIS_2020_Core,38,I10_DX20,188,194,NA,Char,ICD-10-CM Diagnosis 20
+NIS,2020,NIS_2020_Core,39,I10_DX21,195,201,NA,Char,ICD-10-CM Diagnosis 21
+NIS,2020,NIS_2020_Core,40,I10_DX22,202,208,NA,Char,ICD-10-CM Diagnosis 22
+NIS,2020,NIS_2020_Core,41,I10_DX23,209,215,NA,Char,ICD-10-CM Diagnosis 23
+NIS,2020,NIS_2020_Core,42,I10_DX24,216,222,NA,Char,ICD-10-CM Diagnosis 24
+NIS,2020,NIS_2020_Core,43,I10_DX25,223,229,NA,Char,ICD-10-CM Diagnosis 25
+NIS,2020,NIS_2020_Core,44,I10_DX26,230,236,NA,Char,ICD-10-CM Diagnosis 26
+NIS,2020,NIS_2020_Core,45,I10_DX27,237,243,NA,Char,ICD-10-CM Diagnosis 27
+NIS,2020,NIS_2020_Core,46,I10_DX28,244,250,NA,Char,ICD-10-CM Diagnosis 28
+NIS,2020,NIS_2020_Core,47,I10_DX29,251,257,NA,Char,ICD-10-CM Diagnosis 29
+NIS,2020,NIS_2020_Core,48,I10_DX30,258,264,NA,Char,ICD-10-CM Diagnosis 30
+NIS,2020,NIS_2020_Core,49,I10_DX31,265,271,NA,Char,ICD-10-CM Diagnosis 31
+NIS,2020,NIS_2020_Core,50,I10_DX32,272,278,NA,Char,ICD-10-CM Diagnosis 32
+NIS,2020,NIS_2020_Core,51,I10_DX33,279,285,NA,Char,ICD-10-CM Diagnosis 33
+NIS,2020,NIS_2020_Core,52,I10_DX34,286,292,NA,Char,ICD-10-CM Diagnosis 34
+NIS,2020,NIS_2020_Core,53,I10_DX35,293,299,NA,Char,ICD-10-CM Diagnosis 35
+NIS,2020,NIS_2020_Core,54,I10_DX36,300,306,NA,Char,ICD-10-CM Diagnosis 36
+NIS,2020,NIS_2020_Core,55,I10_DX37,307,313,NA,Char,ICD-10-CM Diagnosis 37
+NIS,2020,NIS_2020_Core,56,I10_DX38,314,320,NA,Char,ICD-10-CM Diagnosis 38
+NIS,2020,NIS_2020_Core,57,I10_DX39,321,327,NA,Char,ICD-10-CM Diagnosis 39
+NIS,2020,NIS_2020_Core,58,I10_DX40,328,334,NA,Char,ICD-10-CM Diagnosis 40
+NIS,2020,NIS_2020_Core,59,I10_INJURY,335,336,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NIS,2020,NIS_2020_Core,60,I10_MULTINJURY,337,338,NA,Num,Multiple ICD-10-CM injuries reported on record
+NIS,2020,NIS_2020_Core,61,I10_NDX,339,340,NA,Num,ICD-10-CM Number of diagnoses on this record
+NIS,2020,NIS_2020_Core,62,I10_NPR,341,342,NA,Num,ICD-10-PCS Number of procedures on this record
+NIS,2020,NIS_2020_Core,63,I10_PR1,343,349,NA,Char,ICD-10-PCS Procedure 1
+NIS,2020,NIS_2020_Core,64,I10_PR2,350,356,NA,Char,ICD-10-PCS Procedure 2
+NIS,2020,NIS_2020_Core,65,I10_PR3,357,363,NA,Char,ICD-10-PCS Procedure 3
+NIS,2020,NIS_2020_Core,66,I10_PR4,364,370,NA,Char,ICD-10-PCS Procedure 4
+NIS,2020,NIS_2020_Core,67,I10_PR5,371,377,NA,Char,ICD-10-PCS Procedure 5
+NIS,2020,NIS_2020_Core,68,I10_PR6,378,384,NA,Char,ICD-10-PCS Procedure 6
+NIS,2020,NIS_2020_Core,69,I10_PR7,385,391,NA,Char,ICD-10-PCS Procedure 7
+NIS,2020,NIS_2020_Core,70,I10_PR8,392,398,NA,Char,ICD-10-PCS Procedure 8
+NIS,2020,NIS_2020_Core,71,I10_PR9,399,405,NA,Char,ICD-10-PCS Procedure 9
+NIS,2020,NIS_2020_Core,72,I10_PR10,406,412,NA,Char,ICD-10-PCS Procedure 10
+NIS,2020,NIS_2020_Core,73,I10_PR11,413,419,NA,Char,ICD-10-PCS Procedure 11
+NIS,2020,NIS_2020_Core,74,I10_PR12,420,426,NA,Char,ICD-10-PCS Procedure 12
+NIS,2020,NIS_2020_Core,75,I10_PR13,427,433,NA,Char,ICD-10-PCS Procedure 13
+NIS,2020,NIS_2020_Core,76,I10_PR14,434,440,NA,Char,ICD-10-PCS Procedure 14
+NIS,2020,NIS_2020_Core,77,I10_PR15,441,447,NA,Char,ICD-10-PCS Procedure 15
+NIS,2020,NIS_2020_Core,78,I10_PR16,448,454,NA,Char,ICD-10-PCS Procedure 16
+NIS,2020,NIS_2020_Core,79,I10_PR17,455,461,NA,Char,ICD-10-PCS Procedure 17
+NIS,2020,NIS_2020_Core,80,I10_PR18,462,468,NA,Char,ICD-10-PCS Procedure 18
+NIS,2020,NIS_2020_Core,81,I10_PR19,469,475,NA,Char,ICD-10-PCS Procedure 19
+NIS,2020,NIS_2020_Core,82,I10_PR20,476,482,NA,Char,ICD-10-PCS Procedure 20
+NIS,2020,NIS_2020_Core,83,I10_PR21,483,489,NA,Char,ICD-10-PCS Procedure 21
+NIS,2020,NIS_2020_Core,84,I10_PR22,490,496,NA,Char,ICD-10-PCS Procedure 22
+NIS,2020,NIS_2020_Core,85,I10_PR23,497,503,NA,Char,ICD-10-PCS Procedure 23
+NIS,2020,NIS_2020_Core,86,I10_PR24,504,510,NA,Char,ICD-10-PCS Procedure 24
+NIS,2020,NIS_2020_Core,87,I10_PR25,511,517,NA,Char,ICD-10-PCS Procedure 25
+NIS,2020,NIS_2020_Core,88,I10_SERVICELINE,518,520,NA,Num,ICD-10-CM/PCS Hospital Service Line
+NIS,2020,NIS_2020_Core,89,KEY_NIS,521,530,NA,Num,NIS record number
+NIS,2020,NIS_2020_Core,90,LOS,531,535,NA,Num,Length of stay (cleaned)
+NIS,2020,NIS_2020_Core,91,MDC,536,537,NA,Num,MDC in effect on discharge date
+NIS,2020,NIS_2020_Core,92,MDC_NoPOA,538,539,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2020,NIS_2020_Core,93,NIS_STRATUM,540,543,NA,Num,NIS hospital stratum
+NIS,2020,NIS_2020_Core,94,PAY1,544,545,NA,Num,Primary expected payer (uniform)
+NIS,2020,NIS_2020_Core,95,PCLASS_ORPROC,546,547,NA,Num,Indicates operating room (major diagnostic or therapeutic) procedure on the record
+NIS,2020,NIS_2020_Core,96,PL_NCHS,548,550,NA,Num,Patient Location: NCHS Urban-Rural Code
+NIS,2020,NIS_2020_Core,97,PRDAY1,551,553,NA,Num,Number of days from admission to I10_PR1
+NIS,2020,NIS_2020_Core,98,PRDAY2,554,556,NA,Num,Number of days from admission to I10_PR2
+NIS,2020,NIS_2020_Core,99,PRDAY3,557,559,NA,Num,Number of days from admission to I10_PR3
+NIS,2020,NIS_2020_Core,100,PRDAY4,560,562,NA,Num,Number of days from admission to I10_PR4
+NIS,2020,NIS_2020_Core,101,PRDAY5,563,565,NA,Num,Number of days from admission to I10_PR5
+NIS,2020,NIS_2020_Core,102,PRDAY6,566,568,NA,Num,Number of days from admission to I10_PR6
+NIS,2020,NIS_2020_Core,103,PRDAY7,569,571,NA,Num,Number of days from admission to I10_PR7
+NIS,2020,NIS_2020_Core,104,PRDAY8,572,574,NA,Num,Number of days from admission to I10_PR8
+NIS,2020,NIS_2020_Core,105,PRDAY9,575,577,NA,Num,Number of days from admission to I10_PR9
+NIS,2020,NIS_2020_Core,106,PRDAY10,578,580,NA,Num,Number of days from admission to I10_PR10
+NIS,2020,NIS_2020_Core,107,PRDAY11,581,583,NA,Num,Number of days from admission to I10_PR11
+NIS,2020,NIS_2020_Core,108,PRDAY12,584,586,NA,Num,Number of days from admission to I10_PR12
+NIS,2020,NIS_2020_Core,109,PRDAY13,587,589,NA,Num,Number of days from admission to I10_PR13
+NIS,2020,NIS_2020_Core,110,PRDAY14,590,592,NA,Num,Number of days from admission to I10_PR14
+NIS,2020,NIS_2020_Core,111,PRDAY15,593,595,NA,Num,Number of days from admission to I10_PR15
+NIS,2020,NIS_2020_Core,112,PRDAY16,596,598,NA,Num,Number of days from admission to I10_PR16
+NIS,2020,NIS_2020_Core,113,PRDAY17,599,601,NA,Num,Number of days from admission to I10_PR17
+NIS,2020,NIS_2020_Core,114,PRDAY18,602,604,NA,Num,Number of days from admission to I10_PR18
+NIS,2020,NIS_2020_Core,115,PRDAY19,605,607,NA,Num,Number of days from admission to I10_PR19
+NIS,2020,NIS_2020_Core,116,PRDAY20,608,610,NA,Num,Number of days from admission to I10_PR20
+NIS,2020,NIS_2020_Core,117,PRDAY21,611,613,NA,Num,Number of days from admission to I10_PR21
+NIS,2020,NIS_2020_Core,118,PRDAY22,614,616,NA,Num,Number of days from admission to I10_PR22
+NIS,2020,NIS_2020_Core,119,PRDAY23,617,619,NA,Num,Number of days from admission to I10_PR23
+NIS,2020,NIS_2020_Core,120,PRDAY24,620,622,NA,Num,Number of days from admission to I10_PR24
+NIS,2020,NIS_2020_Core,121,PRDAY25,623,625,NA,Num,Number of days from admission to I10_PR25
+NIS,2020,NIS_2020_Core,122,RACE,626,627,NA,Num,Race (uniform)
+NIS,2020,NIS_2020_Core,123,TOTCHG,628,637,NA,Num,Total charges (cleaned)
+NIS,2020,NIS_2020_Core,124,TRAN_IN,638,639,NA,Num,Transfer in indicator
+NIS,2020,NIS_2020_Core,125,TRAN_OUT,640,641,NA,Num,Transfer out indicator
+NIS,2020,NIS_2020_Core,126,YEAR,642,645,NA,Num,Calendar year
+NIS,2020,NIS_2020_Core,127,ZIPINC_QRTL,646,647,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2021,NIS_2021_Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2021,NIS_2021_Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2021,NIS_2021_Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2021,NIS_2021_Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2021,NIS_2021_Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2021,NIS_2021_Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2021,NIS_2021_Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2021,NIS_2021_Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2021,NIS_2021_Core,9,DRG,27,29,NA,Num,DRG in effect on discharge date
+NIS,2021,NIS_2021_Core,10,DRGVER,30,31,NA,Num,DRG grouper version used on discharge date
+NIS,2021,NIS_2021_Core,11,DRG_NoPOA,32,34,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2021,NIS_2021_Core,12,ELECTIVE,35,36,NA,Num,Elective versus non-elective admission
+NIS,2021,NIS_2021_Core,13,FEMALE,37,38,NA,Num,Indicator of sex
+NIS,2021,NIS_2021_Core,14,HCUP_ED,39,41,NA,Num,HCUP Emergency Department service indicator
+NIS,2021,NIS_2021_Core,15,HOSP_DIVISION,42,43,NA,Num,Census Division of hospital (STRATA)
+NIS,2021,NIS_2021_Core,16,HOSP_NIS,44,48,NA,Num,NIS hospital number
+NIS,2021,NIS_2021_Core,17,I10_BIRTH,49,51,NA,Num,ICD-10-CM Birth Indicator
+NIS,2021,NIS_2021_Core,18,I10_DELIVERY,52,54,NA,Num,ICD-10-CM Delivery Indicator
+NIS,2021,NIS_2021_Core,19,I10_DX1,55,61,NA,Char,ICD-10-CM Diagnosis 1
+NIS,2021,NIS_2021_Core,20,I10_DX2,62,68,NA,Char,ICD-10-CM Diagnosis 2
+NIS,2021,NIS_2021_Core,21,I10_DX3,69,75,NA,Char,ICD-10-CM Diagnosis 3
+NIS,2021,NIS_2021_Core,22,I10_DX4,76,82,NA,Char,ICD-10-CM Diagnosis 4
+NIS,2021,NIS_2021_Core,23,I10_DX5,83,89,NA,Char,ICD-10-CM Diagnosis 5
+NIS,2021,NIS_2021_Core,24,I10_DX6,90,96,NA,Char,ICD-10-CM Diagnosis 6
+NIS,2021,NIS_2021_Core,25,I10_DX7,97,103,NA,Char,ICD-10-CM Diagnosis 7
+NIS,2021,NIS_2021_Core,26,I10_DX8,104,110,NA,Char,ICD-10-CM Diagnosis 8
+NIS,2021,NIS_2021_Core,27,I10_DX9,111,117,NA,Char,ICD-10-CM Diagnosis 9
+NIS,2021,NIS_2021_Core,28,I10_DX10,118,124,NA,Char,ICD-10-CM Diagnosis 10
+NIS,2021,NIS_2021_Core,29,I10_DX11,125,131,NA,Char,ICD-10-CM Diagnosis 11
+NIS,2021,NIS_2021_Core,30,I10_DX12,132,138,NA,Char,ICD-10-CM Diagnosis 12
+NIS,2021,NIS_2021_Core,31,I10_DX13,139,145,NA,Char,ICD-10-CM Diagnosis 13
+NIS,2021,NIS_2021_Core,32,I10_DX14,146,152,NA,Char,ICD-10-CM Diagnosis 14
+NIS,2021,NIS_2021_Core,33,I10_DX15,153,159,NA,Char,ICD-10-CM Diagnosis 15
+NIS,2021,NIS_2021_Core,34,I10_DX16,160,166,NA,Char,ICD-10-CM Diagnosis 16
+NIS,2021,NIS_2021_Core,35,I10_DX17,167,173,NA,Char,ICD-10-CM Diagnosis 17
+NIS,2021,NIS_2021_Core,36,I10_DX18,174,180,NA,Char,ICD-10-CM Diagnosis 18
+NIS,2021,NIS_2021_Core,37,I10_DX19,181,187,NA,Char,ICD-10-CM Diagnosis 19
+NIS,2021,NIS_2021_Core,38,I10_DX20,188,194,NA,Char,ICD-10-CM Diagnosis 20
+NIS,2021,NIS_2021_Core,39,I10_DX21,195,201,NA,Char,ICD-10-CM Diagnosis 21
+NIS,2021,NIS_2021_Core,40,I10_DX22,202,208,NA,Char,ICD-10-CM Diagnosis 22
+NIS,2021,NIS_2021_Core,41,I10_DX23,209,215,NA,Char,ICD-10-CM Diagnosis 23
+NIS,2021,NIS_2021_Core,42,I10_DX24,216,222,NA,Char,ICD-10-CM Diagnosis 24
+NIS,2021,NIS_2021_Core,43,I10_DX25,223,229,NA,Char,ICD-10-CM Diagnosis 25
+NIS,2021,NIS_2021_Core,44,I10_DX26,230,236,NA,Char,ICD-10-CM Diagnosis 26
+NIS,2021,NIS_2021_Core,45,I10_DX27,237,243,NA,Char,ICD-10-CM Diagnosis 27
+NIS,2021,NIS_2021_Core,46,I10_DX28,244,250,NA,Char,ICD-10-CM Diagnosis 28
+NIS,2021,NIS_2021_Core,47,I10_DX29,251,257,NA,Char,ICD-10-CM Diagnosis 29
+NIS,2021,NIS_2021_Core,48,I10_DX30,258,264,NA,Char,ICD-10-CM Diagnosis 30
+NIS,2021,NIS_2021_Core,49,I10_DX31,265,271,NA,Char,ICD-10-CM Diagnosis 31
+NIS,2021,NIS_2021_Core,50,I10_DX32,272,278,NA,Char,ICD-10-CM Diagnosis 32
+NIS,2021,NIS_2021_Core,51,I10_DX33,279,285,NA,Char,ICD-10-CM Diagnosis 33
+NIS,2021,NIS_2021_Core,52,I10_DX34,286,292,NA,Char,ICD-10-CM Diagnosis 34
+NIS,2021,NIS_2021_Core,53,I10_DX35,293,299,NA,Char,ICD-10-CM Diagnosis 35
+NIS,2021,NIS_2021_Core,54,I10_DX36,300,306,NA,Char,ICD-10-CM Diagnosis 36
+NIS,2021,NIS_2021_Core,55,I10_DX37,307,313,NA,Char,ICD-10-CM Diagnosis 37
+NIS,2021,NIS_2021_Core,56,I10_DX38,314,320,NA,Char,ICD-10-CM Diagnosis 38
+NIS,2021,NIS_2021_Core,57,I10_DX39,321,327,NA,Char,ICD-10-CM Diagnosis 39
+NIS,2021,NIS_2021_Core,58,I10_DX40,328,334,NA,Char,ICD-10-CM Diagnosis 40
+NIS,2021,NIS_2021_Core,59,I10_INJURY,335,336,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NIS,2021,NIS_2021_Core,60,I10_MULTINJURY,337,338,NA,Num,Multiple ICD-10-CM injuries reported on record
+NIS,2021,NIS_2021_Core,61,I10_NDX,339,340,NA,Num,ICD-10-CM Number of diagnoses on this record
+NIS,2021,NIS_2021_Core,62,I10_NPR,341,342,NA,Num,ICD-10-PCS Number of procedures on this record
+NIS,2021,NIS_2021_Core,63,I10_PR1,343,349,NA,Char,ICD-10-PCS Procedure 1
+NIS,2021,NIS_2021_Core,64,I10_PR2,350,356,NA,Char,ICD-10-PCS Procedure 2
+NIS,2021,NIS_2021_Core,65,I10_PR3,357,363,NA,Char,ICD-10-PCS Procedure 3
+NIS,2021,NIS_2021_Core,66,I10_PR4,364,370,NA,Char,ICD-10-PCS Procedure 4
+NIS,2021,NIS_2021_Core,67,I10_PR5,371,377,NA,Char,ICD-10-PCS Procedure 5
+NIS,2021,NIS_2021_Core,68,I10_PR6,378,384,NA,Char,ICD-10-PCS Procedure 6
+NIS,2021,NIS_2021_Core,69,I10_PR7,385,391,NA,Char,ICD-10-PCS Procedure 7
+NIS,2021,NIS_2021_Core,70,I10_PR8,392,398,NA,Char,ICD-10-PCS Procedure 8
+NIS,2021,NIS_2021_Core,71,I10_PR9,399,405,NA,Char,ICD-10-PCS Procedure 9
+NIS,2021,NIS_2021_Core,72,I10_PR10,406,412,NA,Char,ICD-10-PCS Procedure 10
+NIS,2021,NIS_2021_Core,73,I10_PR11,413,419,NA,Char,ICD-10-PCS Procedure 11
+NIS,2021,NIS_2021_Core,74,I10_PR12,420,426,NA,Char,ICD-10-PCS Procedure 12
+NIS,2021,NIS_2021_Core,75,I10_PR13,427,433,NA,Char,ICD-10-PCS Procedure 13
+NIS,2021,NIS_2021_Core,76,I10_PR14,434,440,NA,Char,ICD-10-PCS Procedure 14
+NIS,2021,NIS_2021_Core,77,I10_PR15,441,447,NA,Char,ICD-10-PCS Procedure 15
+NIS,2021,NIS_2021_Core,78,I10_PR16,448,454,NA,Char,ICD-10-PCS Procedure 16
+NIS,2021,NIS_2021_Core,79,I10_PR17,455,461,NA,Char,ICD-10-PCS Procedure 17
+NIS,2021,NIS_2021_Core,80,I10_PR18,462,468,NA,Char,ICD-10-PCS Procedure 18
+NIS,2021,NIS_2021_Core,81,I10_PR19,469,475,NA,Char,ICD-10-PCS Procedure 19
+NIS,2021,NIS_2021_Core,82,I10_PR20,476,482,NA,Char,ICD-10-PCS Procedure 20
+NIS,2021,NIS_2021_Core,83,I10_PR21,483,489,NA,Char,ICD-10-PCS Procedure 21
+NIS,2021,NIS_2021_Core,84,I10_PR22,490,496,NA,Char,ICD-10-PCS Procedure 22
+NIS,2021,NIS_2021_Core,85,I10_PR23,497,503,NA,Char,ICD-10-PCS Procedure 23
+NIS,2021,NIS_2021_Core,86,I10_PR24,504,510,NA,Char,ICD-10-PCS Procedure 24
+NIS,2021,NIS_2021_Core,87,I10_PR25,511,517,NA,Char,ICD-10-PCS Procedure 25
+NIS,2021,NIS_2021_Core,88,I10_SERVICELINE,518,520,NA,Num,ICD-10-CM/PCS Hospital Service Line
+NIS,2021,NIS_2021_Core,89,KEY_NIS,521,530,NA,Num,NIS record number
+NIS,2021,NIS_2021_Core,90,LOS,531,535,NA,Num,Length of stay (cleaned)
+NIS,2021,NIS_2021_Core,91,MDC,536,537,NA,Num,MDC in effect on discharge date
+NIS,2021,NIS_2021_Core,92,MDC_NoPOA,538,539,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2021,NIS_2021_Core,93,NIS_STRATUM,540,543,NA,Num,NIS hospital stratum
+NIS,2021,NIS_2021_Core,94,PAY1,544,545,NA,Num,Primary expected payer (uniform)
+NIS,2021,NIS_2021_Core,95,PCLASS_ORPROC,546,547,NA,Num,Indicates operating room (major diagnostic or therapeutic) procedure on the record
+NIS,2021,NIS_2021_Core,96,PL_NCHS,548,550,NA,Num,Patient Location: NCHS Urban-Rural Code
+NIS,2021,NIS_2021_Core,97,PRDAY1,551,553,NA,Num,Number of days from admission to I10_PR1
+NIS,2021,NIS_2021_Core,98,PRDAY2,554,556,NA,Num,Number of days from admission to I10_PR2
+NIS,2021,NIS_2021_Core,99,PRDAY3,557,559,NA,Num,Number of days from admission to I10_PR3
+NIS,2021,NIS_2021_Core,100,PRDAY4,560,562,NA,Num,Number of days from admission to I10_PR4
+NIS,2021,NIS_2021_Core,101,PRDAY5,563,565,NA,Num,Number of days from admission to I10_PR5
+NIS,2021,NIS_2021_Core,102,PRDAY6,566,568,NA,Num,Number of days from admission to I10_PR6
+NIS,2021,NIS_2021_Core,103,PRDAY7,569,571,NA,Num,Number of days from admission to I10_PR7
+NIS,2021,NIS_2021_Core,104,PRDAY8,572,574,NA,Num,Number of days from admission to I10_PR8
+NIS,2021,NIS_2021_Core,105,PRDAY9,575,577,NA,Num,Number of days from admission to I10_PR9
+NIS,2021,NIS_2021_Core,106,PRDAY10,578,580,NA,Num,Number of days from admission to I10_PR10
+NIS,2021,NIS_2021_Core,107,PRDAY11,581,583,NA,Num,Number of days from admission to I10_PR11
+NIS,2021,NIS_2021_Core,108,PRDAY12,584,586,NA,Num,Number of days from admission to I10_PR12
+NIS,2021,NIS_2021_Core,109,PRDAY13,587,589,NA,Num,Number of days from admission to I10_PR13
+NIS,2021,NIS_2021_Core,110,PRDAY14,590,592,NA,Num,Number of days from admission to I10_PR14
+NIS,2021,NIS_2021_Core,111,PRDAY15,593,595,NA,Num,Number of days from admission to I10_PR15
+NIS,2021,NIS_2021_Core,112,PRDAY16,596,598,NA,Num,Number of days from admission to I10_PR16
+NIS,2021,NIS_2021_Core,113,PRDAY17,599,601,NA,Num,Number of days from admission to I10_PR17
+NIS,2021,NIS_2021_Core,114,PRDAY18,602,604,NA,Num,Number of days from admission to I10_PR18
+NIS,2021,NIS_2021_Core,115,PRDAY19,605,607,NA,Num,Number of days from admission to I10_PR19
+NIS,2021,NIS_2021_Core,116,PRDAY20,608,610,NA,Num,Number of days from admission to I10_PR20
+NIS,2021,NIS_2021_Core,117,PRDAY21,611,613,NA,Num,Number of days from admission to I10_PR21
+NIS,2021,NIS_2021_Core,118,PRDAY22,614,616,NA,Num,Number of days from admission to I10_PR22
+NIS,2021,NIS_2021_Core,119,PRDAY23,617,619,NA,Num,Number of days from admission to I10_PR23
+NIS,2021,NIS_2021_Core,120,PRDAY24,620,622,NA,Num,Number of days from admission to I10_PR24
+NIS,2021,NIS_2021_Core,121,PRDAY25,623,625,NA,Num,Number of days from admission to I10_PR25
+NIS,2021,NIS_2021_Core,122,RACE,626,627,NA,Num,Race (uniform)
+NIS,2021,NIS_2021_Core,123,TOTCHG,628,637,NA,Num,Total charges (cleaned)
+NIS,2021,NIS_2021_Core,124,TRAN_IN,638,639,NA,Num,Transfer in indicator
+NIS,2021,NIS_2021_Core,125,TRAN_OUT,640,641,NA,Num,Transfer out indicator
+NIS,2021,NIS_2021_Core,126,YEAR,642,645,NA,Num,Calendar year
+NIS,2021,NIS_2021_Core,127,ZIPINC_QRTL,646,647,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2022,NIS_2022_Core,1,AGE,1,3,NA,Num,Age in years at admission
+NIS,2022,NIS_2022_Core,2,AGE_NEONATE,4,5,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2022,NIS_2022_Core,3,AMONTH,6,7,NA,Num,Admission month
+NIS,2022,NIS_2022_Core,4,AWEEKEND,8,9,NA,Num,Admission day is a weekend
+NIS,2022,NIS_2022_Core,5,DIED,10,11,NA,Num,Died during hospitalization
+NIS,2022,NIS_2022_Core,6,DISCWT,12,22,7,Num,NIS discharge weight
+NIS,2022,NIS_2022_Core,7,DISPUNIFORM,23,24,NA,Num,Disposition of patient (uniform)
+NIS,2022,NIS_2022_Core,8,DQTR,25,26,NA,Num,Discharge quarter
+NIS,2022,NIS_2022_Core,9,DRG,27,29,NA,Num,DRG in effect on discharge date
+NIS,2022,NIS_2022_Core,10,DRGVER,30,31,NA,Num,DRG grouper version used on discharge date
+NIS,2022,NIS_2022_Core,11,DRG_NoPOA,32,34,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2022,NIS_2022_Core,12,ELECTIVE,35,36,NA,Num,Elective versus non-elective admission
+NIS,2022,NIS_2022_Core,13,FEMALE,37,38,NA,Num,Indicator of sex
+NIS,2022,NIS_2022_Core,14,HCUP_ED,39,41,NA,Num,HCUP Emergency Department service indicator
+NIS,2022,NIS_2022_Core,15,HOSP_DIVISION,42,43,NA,Num,Census Division of hospital (STRATA)
+NIS,2022,NIS_2022_Core,16,HOSP_NIS,44,48,NA,Num,NIS hospital number
+NIS,2022,NIS_2022_Core,17,I10_BIRTH,49,51,NA,Num,ICD-10-CM Birth Indicator
+NIS,2022,NIS_2022_Core,18,I10_DELIVERY,52,54,NA,Num,ICD-10-CM Delivery Indicator
+NIS,2022,NIS_2022_Core,19,I10_DX1,55,61,NA,Char,ICD-10-CM Diagnosis 1
+NIS,2022,NIS_2022_Core,20,I10_DX2,62,68,NA,Char,ICD-10-CM Diagnosis 2
+NIS,2022,NIS_2022_Core,21,I10_DX3,69,75,NA,Char,ICD-10-CM Diagnosis 3
+NIS,2022,NIS_2022_Core,22,I10_DX4,76,82,NA,Char,ICD-10-CM Diagnosis 4
+NIS,2022,NIS_2022_Core,23,I10_DX5,83,89,NA,Char,ICD-10-CM Diagnosis 5
+NIS,2022,NIS_2022_Core,24,I10_DX6,90,96,NA,Char,ICD-10-CM Diagnosis 6
+NIS,2022,NIS_2022_Core,25,I10_DX7,97,103,NA,Char,ICD-10-CM Diagnosis 7
+NIS,2022,NIS_2022_Core,26,I10_DX8,104,110,NA,Char,ICD-10-CM Diagnosis 8
+NIS,2022,NIS_2022_Core,27,I10_DX9,111,117,NA,Char,ICD-10-CM Diagnosis 9
+NIS,2022,NIS_2022_Core,28,I10_DX10,118,124,NA,Char,ICD-10-CM Diagnosis 10
+NIS,2022,NIS_2022_Core,29,I10_DX11,125,131,NA,Char,ICD-10-CM Diagnosis 11
+NIS,2022,NIS_2022_Core,30,I10_DX12,132,138,NA,Char,ICD-10-CM Diagnosis 12
+NIS,2022,NIS_2022_Core,31,I10_DX13,139,145,NA,Char,ICD-10-CM Diagnosis 13
+NIS,2022,NIS_2022_Core,32,I10_DX14,146,152,NA,Char,ICD-10-CM Diagnosis 14
+NIS,2022,NIS_2022_Core,33,I10_DX15,153,159,NA,Char,ICD-10-CM Diagnosis 15
+NIS,2022,NIS_2022_Core,34,I10_DX16,160,166,NA,Char,ICD-10-CM Diagnosis 16
+NIS,2022,NIS_2022_Core,35,I10_DX17,167,173,NA,Char,ICD-10-CM Diagnosis 17
+NIS,2022,NIS_2022_Core,36,I10_DX18,174,180,NA,Char,ICD-10-CM Diagnosis 18
+NIS,2022,NIS_2022_Core,37,I10_DX19,181,187,NA,Char,ICD-10-CM Diagnosis 19
+NIS,2022,NIS_2022_Core,38,I10_DX20,188,194,NA,Char,ICD-10-CM Diagnosis 20
+NIS,2022,NIS_2022_Core,39,I10_DX21,195,201,NA,Char,ICD-10-CM Diagnosis 21
+NIS,2022,NIS_2022_Core,40,I10_DX22,202,208,NA,Char,ICD-10-CM Diagnosis 22
+NIS,2022,NIS_2022_Core,41,I10_DX23,209,215,NA,Char,ICD-10-CM Diagnosis 23
+NIS,2022,NIS_2022_Core,42,I10_DX24,216,222,NA,Char,ICD-10-CM Diagnosis 24
+NIS,2022,NIS_2022_Core,43,I10_DX25,223,229,NA,Char,ICD-10-CM Diagnosis 25
+NIS,2022,NIS_2022_Core,44,I10_DX26,230,236,NA,Char,ICD-10-CM Diagnosis 26
+NIS,2022,NIS_2022_Core,45,I10_DX27,237,243,NA,Char,ICD-10-CM Diagnosis 27
+NIS,2022,NIS_2022_Core,46,I10_DX28,244,250,NA,Char,ICD-10-CM Diagnosis 28
+NIS,2022,NIS_2022_Core,47,I10_DX29,251,257,NA,Char,ICD-10-CM Diagnosis 29
+NIS,2022,NIS_2022_Core,48,I10_DX30,258,264,NA,Char,ICD-10-CM Diagnosis 30
+NIS,2022,NIS_2022_Core,49,I10_DX31,265,271,NA,Char,ICD-10-CM Diagnosis 31
+NIS,2022,NIS_2022_Core,50,I10_DX32,272,278,NA,Char,ICD-10-CM Diagnosis 32
+NIS,2022,NIS_2022_Core,51,I10_DX33,279,285,NA,Char,ICD-10-CM Diagnosis 33
+NIS,2022,NIS_2022_Core,52,I10_DX34,286,292,NA,Char,ICD-10-CM Diagnosis 34
+NIS,2022,NIS_2022_Core,53,I10_DX35,293,299,NA,Char,ICD-10-CM Diagnosis 35
+NIS,2022,NIS_2022_Core,54,I10_DX36,300,306,NA,Char,ICD-10-CM Diagnosis 36
+NIS,2022,NIS_2022_Core,55,I10_DX37,307,313,NA,Char,ICD-10-CM Diagnosis 37
+NIS,2022,NIS_2022_Core,56,I10_DX38,314,320,NA,Char,ICD-10-CM Diagnosis 38
+NIS,2022,NIS_2022_Core,57,I10_DX39,321,327,NA,Char,ICD-10-CM Diagnosis 39
+NIS,2022,NIS_2022_Core,58,I10_DX40,328,334,NA,Char,ICD-10-CM Diagnosis 40
+NIS,2022,NIS_2022_Core,59,I10_INJURY,335,336,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NIS,2022,NIS_2022_Core,60,I10_MULTINJURY,337,338,NA,Num,Multiple ICD-10-CM injuries reported on record
+NIS,2022,NIS_2022_Core,61,I10_NDX,339,340,NA,Num,ICD-10-CM Number of diagnoses on this record
+NIS,2022,NIS_2022_Core,62,I10_NPR,341,342,NA,Num,ICD-10-PCS Number of procedures on this record
+NIS,2022,NIS_2022_Core,63,I10_PR1,343,349,NA,Char,ICD-10-PCS Procedure 1
+NIS,2022,NIS_2022_Core,64,I10_PR2,350,356,NA,Char,ICD-10-PCS Procedure 2
+NIS,2022,NIS_2022_Core,65,I10_PR3,357,363,NA,Char,ICD-10-PCS Procedure 3
+NIS,2022,NIS_2022_Core,66,I10_PR4,364,370,NA,Char,ICD-10-PCS Procedure 4
+NIS,2022,NIS_2022_Core,67,I10_PR5,371,377,NA,Char,ICD-10-PCS Procedure 5
+NIS,2022,NIS_2022_Core,68,I10_PR6,378,384,NA,Char,ICD-10-PCS Procedure 6
+NIS,2022,NIS_2022_Core,69,I10_PR7,385,391,NA,Char,ICD-10-PCS Procedure 7
+NIS,2022,NIS_2022_Core,70,I10_PR8,392,398,NA,Char,ICD-10-PCS Procedure 8
+NIS,2022,NIS_2022_Core,71,I10_PR9,399,405,NA,Char,ICD-10-PCS Procedure 9
+NIS,2022,NIS_2022_Core,72,I10_PR10,406,412,NA,Char,ICD-10-PCS Procedure 10
+NIS,2022,NIS_2022_Core,73,I10_PR11,413,419,NA,Char,ICD-10-PCS Procedure 11
+NIS,2022,NIS_2022_Core,74,I10_PR12,420,426,NA,Char,ICD-10-PCS Procedure 12
+NIS,2022,NIS_2022_Core,75,I10_PR13,427,433,NA,Char,ICD-10-PCS Procedure 13
+NIS,2022,NIS_2022_Core,76,I10_PR14,434,440,NA,Char,ICD-10-PCS Procedure 14
+NIS,2022,NIS_2022_Core,77,I10_PR15,441,447,NA,Char,ICD-10-PCS Procedure 15
+NIS,2022,NIS_2022_Core,78,I10_PR16,448,454,NA,Char,ICD-10-PCS Procedure 16
+NIS,2022,NIS_2022_Core,79,I10_PR17,455,461,NA,Char,ICD-10-PCS Procedure 17
+NIS,2022,NIS_2022_Core,80,I10_PR18,462,468,NA,Char,ICD-10-PCS Procedure 18
+NIS,2022,NIS_2022_Core,81,I10_PR19,469,475,NA,Char,ICD-10-PCS Procedure 19
+NIS,2022,NIS_2022_Core,82,I10_PR20,476,482,NA,Char,ICD-10-PCS Procedure 20
+NIS,2022,NIS_2022_Core,83,I10_PR21,483,489,NA,Char,ICD-10-PCS Procedure 21
+NIS,2022,NIS_2022_Core,84,I10_PR22,490,496,NA,Char,ICD-10-PCS Procedure 22
+NIS,2022,NIS_2022_Core,85,I10_PR23,497,503,NA,Char,ICD-10-PCS Procedure 23
+NIS,2022,NIS_2022_Core,86,I10_PR24,504,510,NA,Char,ICD-10-PCS Procedure 24
+NIS,2022,NIS_2022_Core,87,I10_PR25,511,517,NA,Char,ICD-10-PCS Procedure 25
+NIS,2022,NIS_2022_Core,88,I10_SERVICELINE,518,520,NA,Num,ICD-10-CM/PCS Hospital Service Line
+NIS,2022,NIS_2022_Core,89,KEY_NIS,521,530,NA,Num,NIS record number
+NIS,2022,NIS_2022_Core,90,LOS,531,535,NA,Num,Length of stay (cleaned)
+NIS,2022,NIS_2022_Core,91,MDC,536,537,NA,Num,MDC in effect on discharge date
+NIS,2022,NIS_2022_Core,92,MDC_NoPOA,538,539,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2022,NIS_2022_Core,93,NIS_STRATUM,540,543,NA,Num,NIS hospital stratum
+NIS,2022,NIS_2022_Core,94,PAY1,544,545,NA,Num,Primary expected payer (uniform)
+NIS,2022,NIS_2022_Core,95,PCLASS_ORPROC,546,547,NA,Num,Indicates operating room (major diagnostic or therapeutic) procedure on the record
+NIS,2022,NIS_2022_Core,96,PL_NCHS,548,550,NA,Num,Patient Location: NCHS Urban-Rural Code
+NIS,2022,NIS_2022_Core,97,PRDAY1,551,553,NA,Num,Number of days from admission to I10_PR1
+NIS,2022,NIS_2022_Core,98,PRDAY2,554,556,NA,Num,Number of days from admission to I10_PR2
+NIS,2022,NIS_2022_Core,99,PRDAY3,557,559,NA,Num,Number of days from admission to I10_PR3
+NIS,2022,NIS_2022_Core,100,PRDAY4,560,562,NA,Num,Number of days from admission to I10_PR4
+NIS,2022,NIS_2022_Core,101,PRDAY5,563,565,NA,Num,Number of days from admission to I10_PR5
+NIS,2022,NIS_2022_Core,102,PRDAY6,566,568,NA,Num,Number of days from admission to I10_PR6
+NIS,2022,NIS_2022_Core,103,PRDAY7,569,571,NA,Num,Number of days from admission to I10_PR7
+NIS,2022,NIS_2022_Core,104,PRDAY8,572,574,NA,Num,Number of days from admission to I10_PR8
+NIS,2022,NIS_2022_Core,105,PRDAY9,575,577,NA,Num,Number of days from admission to I10_PR9
+NIS,2022,NIS_2022_Core,106,PRDAY10,578,580,NA,Num,Number of days from admission to I10_PR10
+NIS,2022,NIS_2022_Core,107,PRDAY11,581,583,NA,Num,Number of days from admission to I10_PR11
+NIS,2022,NIS_2022_Core,108,PRDAY12,584,586,NA,Num,Number of days from admission to I10_PR12
+NIS,2022,NIS_2022_Core,109,PRDAY13,587,589,NA,Num,Number of days from admission to I10_PR13
+NIS,2022,NIS_2022_Core,110,PRDAY14,590,592,NA,Num,Number of days from admission to I10_PR14
+NIS,2022,NIS_2022_Core,111,PRDAY15,593,595,NA,Num,Number of days from admission to I10_PR15
+NIS,2022,NIS_2022_Core,112,PRDAY16,596,598,NA,Num,Number of days from admission to I10_PR16
+NIS,2022,NIS_2022_Core,113,PRDAY17,599,601,NA,Num,Number of days from admission to I10_PR17
+NIS,2022,NIS_2022_Core,114,PRDAY18,602,604,NA,Num,Number of days from admission to I10_PR18
+NIS,2022,NIS_2022_Core,115,PRDAY19,605,607,NA,Num,Number of days from admission to I10_PR19
+NIS,2022,NIS_2022_Core,116,PRDAY20,608,610,NA,Num,Number of days from admission to I10_PR20
+NIS,2022,NIS_2022_Core,117,PRDAY21,611,613,NA,Num,Number of days from admission to I10_PR21
+NIS,2022,NIS_2022_Core,118,PRDAY22,614,616,NA,Num,Number of days from admission to I10_PR22
+NIS,2022,NIS_2022_Core,119,PRDAY23,617,619,NA,Num,Number of days from admission to I10_PR23
+NIS,2022,NIS_2022_Core,120,PRDAY24,620,622,NA,Num,Number of days from admission to I10_PR24
+NIS,2022,NIS_2022_Core,121,PRDAY25,623,625,NA,Num,Number of days from admission to I10_PR25
+NIS,2022,NIS_2022_Core,122,RACE,626,627,NA,Num,Race (uniform)
+NIS,2022,NIS_2022_Core,123,TOTCHG,628,637,NA,Num,Total charges (cleaned)
+NIS,2022,NIS_2022_Core,124,TRAN_IN,638,639,NA,Num,Transfer in indicator
+NIS,2022,NIS_2022_Core,125,TRAN_OUT,640,641,NA,Num,Transfer out indicator
+NIS,2022,NIS_2022_Core,126,YEAR,642,645,NA,Num,Calendar year
+NIS,2022,NIS_2022_Core,127,ZIPINC_QRTL,646,647,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2023,NIS_2023_Core,1,HOSP_NIS,1,5,NA,Num,NIS hospital number
+NIS,2023,NIS_2023_Core,2,KEY_NIS,6,15,NA,Num,NIS record number
+NIS,2023,NIS_2023_Core,3,NIS_STRATUM,16,19,NA,Num,NIS hospital stratum
+NIS,2023,NIS_2023_Core,4,AGE,20,22,NA,Num,Age in years at admission
+NIS,2023,NIS_2023_Core,5,AGE_NEONATE,23,24,NA,Num,Neonatal age (first 28 days after birth) indicator
+NIS,2023,NIS_2023_Core,6,AMONTH,25,26,NA,Num,Admission month
+NIS,2023,NIS_2023_Core,7,AWEEKEND,27,28,NA,Num,Admission day is a weekend
+NIS,2023,NIS_2023_Core,8,DIED,29,30,NA,Num,Died during hospitalization
+NIS,2023,NIS_2023_Core,9,DISCWT,31,41,7,Num,NIS discharge weight
+NIS,2023,NIS_2023_Core,10,DISPUNIFORM,42,43,NA,Num,Disposition of patient (uniform)
+NIS,2023,NIS_2023_Core,11,DQTR,44,45,NA,Num,Discharge quarter
+NIS,2023,NIS_2023_Core,12,DRG,46,48,NA,Num,DRG in effect on discharge date
+NIS,2023,NIS_2023_Core,13,DRGVER,49,50,NA,Num,DRG grouper version used on discharge date
+NIS,2023,NIS_2023_Core,14,DRG_NoPOA,51,53,NA,Num,"DRG in use on discharge date, calculated without POA"
+NIS,2023,NIS_2023_Core,15,ELECTIVE,54,55,NA,Num,Elective versus non-elective admission
+NIS,2023,NIS_2023_Core,16,FEMALE,56,57,NA,Num,Indicator of sex
+NIS,2023,NIS_2023_Core,17,HCUP_ED,58,60,NA,Num,HCUP Emergency Department service indicator
+NIS,2023,NIS_2023_Core,18,I10_BIRTH,61,63,NA,Num,ICD-10-CM Birth Indicator
+NIS,2023,NIS_2023_Core,19,I10_DELIVERY,64,66,NA,Num,ICD-10-CM Delivery Indicator
+NIS,2023,NIS_2023_Core,20,I10_DX1,67,73,NA,Char,ICD-10-CM Diagnosis 1
+NIS,2023,NIS_2023_Core,21,I10_DX2,74,80,NA,Char,ICD-10-CM Diagnosis 2
+NIS,2023,NIS_2023_Core,22,I10_DX3,81,87,NA,Char,ICD-10-CM Diagnosis 3
+NIS,2023,NIS_2023_Core,23,I10_DX4,88,94,NA,Char,ICD-10-CM Diagnosis 4
+NIS,2023,NIS_2023_Core,24,I10_DX5,95,101,NA,Char,ICD-10-CM Diagnosis 5
+NIS,2023,NIS_2023_Core,25,I10_DX6,102,108,NA,Char,ICD-10-CM Diagnosis 6
+NIS,2023,NIS_2023_Core,26,I10_DX7,109,115,NA,Char,ICD-10-CM Diagnosis 7
+NIS,2023,NIS_2023_Core,27,I10_DX8,116,122,NA,Char,ICD-10-CM Diagnosis 8
+NIS,2023,NIS_2023_Core,28,I10_DX9,123,129,NA,Char,ICD-10-CM Diagnosis 9
+NIS,2023,NIS_2023_Core,29,I10_DX10,130,136,NA,Char,ICD-10-CM Diagnosis 10
+NIS,2023,NIS_2023_Core,30,I10_DX11,137,143,NA,Char,ICD-10-CM Diagnosis 11
+NIS,2023,NIS_2023_Core,31,I10_DX12,144,150,NA,Char,ICD-10-CM Diagnosis 12
+NIS,2023,NIS_2023_Core,32,I10_DX13,151,157,NA,Char,ICD-10-CM Diagnosis 13
+NIS,2023,NIS_2023_Core,33,I10_DX14,158,164,NA,Char,ICD-10-CM Diagnosis 14
+NIS,2023,NIS_2023_Core,34,I10_DX15,165,171,NA,Char,ICD-10-CM Diagnosis 15
+NIS,2023,NIS_2023_Core,35,I10_DX16,172,178,NA,Char,ICD-10-CM Diagnosis 16
+NIS,2023,NIS_2023_Core,36,I10_DX17,179,185,NA,Char,ICD-10-CM Diagnosis 17
+NIS,2023,NIS_2023_Core,37,I10_DX18,186,192,NA,Char,ICD-10-CM Diagnosis 18
+NIS,2023,NIS_2023_Core,38,I10_DX19,193,199,NA,Char,ICD-10-CM Diagnosis 19
+NIS,2023,NIS_2023_Core,39,I10_DX20,200,206,NA,Char,ICD-10-CM Diagnosis 20
+NIS,2023,NIS_2023_Core,40,I10_DX21,207,213,NA,Char,ICD-10-CM Diagnosis 21
+NIS,2023,NIS_2023_Core,41,I10_DX22,214,220,NA,Char,ICD-10-CM Diagnosis 22
+NIS,2023,NIS_2023_Core,42,I10_DX23,221,227,NA,Char,ICD-10-CM Diagnosis 23
+NIS,2023,NIS_2023_Core,43,I10_DX24,228,234,NA,Char,ICD-10-CM Diagnosis 24
+NIS,2023,NIS_2023_Core,44,I10_DX25,235,241,NA,Char,ICD-10-CM Diagnosis 25
+NIS,2023,NIS_2023_Core,45,I10_DX26,242,248,NA,Char,ICD-10-CM Diagnosis 26
+NIS,2023,NIS_2023_Core,46,I10_DX27,249,255,NA,Char,ICD-10-CM Diagnosis 27
+NIS,2023,NIS_2023_Core,47,I10_DX28,256,262,NA,Char,ICD-10-CM Diagnosis 28
+NIS,2023,NIS_2023_Core,48,I10_DX29,263,269,NA,Char,ICD-10-CM Diagnosis 29
+NIS,2023,NIS_2023_Core,49,I10_DX30,270,276,NA,Char,ICD-10-CM Diagnosis 30
+NIS,2023,NIS_2023_Core,50,I10_DX31,277,283,NA,Char,ICD-10-CM Diagnosis 31
+NIS,2023,NIS_2023_Core,51,I10_DX32,284,290,NA,Char,ICD-10-CM Diagnosis 32
+NIS,2023,NIS_2023_Core,52,I10_DX33,291,297,NA,Char,ICD-10-CM Diagnosis 33
+NIS,2023,NIS_2023_Core,53,I10_DX34,298,304,NA,Char,ICD-10-CM Diagnosis 34
+NIS,2023,NIS_2023_Core,54,I10_DX35,305,311,NA,Char,ICD-10-CM Diagnosis 35
+NIS,2023,NIS_2023_Core,55,I10_DX36,312,318,NA,Char,ICD-10-CM Diagnosis 36
+NIS,2023,NIS_2023_Core,56,I10_DX37,319,325,NA,Char,ICD-10-CM Diagnosis 37
+NIS,2023,NIS_2023_Core,57,I10_DX38,326,332,NA,Char,ICD-10-CM Diagnosis 38
+NIS,2023,NIS_2023_Core,58,I10_DX39,333,339,NA,Char,ICD-10-CM Diagnosis 39
+NIS,2023,NIS_2023_Core,59,I10_DX40,340,346,NA,Char,ICD-10-CM Diagnosis 40
+NIS,2023,NIS_2023_Core,60,I10_INJURY,347,348,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NIS,2023,NIS_2023_Core,61,I10_MULTINJURY,349,350,NA,Num,Multiple ICD-10-CM injuries reported on record
+NIS,2023,NIS_2023_Core,62,I10_NDX,351,352,NA,Num,ICD-10-CM Number of diagnoses on this record
+NIS,2023,NIS_2023_Core,63,I10_NPR,353,354,NA,Num,ICD-10-PCS Number of procedures on this record
+NIS,2023,NIS_2023_Core,64,I10_PR1,355,361,NA,Char,ICD-10-PCS Procedure 1
+NIS,2023,NIS_2023_Core,65,I10_PR2,362,368,NA,Char,ICD-10-PCS Procedure 2
+NIS,2023,NIS_2023_Core,66,I10_PR3,369,375,NA,Char,ICD-10-PCS Procedure 3
+NIS,2023,NIS_2023_Core,67,I10_PR4,376,382,NA,Char,ICD-10-PCS Procedure 4
+NIS,2023,NIS_2023_Core,68,I10_PR5,383,389,NA,Char,ICD-10-PCS Procedure 5
+NIS,2023,NIS_2023_Core,69,I10_PR6,390,396,NA,Char,ICD-10-PCS Procedure 6
+NIS,2023,NIS_2023_Core,70,I10_PR7,397,403,NA,Char,ICD-10-PCS Procedure 7
+NIS,2023,NIS_2023_Core,71,I10_PR8,404,410,NA,Char,ICD-10-PCS Procedure 8
+NIS,2023,NIS_2023_Core,72,I10_PR9,411,417,NA,Char,ICD-10-PCS Procedure 9
+NIS,2023,NIS_2023_Core,73,I10_PR10,418,424,NA,Char,ICD-10-PCS Procedure 10
+NIS,2023,NIS_2023_Core,74,I10_PR11,425,431,NA,Char,ICD-10-PCS Procedure 11
+NIS,2023,NIS_2023_Core,75,I10_PR12,432,438,NA,Char,ICD-10-PCS Procedure 12
+NIS,2023,NIS_2023_Core,76,I10_PR13,439,445,NA,Char,ICD-10-PCS Procedure 13
+NIS,2023,NIS_2023_Core,77,I10_PR14,446,452,NA,Char,ICD-10-PCS Procedure 14
+NIS,2023,NIS_2023_Core,78,I10_PR15,453,459,NA,Char,ICD-10-PCS Procedure 15
+NIS,2023,NIS_2023_Core,79,I10_PR16,460,466,NA,Char,ICD-10-PCS Procedure 16
+NIS,2023,NIS_2023_Core,80,I10_PR17,467,473,NA,Char,ICD-10-PCS Procedure 17
+NIS,2023,NIS_2023_Core,81,I10_PR18,474,480,NA,Char,ICD-10-PCS Procedure 18
+NIS,2023,NIS_2023_Core,82,I10_PR19,481,487,NA,Char,ICD-10-PCS Procedure 19
+NIS,2023,NIS_2023_Core,83,I10_PR20,488,494,NA,Char,ICD-10-PCS Procedure 20
+NIS,2023,NIS_2023_Core,84,I10_PR21,495,501,NA,Char,ICD-10-PCS Procedure 21
+NIS,2023,NIS_2023_Core,85,I10_PR22,502,508,NA,Char,ICD-10-PCS Procedure 22
+NIS,2023,NIS_2023_Core,86,I10_PR23,509,515,NA,Char,ICD-10-PCS Procedure 23
+NIS,2023,NIS_2023_Core,87,I10_PR24,516,522,NA,Char,ICD-10-PCS Procedure 24
+NIS,2023,NIS_2023_Core,88,I10_PR25,523,529,NA,Char,ICD-10-PCS Procedure 25
+NIS,2023,NIS_2023_Core,89,I10_SERVICELINE,530,532,NA,Num,ICD-10-CM/PCS Hospital Service Line
+NIS,2023,NIS_2023_Core,90,LOS,533,537,NA,Num,Length of stay (cleaned)
+NIS,2023,NIS_2023_Core,91,MDC,538,539,NA,Num,MDC in effect on discharge date
+NIS,2023,NIS_2023_Core,92,MDC_NoPOA,540,541,NA,Num,"MDC in use on discharge date, calculated without POA"
+NIS,2023,NIS_2023_Core,93,PAY1,542,543,NA,Num,Primary expected payer (uniform)
+NIS,2023,NIS_2023_Core,94,PCLASS_ORPROC,544,545,NA,Num,Indicates operating room (major diagnostic or therapeutic) procedure on the record
+NIS,2023,NIS_2023_Core,95,PRDAY1,546,548,NA,Num,Number of days from admission to I10_PR1
+NIS,2023,NIS_2023_Core,96,PRDAY2,549,551,NA,Num,Number of days from admission to I10_PR2
+NIS,2023,NIS_2023_Core,97,PRDAY3,552,554,NA,Num,Number of days from admission to I10_PR3
+NIS,2023,NIS_2023_Core,98,PRDAY4,555,557,NA,Num,Number of days from admission to I10_PR4
+NIS,2023,NIS_2023_Core,99,PRDAY5,558,560,NA,Num,Number of days from admission to I10_PR5
+NIS,2023,NIS_2023_Core,100,PRDAY6,561,563,NA,Num,Number of days from admission to I10_PR6
+NIS,2023,NIS_2023_Core,101,PRDAY7,564,566,NA,Num,Number of days from admission to I10_PR7
+NIS,2023,NIS_2023_Core,102,PRDAY8,567,569,NA,Num,Number of days from admission to I10_PR8
+NIS,2023,NIS_2023_Core,103,PRDAY9,570,572,NA,Num,Number of days from admission to I10_PR9
+NIS,2023,NIS_2023_Core,104,PRDAY10,573,575,NA,Num,Number of days from admission to I10_PR10
+NIS,2023,NIS_2023_Core,105,PRDAY11,576,578,NA,Num,Number of days from admission to I10_PR11
+NIS,2023,NIS_2023_Core,106,PRDAY12,579,581,NA,Num,Number of days from admission to I10_PR12
+NIS,2023,NIS_2023_Core,107,PRDAY13,582,584,NA,Num,Number of days from admission to I10_PR13
+NIS,2023,NIS_2023_Core,108,PRDAY14,585,587,NA,Num,Number of days from admission to I10_PR14
+NIS,2023,NIS_2023_Core,109,PRDAY15,588,590,NA,Num,Number of days from admission to I10_PR15
+NIS,2023,NIS_2023_Core,110,PRDAY16,591,593,NA,Num,Number of days from admission to I10_PR16
+NIS,2023,NIS_2023_Core,111,PRDAY17,594,596,NA,Num,Number of days from admission to I10_PR17
+NIS,2023,NIS_2023_Core,112,PRDAY18,597,599,NA,Num,Number of days from admission to I10_PR18
+NIS,2023,NIS_2023_Core,113,PRDAY19,600,602,NA,Num,Number of days from admission to I10_PR19
+NIS,2023,NIS_2023_Core,114,PRDAY20,603,605,NA,Num,Number of days from admission to I10_PR20
+NIS,2023,NIS_2023_Core,115,PRDAY21,606,608,NA,Num,Number of days from admission to I10_PR21
+NIS,2023,NIS_2023_Core,116,PRDAY22,609,611,NA,Num,Number of days from admission to I10_PR22
+NIS,2023,NIS_2023_Core,117,PRDAY23,612,614,NA,Num,Number of days from admission to I10_PR23
+NIS,2023,NIS_2023_Core,118,PRDAY24,615,617,NA,Num,Number of days from admission to I10_PR24
+NIS,2023,NIS_2023_Core,119,PRDAY25,618,620,NA,Num,Number of days from admission to I10_PR25
+NIS,2023,NIS_2023_Core,120,TRAN_IN,621,622,NA,Num,Transfer in indicator
+NIS,2023,NIS_2023_Core,121,TRAN_OUT,623,624,NA,Num,Transfer out indicator
+NIS,2023,NIS_2023_Core,122,YEAR,625,628,NA,Num,Calendar year
+NIS,2023,NIS_2023_Core,123,ZIPINC_QRTL,629,630,NA,Num,Median household income national quartile for patient ZIP Code
+NIS,2023,NIS_2023_Core,124,TOTCHG_2023,631,640,NA,Num,Total charges adjusted for national estimates
+NIS,2023,NIS_2023_Core,125,PL_NCHS2,641,643,NA,Num,Patient Location: NCHS Urban-Rural Code (collapsed)

@@ -1,0 +1,96 @@
+Data Set Name: NIS_2015Q4_DX_PR_GRPS           
+Number of Observations: 1776269
+Total Record Length: 426
+Total Number of Data Elements: 76
+
+
+Columns   Description
+=======   ===========
+ 1-  3    Database name
+ 5-  8    Discharge year of data
+10- 35    File name
+37- 39    Data element number
+41- 69    Data element name
+71- 73    Starting column of data element in ASCII file
+75- 77    Ending column of data element in ASCII file
+79- 79    Non-zero number of digits after decimal point for numeric data element
+81- 84    Data element type (Num=numeric; Char=character)
+86-185    Data element label
+
+
+NIS 2015 NIS_2015Q4_DX_PR_GRPS        1 DRG                             1   3   Num  DRG in effect on discharge date
+NIS 2015 NIS_2015Q4_DX_PR_GRPS        2 DRG_NoPOA                       4   6   Num  DRG in use on discharge date, calculated without POA
+NIS 2015 NIS_2015Q4_DX_PR_GRPS        3 DRGVER                          7   8   Num  DRG grouper version used on discharge date
+NIS 2015 NIS_2015Q4_DX_PR_GRPS        4 DXVER                           9  10   Num  Diagnosis Version
+NIS 2015 NIS_2015Q4_DX_PR_GRPS        5 HOSP_NIS                       11  15   Num  NIS hospital number
+NIS 2015 NIS_2015Q4_DX_PR_GRPS        6 I10_DX1                        16  22   Char ICD-10-CM Diagnosis 1
+NIS 2015 NIS_2015Q4_DX_PR_GRPS        7 I10_DX2                        23  29   Char ICD-10-CM Diagnosis 2
+NIS 2015 NIS_2015Q4_DX_PR_GRPS        8 I10_DX3                        30  36   Char ICD-10-CM Diagnosis 3
+NIS 2015 NIS_2015Q4_DX_PR_GRPS        9 I10_DX4                        37  43   Char ICD-10-CM Diagnosis 4
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       10 I10_DX5                        44  50   Char ICD-10-CM Diagnosis 5
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       11 I10_DX6                        51  57   Char ICD-10-CM Diagnosis 6
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       12 I10_DX7                        58  64   Char ICD-10-CM Diagnosis 7
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       13 I10_DX8                        65  71   Char ICD-10-CM Diagnosis 8
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       14 I10_DX9                        72  78   Char ICD-10-CM Diagnosis 9
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       15 I10_DX10                       79  85   Char ICD-10-CM Diagnosis 10
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       16 I10_DX11                       86  92   Char ICD-10-CM Diagnosis 11
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       17 I10_DX12                       93  99   Char ICD-10-CM Diagnosis 12
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       18 I10_DX13                      100 106   Char ICD-10-CM Diagnosis 13
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       19 I10_DX14                      107 113   Char ICD-10-CM Diagnosis 14
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       20 I10_DX15                      114 120   Char ICD-10-CM Diagnosis 15
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       21 I10_DX16                      121 127   Char ICD-10-CM Diagnosis 16
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       22 I10_DX17                      128 134   Char ICD-10-CM Diagnosis 17
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       23 I10_DX18                      135 141   Char ICD-10-CM Diagnosis 18
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       24 I10_DX19                      142 148   Char ICD-10-CM Diagnosis 19
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       25 I10_DX20                      149 155   Char ICD-10-CM Diagnosis 20
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       26 I10_DX21                      156 162   Char ICD-10-CM Diagnosis 21
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       27 I10_DX22                      163 169   Char ICD-10-CM Diagnosis 22
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       28 I10_DX23                      170 176   Char ICD-10-CM Diagnosis 23
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       29 I10_DX24                      177 183   Char ICD-10-CM Diagnosis 24
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       30 I10_DX25                      184 190   Char ICD-10-CM Diagnosis 25
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       31 I10_DX26                      191 197   Char ICD-10-CM Diagnosis 26
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       32 I10_DX27                      198 204   Char ICD-10-CM Diagnosis 27
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       33 I10_DX28                      205 211   Char ICD-10-CM Diagnosis 28
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       34 I10_DX29                      212 218   Char ICD-10-CM Diagnosis 29
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       35 I10_DX30                      219 225   Char ICD-10-CM Diagnosis 30
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       36 I10_ECAUSE1                   226 232   Char ICD-10-CM External cause 1
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       37 I10_ECAUSE2                   233 239   Char ICD-10-CM External cause 2
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       38 I10_ECAUSE3                   240 246   Char ICD-10-CM External cause 3
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       39 I10_ECAUSE4                   247 253   Char ICD-10-CM External cause 4
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       40 I10_NDX                       254 255   Num  ICD-10-CM Number of diagnoses on this record
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       41 I10_NECAUSE                   256 258   Num  ICD-10-CM Number of external cause codes on this record
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       42 I10_NPR                       259 260   Num  ICD-10-PCS Number of procedures on this record
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       43 I10_PR1                       261 267   Char ICD-10-PCS Procedure 1
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       44 I10_PR2                       268 274   Char ICD-10-PCS Procedure 2
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       45 I10_PR3                       275 281   Char ICD-10-PCS Procedure 3
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       46 I10_PR4                       282 288   Char ICD-10-PCS Procedure 4
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       47 I10_PR5                       289 295   Char ICD-10-PCS Procedure 5
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       48 I10_PR6                       296 302   Char ICD-10-PCS Procedure 6
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       49 I10_PR7                       303 309   Char ICD-10-PCS Procedure 7
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       50 I10_PR8                       310 316   Char ICD-10-PCS Procedure 8
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       51 I10_PR9                       317 323   Char ICD-10-PCS Procedure 9
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       52 I10_PR10                      324 330   Char ICD-10-PCS Procedure 10
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       53 I10_PR11                      331 337   Char ICD-10-PCS Procedure 11
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       54 I10_PR12                      338 344   Char ICD-10-PCS Procedure 12
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       55 I10_PR13                      345 351   Char ICD-10-PCS Procedure 13
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       56 I10_PR14                      352 358   Char ICD-10-PCS Procedure 14
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       57 I10_PR15                      359 365   Char ICD-10-PCS Procedure 15
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       58 KEY_NIS                       366 375   Num  NIS record number
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       59 MDC                           376 377   Num  MDC in effect on discharge date
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       60 MDC_NoPOA                     378 379   Num  MDC in use on discharge date, calculated without POA
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       61 PRDAY1                        380 382   Num  Number of days from admission to I10_PR1
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       62 PRDAY2                        383 385   Num  Number of days from admission to I10_PR2
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       63 PRDAY3                        386 388   Num  Number of days from admission to I10_PR3
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       64 PRDAY4                        389 391   Num  Number of days from admission to I10_PR4
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       65 PRDAY5                        392 394   Num  Number of days from admission to I10_PR5
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       66 PRDAY6                        395 397   Num  Number of days from admission to I10_PR6
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       67 PRDAY7                        398 400   Num  Number of days from admission to I10_PR7
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       68 PRDAY8                        401 403   Num  Number of days from admission to I10_PR8
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       69 PRDAY9                        404 406   Num  Number of days from admission to I10_PR9
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       70 PRDAY10                       407 409   Num  Number of days from admission to I10_PR10
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       71 PRDAY11                       410 412   Num  Number of days from admission to I10_PR11
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       72 PRDAY12                       413 415   Num  Number of days from admission to I10_PR12
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       73 PRDAY13                       416 418   Num  Number of days from admission to I10_PR13
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       74 PRDAY14                       419 421   Num  Number of days from admission to I10_PR14
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       75 PRDAY15                       422 424   Num  Number of days from admission to I10_PR15
+NIS 2015 NIS_2015Q4_DX_PR_GRPS       76 PRVER                         425 426   Num  Procedure Version

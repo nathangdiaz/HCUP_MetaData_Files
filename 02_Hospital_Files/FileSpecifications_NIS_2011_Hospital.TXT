@@ -1,0 +1,53 @@
+Data Set Name: NIS_2011_HOSPITAL               
+Number of Observations: 1049
+Total Record Length: 299
+Total Number of Data Elements: 33
+
+
+Columns   Description
+=======   ===========
+ 1-  3    Database name
+ 5-  8    Discharge year of data
+10- 25    File name
+27- 29    Data element number
+31- 59    Data element name
+61- 63    Starting column of data element in ASCII file
+65- 67    Ending column of data element in ASCII file
+    69    Non-zero number of digits after decimal point for numeric data element
+71- 74    Data element type (Num=numeric; Char=character)
+76-175    Data element label
+
+
+NIS 2011 Hospital           1 HOSPST                          1   2   Char Hospital state postal code
+NIS 2011 Hospital           2 AHAID                           3   9   Char AHA hospital identifier with the leading 6
+NIS 2011 Hospital           3 DISCWT                         10  20 7 Num  Weight to discharges in AHA universe
+NIS 2011 Hospital           4 HFIPSSTCO                      21  25   Num  Hospital FIPS state/county code
+NIS 2011 Hospital           5 H_CONTRL                       26  27   Num  Control/ownership of hospital
+NIS 2011 Hospital           6 HOSPADDR                       28  87   Char Hospital address from AHA Survey (Z011)
+NIS 2011 Hospital           7 HOSPCITY                       88 107   Char Hospital city from AHA Survey (Z012)
+NIS 2011 Hospital           8 HOSPID                        108 112   Num  HCUP hospital identification number
+NIS 2011 Hospital           9 HOSPNAME                      113 202   Char Hospital name from AHA Survey (Z000)
+NIS 2011 Hospital          10 HOSPSTCO                      203 207   Num  Hospital modified FIPS state/county code
+NIS 2011 Hospital          11 HOSPWT                        208 218 7 Num  Weight to hospitals in AHA universe
+NIS 2011 Hospital          12 HOSPZIP                       219 223   Char Hospital ZIP Code from AHA Survey (Z014)
+NIS 2011 Hospital          13 HOSP_BEDSIZE                  224 225   Num  Bed size of hospital (STRATA)
+NIS 2011 Hospital          14 HOSP_CONTROL                  226 227   Num  Control/ownership of hospital (STRATA)
+NIS 2011 Hospital          15 HOSP_LOCATION                 228 229   Num  Location (urban/rural) of hospital
+NIS 2011 Hospital          16 HOSP_LOCTEACH                 230 231   Num  Location/teaching status of hospital (STRATA)
+NIS 2011 Hospital          17 HOSP_REGION                   232 233   Num  Region of hospital (STRATA)
+NIS 2011 Hospital          18 HOSP_TEACH                    234 235   Num  Teaching status of hospital
+NIS 2011 Hospital          19 IDNUMBER                      236 241   Char AHA hospital identifier without the leading 6
+NIS 2011 Hospital          20 NIS_STRATUM                   242 245   Num  Stratum used to sample hospital
+NIS 2011 Hospital          21 N_DISC_U                      246 253   Num  Number of AHA universe discharges in NIS_STRATUM
+NIS 2011 Hospital          22 N_HOSP_U                      254 257   Num  Number of AHA universe hospitals in NIS_STRATUM
+NIS 2011 Hospital          23 S_DISC_U                      258 263   Num  Number of sample discharges in NIS_STRATUM
+NIS 2011 Hospital          24 S_HOSP_U                      264 267   Num  Number of sample hospitals in NIS_STRATUM
+NIS 2011 Hospital          25 TOTAL_DISC                    268 273   Num  Total number of discharges from this hospital in the NIS
+NIS 2011 Hospital          26 YEAR                          274 277   Num  Calendar Year
+NIS 2011 Hospital          27 HOSP_RNPCT                    278 280   Num  Percentage of RN among licensed nurses-H
+NIS 2011 Hospital          28 HOSP_RNFTEAPD                 281 284 1 Num  RN FTEs per 1000 adjusted patient days-H
+NIS 2011 Hospital          29 HOSP_LPNFTEAPD                285 288 1 Num  LPN FTEs per 1000 adjusted patient days-H
+NIS 2011 Hospital          30 HOSP_NAFTEAPD                 289 292 1 Num  Nurse aides per 1000 adjusted patient days-H
+NIS 2011 Hospital          31 HOSP_OPSURGPCT                293 295   Num  Percentage of all surgeries performed in outpatient setting-H
+NIS 2011 Hospital          32 HOSP_MHSMEMBER                296 297   Num  Hospital is part of multiple hospital system-H
+NIS 2011 Hospital          33 HOSP_MHSCLUSTER               298 299   Num  AHA multiple hospital system cluster code-H
