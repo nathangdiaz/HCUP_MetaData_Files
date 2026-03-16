@@ -1,0 +1,170 @@
+Data Set Name: NEDS_2015Q1Q3_ED                
+Number of Observations: 19787395
+Total Number of Data Elements: 152
+
+
+ Columns    Description
+========    ===========
+ 1 -   4    Database name
+ 6 -   9    Discharge year of data
+11 -  19    File name
+21 -  23    Data element number
+25 -  43    Data element name
+      45    Length of data element
+      48    Non-zero number of digits after decimal point for numeric data element
+50 -  53    Data element type (Num=numeric; Char=character)
+55 - 154    Data element label
+
+
+NEDS 2015 Q1Q3 ED     1 CHRON1               3   Num  Chronic condition indicator 1
+NEDS 2015 Q1Q3 ED     2 CHRON2               3   Num  Chronic condition indicator 2
+NEDS 2015 Q1Q3 ED     3 CHRON3               3   Num  Chronic condition indicator 3
+NEDS 2015 Q1Q3 ED     4 CHRON4               3   Num  Chronic condition indicator 4
+NEDS 2015 Q1Q3 ED     5 CHRON5               3   Num  Chronic condition indicator 5
+NEDS 2015 Q1Q3 ED     6 CHRON6               3   Num  Chronic condition indicator 6
+NEDS 2015 Q1Q3 ED     7 CHRON7               3   Num  Chronic condition indicator 7
+NEDS 2015 Q1Q3 ED     8 CHRON8               3   Num  Chronic condition indicator 8
+NEDS 2015 Q1Q3 ED     9 CHRON9               3   Num  Chronic condition indicator 9
+NEDS 2015 Q1Q3 ED    10 CHRON10              3   Num  Chronic condition indicator 10
+NEDS 2015 Q1Q3 ED    11 CHRON11              3   Num  Chronic condition indicator 11
+NEDS 2015 Q1Q3 ED    12 CHRON12              3   Num  Chronic condition indicator 12
+NEDS 2015 Q1Q3 ED    13 CHRON13              3   Num  Chronic condition indicator 13
+NEDS 2015 Q1Q3 ED    14 CHRON14              3   Num  Chronic condition indicator 14
+NEDS 2015 Q1Q3 ED    15 CHRON15              3   Num  Chronic condition indicator 15
+NEDS 2015 Q1Q3 ED    16 CHRON16              3   Num  Chronic condition indicator 16
+NEDS 2015 Q1Q3 ED    17 CHRON17              3   Num  Chronic condition indicator 17
+NEDS 2015 Q1Q3 ED    18 CHRON18              3   Num  Chronic condition indicator 18
+NEDS 2015 Q1Q3 ED    19 CHRON19              3   Num  Chronic condition indicator 19
+NEDS 2015 Q1Q3 ED    20 CHRON20              3   Num  Chronic condition indicator 20
+NEDS 2015 Q1Q3 ED    21 CHRON21              3   Num  Chronic condition indicator 21
+NEDS 2015 Q1Q3 ED    22 CHRON22              3   Num  Chronic condition indicator 22
+NEDS 2015 Q1Q3 ED    23 CHRON23              3   Num  Chronic condition indicator 23
+NEDS 2015 Q1Q3 ED    24 CHRON24              3   Num  Chronic condition indicator 24
+NEDS 2015 Q1Q3 ED    25 CHRON25              3   Num  Chronic condition indicator 25
+NEDS 2015 Q1Q3 ED    26 CHRON26              3   Num  Chronic condition indicator 26
+NEDS 2015 Q1Q3 ED    27 CHRON27              3   Num  Chronic condition indicator 27
+NEDS 2015 Q1Q3 ED    28 CHRON28              3   Num  Chronic condition indicator 28
+NEDS 2015 Q1Q3 ED    29 CHRON29              3   Num  Chronic condition indicator 29
+NEDS 2015 Q1Q3 ED    30 CHRON30              3   Num  Chronic condition indicator 30
+NEDS 2015 Q1Q3 ED    31 CPT1                 5   Char CPT/HCPCS procedure code 1
+NEDS 2015 Q1Q3 ED    32 CPT2                 5   Char CPT/HCPCS procedure code 2
+NEDS 2015 Q1Q3 ED    33 CPT3                 5   Char CPT/HCPCS procedure code 3
+NEDS 2015 Q1Q3 ED    34 CPT4                 5   Char CPT/HCPCS procedure code 4
+NEDS 2015 Q1Q3 ED    35 CPT5                 5   Char CPT/HCPCS procedure code 5
+NEDS 2015 Q1Q3 ED    36 CPT6                 5   Char CPT/HCPCS procedure code 6
+NEDS 2015 Q1Q3 ED    37 CPT7                 5   Char CPT/HCPCS procedure code 7
+NEDS 2015 Q1Q3 ED    38 CPT8                 5   Char CPT/HCPCS procedure code 8
+NEDS 2015 Q1Q3 ED    39 CPT9                 5   Char CPT/HCPCS procedure code 9
+NEDS 2015 Q1Q3 ED    40 CPT10                5   Char CPT/HCPCS procedure code 10
+NEDS 2015 Q1Q3 ED    41 CPT11                5   Char CPT/HCPCS procedure code 11
+NEDS 2015 Q1Q3 ED    42 CPT12                5   Char CPT/HCPCS procedure code 12
+NEDS 2015 Q1Q3 ED    43 CPT13                5   Char CPT/HCPCS procedure code 13
+NEDS 2015 Q1Q3 ED    44 CPT14                5   Char CPT/HCPCS procedure code 14
+NEDS 2015 Q1Q3 ED    45 CPT15                5   Char CPT/HCPCS procedure code 15
+NEDS 2015 Q1Q3 ED    46 CPTCCS1              4   Num  CCS: CPT 1
+NEDS 2015 Q1Q3 ED    47 CPTCCS2              4   Num  CCS: CPT 2
+NEDS 2015 Q1Q3 ED    48 CPTCCS3              4   Num  CCS: CPT 3
+NEDS 2015 Q1Q3 ED    49 CPTCCS4              4   Num  CCS: CPT 4
+NEDS 2015 Q1Q3 ED    50 CPTCCS5              4   Num  CCS: CPT 5
+NEDS 2015 Q1Q3 ED    51 CPTCCS6              4   Num  CCS: CPT 6
+NEDS 2015 Q1Q3 ED    52 CPTCCS7              4   Num  CCS: CPT 7
+NEDS 2015 Q1Q3 ED    53 CPTCCS8              4   Num  CCS: CPT 8
+NEDS 2015 Q1Q3 ED    54 CPTCCS9              4   Num  CCS: CPT 9
+NEDS 2015 Q1Q3 ED    55 CPTCCS10             4   Num  CCS: CPT 10
+NEDS 2015 Q1Q3 ED    56 CPTCCS11             4   Num  CCS: CPT 11
+NEDS 2015 Q1Q3 ED    57 CPTCCS12             4   Num  CCS: CPT 12
+NEDS 2015 Q1Q3 ED    58 CPTCCS13             4   Num  CCS: CPT 13
+NEDS 2015 Q1Q3 ED    59 CPTCCS14             4   Num  CCS: CPT 14
+NEDS 2015 Q1Q3 ED    60 CPTCCS15             4   Num  CCS: CPT 15
+NEDS 2015 Q1Q3 ED    61 DX1                  7   Char Diagnosis 1
+NEDS 2015 Q1Q3 ED    62 DX2                  7   Char Diagnosis 2
+NEDS 2015 Q1Q3 ED    63 DX3                  7   Char Diagnosis 3
+NEDS 2015 Q1Q3 ED    64 DX4                  7   Char Diagnosis 4
+NEDS 2015 Q1Q3 ED    65 DX5                  7   Char Diagnosis 5
+NEDS 2015 Q1Q3 ED    66 DX6                  7   Char Diagnosis 6
+NEDS 2015 Q1Q3 ED    67 DX7                  7   Char Diagnosis 7
+NEDS 2015 Q1Q3 ED    68 DX8                  7   Char Diagnosis 8
+NEDS 2015 Q1Q3 ED    69 DX9                  7   Char Diagnosis 9
+NEDS 2015 Q1Q3 ED    70 DX10                 7   Char Diagnosis 10
+NEDS 2015 Q1Q3 ED    71 DX11                 7   Char Diagnosis 11
+NEDS 2015 Q1Q3 ED    72 DX12                 7   Char Diagnosis 12
+NEDS 2015 Q1Q3 ED    73 DX13                 7   Char Diagnosis 13
+NEDS 2015 Q1Q3 ED    74 DX14                 7   Char Diagnosis 14
+NEDS 2015 Q1Q3 ED    75 DX15                 7   Char Diagnosis 15
+NEDS 2015 Q1Q3 ED    76 DX16                 7   Char Diagnosis 16
+NEDS 2015 Q1Q3 ED    77 DX17                 7   Char Diagnosis 17
+NEDS 2015 Q1Q3 ED    78 DX18                 7   Char Diagnosis 18
+NEDS 2015 Q1Q3 ED    79 DX19                 7   Char Diagnosis 19
+NEDS 2015 Q1Q3 ED    80 DX20                 7   Char Diagnosis 20
+NEDS 2015 Q1Q3 ED    81 DX21                 7   Char Diagnosis 21
+NEDS 2015 Q1Q3 ED    82 DX22                 7   Char Diagnosis 22
+NEDS 2015 Q1Q3 ED    83 DX23                 7   Char Diagnosis 23
+NEDS 2015 Q1Q3 ED    84 DX24                 7   Char Diagnosis 24
+NEDS 2015 Q1Q3 ED    85 DX25                 7   Char Diagnosis 25
+NEDS 2015 Q1Q3 ED    86 DX26                 7   Char Diagnosis 26
+NEDS 2015 Q1Q3 ED    87 DX27                 7   Char Diagnosis 27
+NEDS 2015 Q1Q3 ED    88 DX28                 7   Char Diagnosis 28
+NEDS 2015 Q1Q3 ED    89 DX29                 7   Char Diagnosis 29
+NEDS 2015 Q1Q3 ED    90 DX30                 7   Char Diagnosis 30
+NEDS 2015 Q1Q3 ED    91 DXCCS1               4   Num  CCS: diagnosis 1
+NEDS 2015 Q1Q3 ED    92 DXCCS2               4   Num  CCS: diagnosis 2
+NEDS 2015 Q1Q3 ED    93 DXCCS3               4   Num  CCS: diagnosis 3
+NEDS 2015 Q1Q3 ED    94 DXCCS4               4   Num  CCS: diagnosis 4
+NEDS 2015 Q1Q3 ED    95 DXCCS5               4   Num  CCS: diagnosis 5
+NEDS 2015 Q1Q3 ED    96 DXCCS6               4   Num  CCS: diagnosis 6
+NEDS 2015 Q1Q3 ED    97 DXCCS7               4   Num  CCS: diagnosis 7
+NEDS 2015 Q1Q3 ED    98 DXCCS8               4   Num  CCS: diagnosis 8
+NEDS 2015 Q1Q3 ED    99 DXCCS9               4   Num  CCS: diagnosis 9
+NEDS 2015 Q1Q3 ED   100 DXCCS10              4   Num  CCS: diagnosis 10
+NEDS 2015 Q1Q3 ED   101 DXCCS11              4   Num  CCS: diagnosis 11
+NEDS 2015 Q1Q3 ED   102 DXCCS12              4   Num  CCS: diagnosis 12
+NEDS 2015 Q1Q3 ED   103 DXCCS13              4   Num  CCS: diagnosis 13
+NEDS 2015 Q1Q3 ED   104 DXCCS14              4   Num  CCS: diagnosis 14
+NEDS 2015 Q1Q3 ED   105 DXCCS15              4   Num  CCS: diagnosis 15
+NEDS 2015 Q1Q3 ED   106 DXCCS16              4   Num  CCS: diagnosis 16
+NEDS 2015 Q1Q3 ED   107 DXCCS17              4   Num  CCS: diagnosis 17
+NEDS 2015 Q1Q3 ED   108 DXCCS18              4   Num  CCS: diagnosis 18
+NEDS 2015 Q1Q3 ED   109 DXCCS19              4   Num  CCS: diagnosis 19
+NEDS 2015 Q1Q3 ED   110 DXCCS20              4   Num  CCS: diagnosis 20
+NEDS 2015 Q1Q3 ED   111 DXCCS21              4   Num  CCS: diagnosis 21
+NEDS 2015 Q1Q3 ED   112 DXCCS22              4   Num  CCS: diagnosis 22
+NEDS 2015 Q1Q3 ED   113 DXCCS23              4   Num  CCS: diagnosis 23
+NEDS 2015 Q1Q3 ED   114 DXCCS24              4   Num  CCS: diagnosis 24
+NEDS 2015 Q1Q3 ED   115 DXCCS25              4   Num  CCS: diagnosis 25
+NEDS 2015 Q1Q3 ED   116 DXCCS26              4   Num  CCS: diagnosis 26
+NEDS 2015 Q1Q3 ED   117 DXCCS27              4   Num  CCS: diagnosis 27
+NEDS 2015 Q1Q3 ED   118 DXCCS28              4   Num  CCS: diagnosis 28
+NEDS 2015 Q1Q3 ED   119 DXCCS29              4   Num  CCS: diagnosis 29
+NEDS 2015 Q1Q3 ED   120 DXCCS30              4   Num  CCS: diagnosis 30
+NEDS 2015 Q1Q3 ED   121 DXVER                2   Num  Diagnosis Version
+NEDS 2015 Q1Q3 ED   122 ECODE1               7   Char E code 1
+NEDS 2015 Q1Q3 ED   123 ECODE2               7   Char E code 2
+NEDS 2015 Q1Q3 ED   124 ECODE3               7   Char E code 3
+NEDS 2015 Q1Q3 ED   125 ECODE4               7   Char E code 4
+NEDS 2015 Q1Q3 ED   126 E_CCS1               4   Num  CCS: E Code 1
+NEDS 2015 Q1Q3 ED   127 E_CCS2               4   Num  CCS: E Code 2
+NEDS 2015 Q1Q3 ED   128 E_CCS3               4   Num  CCS: E Code 3
+NEDS 2015 Q1Q3 ED   129 E_CCS4               4   Num  CCS: E Code 4
+NEDS 2015 Q1Q3 ED   130 HCUPFILE             4   Char Source of HCUP Record (SID or SEDD)
+NEDS 2015 Q1Q3 ED   131 HOSP_ED              5   Num  HCUP ED hospital identifier
+NEDS 2015 Q1Q3 ED   132 INJURY               2   Num  Injury diagnosis reported on record (1:DX1 is an injury; 2:DX2+ is an injury; 0:No injury)
+NEDS 2015 Q1Q3 ED   133 INJURY_CUT           2   Num  Injury by cutting or piercing (by E codes)
+NEDS 2015 Q1Q3 ED   134 INJURY_DROWN         2   Num  Injury by drowning or submersion (by E codes)
+NEDS 2015 Q1Q3 ED   135 INJURY_FALL          2   Num  Injury by falling (by E codes)
+NEDS 2015 Q1Q3 ED   136 INJURY_FIRE          2   Num  Injury by fire, flame or hot object (by E codes)
+NEDS 2015 Q1Q3 ED   137 INJURY_FIREARM       2   Num  Injury by firearm (by E codes)
+NEDS 2015 Q1Q3 ED   138 INJURY_MACHINERY     2   Num  Injury by machinery (by E codes)
+NEDS 2015 Q1Q3 ED   139 INJURY_MVT           2   Num  Injury involving motor vehicle traffic (by E codes)
+NEDS 2015 Q1Q3 ED   140 INJURY_NATURE        2   Num  Injury involving nature or environmental factors (by E codes)
+NEDS 2015 Q1Q3 ED   141 INJURY_POISON        2   Num  Injury by poison (by E codes)
+NEDS 2015 Q1Q3 ED   142 INJURY_SEVERITY      2   Num  Injury severity score assigned by ICDPIC Stata program
+NEDS 2015 Q1Q3 ED   143 INJURY_STRUCK        2   Num  Injury from being struck by or against (by E codes)
+NEDS 2015 Q1Q3 ED   144 INJURY_SUFFOCATION   2   Num  Injury by suffocation (by E codes)
+NEDS 2015 Q1Q3 ED   145 INTENT_ASSAULT       2   Num  Injury by assault indicated on the record (by E codes)
+NEDS 2015 Q1Q3 ED   146 INTENT_SELF_HARM     2   Num  Intentional self harm indicated on the record (by diagnosis and/or E codes)
+NEDS 2015 Q1Q3 ED   147 INTENT_UNINTENTIONAL 2   Num  Unintentional injury indicated on the record (by E codes)
+NEDS 2015 Q1Q3 ED   148 KEY_ED              16   Num  HCUP NEDS record identifier
+NEDS 2015 Q1Q3 ED   149 MULTINJURY           2   Num  More than one injury diagnosis reported on record
+NEDS 2015 Q1Q3 ED   150 NCPT                 4   Num  Number of CPT/HCPCS procedures for this visit
+NEDS 2015 Q1Q3 ED   151 NDX                  3   Num  Number of diagnoses on this record
+NEDS 2015 Q1Q3 ED   152 NECODE               3   Num  Number of E codes on this record

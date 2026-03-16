@@ -1,0 +1,388 @@
+Data Set Name: NEDS_2020_IP                    
+Number of Observations: 4588116
+Total Number of Data Elements: 370
+
+
+ Columns    Description
+========    ===========
+ 1 -   4    Database name
+ 6 -   9    Discharge year of data
+11 -  21    File name
+23 -  25    Data element number
+27 -  45    Data element name
+      47    Length of data element
+      50    Non-zero number of digits after decimal point for numeric data element
+52 -  55    Data element type (Num=numeric; Char=character)
+57 - 156    Data element label
+
+
+NEDS 2020 IP            1 HOSP_ED              5   Num  HCUP ED hospital identifier
+NEDS 2020 IP            2 KEY_ED              16   Num  HCUP NEDS record identifier
+NEDS 2020 IP            3 DISP_IP              2   Num  Disposition of patient (uniform) from IP
+NEDS 2020 IP            4 DRG                  3   Num  DRG in effect on discharge date
+NEDS 2020 IP            5 DRGVER               2   Num  DRG grouper version used on discharge date
+NEDS 2020 IP            6 DRG_NoPOA            3   Num  DRG in use on discharge date, calculated without POA
+NEDS 2020 IP            7 I10_NPR_IP           3   Num  Number of ICD-10-PCS procedures from inpatient discharge record
+NEDS 2020 IP            8 I10_PR_IP1           7   Char ICD-10-PCS Procedure 1 from inpatient discharge record
+NEDS 2020 IP            9 I10_PR_IP2           7   Char ICD-10-PCS Procedure 2 from inpatient discharge record
+NEDS 2020 IP           10 I10_PR_IP3           7   Char ICD-10-PCS Procedure 3 from inpatient discharge record
+NEDS 2020 IP           11 I10_PR_IP4           7   Char ICD-10-PCS Procedure 4 from inpatient discharge record
+NEDS 2020 IP           12 I10_PR_IP5           7   Char ICD-10-PCS Procedure 5 from inpatient discharge record
+NEDS 2020 IP           13 I10_PR_IP6           7   Char ICD-10-PCS Procedure 6 from inpatient discharge record
+NEDS 2020 IP           14 I10_PR_IP7           7   Char ICD-10-PCS Procedure 7 from inpatient discharge record
+NEDS 2020 IP           15 I10_PR_IP8           7   Char ICD-10-PCS Procedure 8 from inpatient discharge record
+NEDS 2020 IP           16 I10_PR_IP9           7   Char ICD-10-PCS Procedure 9 from inpatient discharge record
+NEDS 2020 IP           17 I10_PR_IP10          7   Char ICD-10-PCS Procedure 10 from inpatient discharge record
+NEDS 2020 IP           18 I10_PR_IP11          7   Char ICD-10-PCS Procedure 11 from inpatient discharge record
+NEDS 2020 IP           19 I10_PR_IP12          7   Char ICD-10-PCS Procedure 12 from inpatient discharge record
+NEDS 2020 IP           20 I10_PR_IP13          7   Char ICD-10-PCS Procedure 13 from inpatient discharge record
+NEDS 2020 IP           21 I10_PR_IP14          7   Char ICD-10-PCS Procedure 14 from inpatient discharge record
+NEDS 2020 IP           22 I10_PR_IP15          7   Char ICD-10-PCS Procedure 15 from inpatient discharge record
+NEDS 2020 IP           23 LOS_IP               5   Num  Length of stay (cleaned) from IP
+NEDS 2020 IP           24 MDC                  2   Num  MDC in effect on discharge date
+NEDS 2020 IP           25 MDC_NoPOA            2   Num  MDC in use on discharge date, calculated without POA
+NEDS 2020 IP           26 PCLASS1              3   Num  ICD-10-PCS Procedure class 1
+NEDS 2020 IP           27 PCLASS2              3   Num  ICD-10-PCS Procedure class 2
+NEDS 2020 IP           28 PCLASS3              3   Num  ICD-10-PCS Procedure class 3
+NEDS 2020 IP           29 PCLASS4              3   Num  ICD-10-PCS Procedure class 4
+NEDS 2020 IP           30 PCLASS5              3   Num  ICD-10-PCS Procedure class 5
+NEDS 2020 IP           31 PCLASS6              3   Num  ICD-10-PCS Procedure class 6
+NEDS 2020 IP           32 PCLASS7              3   Num  ICD-10-PCS Procedure class 7
+NEDS 2020 IP           33 PCLASS8              3   Num  ICD-10-PCS Procedure class 8
+NEDS 2020 IP           34 PCLASS9              3   Num  ICD-10-PCS Procedure class 9
+NEDS 2020 IP           35 PCLASS10             3   Num  ICD-10-PCS Procedure class 10
+NEDS 2020 IP           36 PCLASS11             3   Num  ICD-10-PCS Procedure class 11
+NEDS 2020 IP           37 PCLASS12             3   Num  ICD-10-PCS Procedure class 12
+NEDS 2020 IP           38 PCLASS13             3   Num  ICD-10-PCS Procedure class 13
+NEDS 2020 IP           39 PCLASS14             3   Num  ICD-10-PCS Procedure class 14
+NEDS 2020 IP           40 PCLASS15             3   Num  ICD-10-PCS Procedure class 15
+NEDS 2020 IP           41 PCLASS_VERSION       6   Char Version of ICD-10-PCS Procedure class
+NEDS 2020 IP           42 PRCCSR_ADM001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM001
+NEDS 2020 IP           43 PRCCSR_ADM002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM002
+NEDS 2020 IP           44 PRCCSR_ADM003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM003
+NEDS 2020 IP           45 PRCCSR_ADM004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM004
+NEDS 2020 IP           46 PRCCSR_ADM005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM005
+NEDS 2020 IP           47 PRCCSR_ADM006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM006
+NEDS 2020 IP           48 PRCCSR_ADM007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM007
+NEDS 2020 IP           49 PRCCSR_ADM008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM008
+NEDS 2020 IP           50 PRCCSR_ADM009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM009
+NEDS 2020 IP           51 PRCCSR_ADM010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM010
+NEDS 2020 IP           52 PRCCSR_ADM011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM011
+NEDS 2020 IP           53 PRCCSR_ADM012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM012
+NEDS 2020 IP           54 PRCCSR_ADM013        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM013
+NEDS 2020 IP           55 PRCCSR_ADM014        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM014
+NEDS 2020 IP           56 PRCCSR_ADM015        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM015
+NEDS 2020 IP           57 PRCCSR_ADM016        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM016
+NEDS 2020 IP           58 PRCCSR_ADM017        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM017
+NEDS 2020 IP           59 PRCCSR_ADM018        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM018
+NEDS 2020 IP           60 PRCCSR_ADM019        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM019
+NEDS 2020 IP           61 PRCCSR_ADM020        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM020
+NEDS 2020 IP           62 PRCCSR_ADM021        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM021
+NEDS 2020 IP           63 PRCCSR_ADM022        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ADM022
+NEDS 2020 IP           64 PRCCSR_CAR001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR001
+NEDS 2020 IP           65 PRCCSR_CAR002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR002
+NEDS 2020 IP           66 PRCCSR_CAR003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR003
+NEDS 2020 IP           67 PRCCSR_CAR004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR004
+NEDS 2020 IP           68 PRCCSR_CAR005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR005
+NEDS 2020 IP           69 PRCCSR_CAR006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR006
+NEDS 2020 IP           70 PRCCSR_CAR007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR007
+NEDS 2020 IP           71 PRCCSR_CAR008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR008
+NEDS 2020 IP           72 PRCCSR_CAR009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR009
+NEDS 2020 IP           73 PRCCSR_CAR010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR010
+NEDS 2020 IP           74 PRCCSR_CAR011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR011
+NEDS 2020 IP           75 PRCCSR_CAR012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR012
+NEDS 2020 IP           76 PRCCSR_CAR013        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR013
+NEDS 2020 IP           77 PRCCSR_CAR014        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR014
+NEDS 2020 IP           78 PRCCSR_CAR015        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR015
+NEDS 2020 IP           79 PRCCSR_CAR016        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR016
+NEDS 2020 IP           80 PRCCSR_CAR017        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR017
+NEDS 2020 IP           81 PRCCSR_CAR018        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR018
+NEDS 2020 IP           82 PRCCSR_CAR019        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR019
+NEDS 2020 IP           83 PRCCSR_CAR020        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR020
+NEDS 2020 IP           84 PRCCSR_CAR021        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR021
+NEDS 2020 IP           85 PRCCSR_CAR022        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR022
+NEDS 2020 IP           86 PRCCSR_CAR023        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR023
+NEDS 2020 IP           87 PRCCSR_CAR024        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR024
+NEDS 2020 IP           88 PRCCSR_CAR025        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR025
+NEDS 2020 IP           89 PRCCSR_CAR026        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR026
+NEDS 2020 IP           90 PRCCSR_CAR027        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR027
+NEDS 2020 IP           91 PRCCSR_CAR028        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR028
+NEDS 2020 IP           92 PRCCSR_CAR029        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CAR029
+NEDS 2020 IP           93 PRCCSR_CHP001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CHP001
+NEDS 2020 IP           94 PRCCSR_CNS001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS001
+NEDS 2020 IP           95 PRCCSR_CNS002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS002
+NEDS 2020 IP           96 PRCCSR_CNS003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS003
+NEDS 2020 IP           97 PRCCSR_CNS004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS004
+NEDS 2020 IP           98 PRCCSR_CNS005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS005
+NEDS 2020 IP           99 PRCCSR_CNS006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS006
+NEDS 2020 IP          100 PRCCSR_CNS007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS007
+NEDS 2020 IP          101 PRCCSR_CNS008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS008
+NEDS 2020 IP          102 PRCCSR_CNS009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS009
+NEDS 2020 IP          103 PRCCSR_CNS010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS010
+NEDS 2020 IP          104 PRCCSR_CNS011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS011
+NEDS 2020 IP          105 PRCCSR_CNS012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS012
+NEDS 2020 IP          106 PRCCSR_CNS013        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS013
+NEDS 2020 IP          107 PRCCSR_CNS014        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR CNS014
+NEDS 2020 IP          108 PRCCSR_ENP001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENP001
+NEDS 2020 IP          109 PRCCSR_ENP002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENP002
+NEDS 2020 IP          110 PRCCSR_ENP003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENP003
+NEDS 2020 IP          111 PRCCSR_ENP004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENP004
+NEDS 2020 IP          112 PRCCSR_ENP005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENP005
+NEDS 2020 IP          113 PRCCSR_ENP006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENP006
+NEDS 2020 IP          114 PRCCSR_ENT001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT001
+NEDS 2020 IP          115 PRCCSR_ENT002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT002
+NEDS 2020 IP          116 PRCCSR_ENT003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT003
+NEDS 2020 IP          117 PRCCSR_ENT004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT004
+NEDS 2020 IP          118 PRCCSR_ENT005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT005
+NEDS 2020 IP          119 PRCCSR_ENT006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT006
+NEDS 2020 IP          120 PRCCSR_ENT007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT007
+NEDS 2020 IP          121 PRCCSR_ENT008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT008
+NEDS 2020 IP          122 PRCCSR_ENT009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT009
+NEDS 2020 IP          123 PRCCSR_ENT010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT010
+NEDS 2020 IP          124 PRCCSR_ENT011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT011
+NEDS 2020 IP          125 PRCCSR_ENT012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT012
+NEDS 2020 IP          126 PRCCSR_ENT013        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT013
+NEDS 2020 IP          127 PRCCSR_ENT014        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT014
+NEDS 2020 IP          128 PRCCSR_ENT015        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT015
+NEDS 2020 IP          129 PRCCSR_ENT016        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT016
+NEDS 2020 IP          130 PRCCSR_ENT017        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ENT017
+NEDS 2020 IP          131 PRCCSR_ESA001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA001
+NEDS 2020 IP          132 PRCCSR_ESA002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA002
+NEDS 2020 IP          133 PRCCSR_ESA003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA003
+NEDS 2020 IP          134 PRCCSR_ESA004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA004
+NEDS 2020 IP          135 PRCCSR_ESA005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA005
+NEDS 2020 IP          136 PRCCSR_ESA006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA006
+NEDS 2020 IP          137 PRCCSR_ESA007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA007
+NEDS 2020 IP          138 PRCCSR_ESA008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA008
+NEDS 2020 IP          139 PRCCSR_ESA009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA009
+NEDS 2020 IP          140 PRCCSR_ESA010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA010
+NEDS 2020 IP          141 PRCCSR_ESA011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR ESA011
+NEDS 2020 IP          142 PRCCSR_EST001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR EST001
+NEDS 2020 IP          143 PRCCSR_EST002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR EST002
+NEDS 2020 IP          144 PRCCSR_EST003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR EST003
+NEDS 2020 IP          145 PRCCSR_EST004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR EST004
+NEDS 2020 IP          146 PRCCSR_EST005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR EST005
+NEDS 2020 IP          147 PRCCSR_EYP001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR EYP001
+NEDS 2020 IP          148 PRCCSR_EYP002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR EYP002
+NEDS 2020 IP          149 PRCCSR_FRS001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS001
+NEDS 2020 IP          150 PRCCSR_FRS002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS002
+NEDS 2020 IP          151 PRCCSR_FRS003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS003
+NEDS 2020 IP          152 PRCCSR_FRS004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS004
+NEDS 2020 IP          153 PRCCSR_FRS005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS005
+NEDS 2020 IP          154 PRCCSR_FRS006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS006
+NEDS 2020 IP          155 PRCCSR_FRS007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS007
+NEDS 2020 IP          156 PRCCSR_FRS008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS008
+NEDS 2020 IP          157 PRCCSR_FRS009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS009
+NEDS 2020 IP          158 PRCCSR_FRS010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS010
+NEDS 2020 IP          159 PRCCSR_FRS011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS011
+NEDS 2020 IP          160 PRCCSR_FRS012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS012
+NEDS 2020 IP          161 PRCCSR_FRS013        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS013
+NEDS 2020 IP          162 PRCCSR_FRS014        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS014
+NEDS 2020 IP          163 PRCCSR_FRS015        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR FRS015
+NEDS 2020 IP          164 PRCCSR_GIS001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS001
+NEDS 2020 IP          165 PRCCSR_GIS002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS002
+NEDS 2020 IP          166 PRCCSR_GIS003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS003
+NEDS 2020 IP          167 PRCCSR_GIS004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS004
+NEDS 2020 IP          168 PRCCSR_GIS005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS005
+NEDS 2020 IP          169 PRCCSR_GIS006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS006
+NEDS 2020 IP          170 PRCCSR_GIS007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS007
+NEDS 2020 IP          171 PRCCSR_GIS008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS008
+NEDS 2020 IP          172 PRCCSR_GIS009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS009
+NEDS 2020 IP          173 PRCCSR_GIS010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS010
+NEDS 2020 IP          174 PRCCSR_GIS011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS011
+NEDS 2020 IP          175 PRCCSR_GIS012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS012
+NEDS 2020 IP          176 PRCCSR_GIS013        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS013
+NEDS 2020 IP          177 PRCCSR_GIS014        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS014
+NEDS 2020 IP          178 PRCCSR_GIS015        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS015
+NEDS 2020 IP          179 PRCCSR_GIS016        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS016
+NEDS 2020 IP          180 PRCCSR_GIS017        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS017
+NEDS 2020 IP          181 PRCCSR_GIS018        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS018
+NEDS 2020 IP          182 PRCCSR_GIS019        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS019
+NEDS 2020 IP          183 PRCCSR_GIS020        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS020
+NEDS 2020 IP          184 PRCCSR_GIS021        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS021
+NEDS 2020 IP          185 PRCCSR_GIS022        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS022
+NEDS 2020 IP          186 PRCCSR_GIS023        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS023
+NEDS 2020 IP          187 PRCCSR_GIS024        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS024
+NEDS 2020 IP          188 PRCCSR_GIS025        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS025
+NEDS 2020 IP          189 PRCCSR_GIS026        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS026
+NEDS 2020 IP          190 PRCCSR_GIS027        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS027
+NEDS 2020 IP          191 PRCCSR_GIS028        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS028
+NEDS 2020 IP          192 PRCCSR_GIS029        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GIS029
+NEDS 2020 IP          193 PRCCSR_GNR001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GNR001
+NEDS 2020 IP          194 PRCCSR_GNR002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GNR002
+NEDS 2020 IP          195 PRCCSR_GNR003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GNR003
+NEDS 2020 IP          196 PRCCSR_GNR004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GNR004
+NEDS 2020 IP          197 PRCCSR_GNR005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GNR005
+NEDS 2020 IP          198 PRCCSR_GNR006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GNR006
+NEDS 2020 IP          199 PRCCSR_GNR007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GNR007
+NEDS 2020 IP          200 PRCCSR_GNR008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GNR008
+NEDS 2020 IP          201 PRCCSR_GNR009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GNR009
+NEDS 2020 IP          202 PRCCSR_GNR010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR GNR010
+NEDS 2020 IP          203 PRCCSR_HEP001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP001
+NEDS 2020 IP          204 PRCCSR_HEP002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP002
+NEDS 2020 IP          205 PRCCSR_HEP003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP003
+NEDS 2020 IP          206 PRCCSR_HEP004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP004
+NEDS 2020 IP          207 PRCCSR_HEP005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP005
+NEDS 2020 IP          208 PRCCSR_HEP006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP006
+NEDS 2020 IP          209 PRCCSR_HEP007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP007
+NEDS 2020 IP          210 PRCCSR_HEP008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP008
+NEDS 2020 IP          211 PRCCSR_HEP009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP009
+NEDS 2020 IP          212 PRCCSR_HEP010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP010
+NEDS 2020 IP          213 PRCCSR_HEP011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP011
+NEDS 2020 IP          214 PRCCSR_HEP012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP012
+NEDS 2020 IP          215 PRCCSR_HEP013        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR HEP013
+NEDS 2020 IP          216 PRCCSR_IMG001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR IMG001
+NEDS 2020 IP          217 PRCCSR_IMG002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR IMG002
+NEDS 2020 IP          218 PRCCSR_IMG003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR IMG003
+NEDS 2020 IP          219 PRCCSR_IMG004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR IMG004
+NEDS 2020 IP          220 PRCCSR_IMG005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR IMG005
+NEDS 2020 IP          221 PRCCSR_IMG006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR IMG006
+NEDS 2020 IP          222 PRCCSR_IMG007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR IMG007
+NEDS 2020 IP          223 PRCCSR_IMG008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR IMG008
+NEDS 2020 IP          224 PRCCSR_IMG009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR IMG009
+NEDS 2020 IP          225 PRCCSR_IMG010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR IMG010
+NEDS 2020 IP          226 PRCCSR_LYM001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM001
+NEDS 2020 IP          227 PRCCSR_LYM002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM002
+NEDS 2020 IP          228 PRCCSR_LYM003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM003
+NEDS 2020 IP          229 PRCCSR_LYM004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM004
+NEDS 2020 IP          230 PRCCSR_LYM005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM005
+NEDS 2020 IP          231 PRCCSR_LYM006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM006
+NEDS 2020 IP          232 PRCCSR_LYM007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM007
+NEDS 2020 IP          233 PRCCSR_LYM008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM008
+NEDS 2020 IP          234 PRCCSR_LYM009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM009
+NEDS 2020 IP          235 PRCCSR_LYM010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM010
+NEDS 2020 IP          236 PRCCSR_LYM011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR LYM011
+NEDS 2020 IP          237 PRCCSR_MAM001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM001
+NEDS 2020 IP          238 PRCCSR_MAM002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM002
+NEDS 2020 IP          239 PRCCSR_MAM003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM003
+NEDS 2020 IP          240 PRCCSR_MAM004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM004
+NEDS 2020 IP          241 PRCCSR_MAM005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM005
+NEDS 2020 IP          242 PRCCSR_MAM006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM006
+NEDS 2020 IP          243 PRCCSR_MAM007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM007
+NEDS 2020 IP          244 PRCCSR_MAM008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM008
+NEDS 2020 IP          245 PRCCSR_MAM009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM009
+NEDS 2020 IP          246 PRCCSR_MAM010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM010
+NEDS 2020 IP          247 PRCCSR_MAM011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM011
+NEDS 2020 IP          248 PRCCSR_MAM012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM012
+NEDS 2020 IP          249 PRCCSR_MAM013        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM013
+NEDS 2020 IP          250 PRCCSR_MAM014        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM014
+NEDS 2020 IP          251 PRCCSR_MAM015        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MAM015
+NEDS 2020 IP          252 PRCCSR_MHT001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MHT001
+NEDS 2020 IP          253 PRCCSR_MHT002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MHT002
+NEDS 2020 IP          254 PRCCSR_MHT003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MHT003
+NEDS 2020 IP          255 PRCCSR_MHT004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MHT004
+NEDS 2020 IP          256 PRCCSR_MHT005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MHT005
+NEDS 2020 IP          257 PRCCSR_MRS001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MRS001
+NEDS 2020 IP          258 PRCCSR_MRS002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MRS002
+NEDS 2020 IP          259 PRCCSR_MRS003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MRS003
+NEDS 2020 IP          260 PRCCSR_MRS004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MRS004
+NEDS 2020 IP          261 PRCCSR_MRS005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MRS005
+NEDS 2020 IP          262 PRCCSR_MRS006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MRS006
+NEDS 2020 IP          263 PRCCSR_MRS007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MRS007
+NEDS 2020 IP          264 PRCCSR_MST001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST001
+NEDS 2020 IP          265 PRCCSR_MST002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST002
+NEDS 2020 IP          266 PRCCSR_MST003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST003
+NEDS 2020 IP          267 PRCCSR_MST004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST004
+NEDS 2020 IP          268 PRCCSR_MST005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST005
+NEDS 2020 IP          269 PRCCSR_MST006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST006
+NEDS 2020 IP          270 PRCCSR_MST007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST007
+NEDS 2020 IP          271 PRCCSR_MST008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST008
+NEDS 2020 IP          272 PRCCSR_MST009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST009
+NEDS 2020 IP          273 PRCCSR_MST010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST010
+NEDS 2020 IP          274 PRCCSR_MST011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST011
+NEDS 2020 IP          275 PRCCSR_MST012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST012
+NEDS 2020 IP          276 PRCCSR_MST013        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST013
+NEDS 2020 IP          277 PRCCSR_MST014        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST014
+NEDS 2020 IP          278 PRCCSR_MST015        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST015
+NEDS 2020 IP          279 PRCCSR_MST016        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST016
+NEDS 2020 IP          280 PRCCSR_MST017        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST017
+NEDS 2020 IP          281 PRCCSR_MST018        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST018
+NEDS 2020 IP          282 PRCCSR_MST019        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST019
+NEDS 2020 IP          283 PRCCSR_MST020        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST020
+NEDS 2020 IP          284 PRCCSR_MST021        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST021
+NEDS 2020 IP          285 PRCCSR_MST022        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST022
+NEDS 2020 IP          286 PRCCSR_MST023        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST023
+NEDS 2020 IP          287 PRCCSR_MST024        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST024
+NEDS 2020 IP          288 PRCCSR_MST025        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST025
+NEDS 2020 IP          289 PRCCSR_MST026        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST026
+NEDS 2020 IP          290 PRCCSR_MST027        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST027
+NEDS 2020 IP          291 PRCCSR_MST028        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST028
+NEDS 2020 IP          292 PRCCSR_MST029        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST029
+NEDS 2020 IP          293 PRCCSR_MST030        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR MST030
+NEDS 2020 IP          294 PRCCSR_NCM001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR NCM001
+NEDS 2020 IP          295 PRCCSR_NCM002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR NCM002
+NEDS 2020 IP          296 PRCCSR_NCM003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR NCM003
+NEDS 2020 IP          297 PRCCSR_NCM004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR NCM004
+NEDS 2020 IP          298 PRCCSR_OST001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR OST001
+NEDS 2020 IP          299 PRCCSR_OTR001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR OTR001
+NEDS 2020 IP          300 PRCCSR_OTR002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR OTR002
+NEDS 2020 IP          301 PRCCSR_OTR003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR OTR003
+NEDS 2020 IP          302 PRCCSR_OTR004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR OTR004
+NEDS 2020 IP          303 PRCCSR_OTR005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR OTR005
+NEDS 2020 IP          304 PRCCSR_PGN001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PGN001
+NEDS 2020 IP          305 PRCCSR_PGN002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PGN002
+NEDS 2020 IP          306 PRCCSR_PGN003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PGN003
+NEDS 2020 IP          307 PRCCSR_PGN004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PGN004
+NEDS 2020 IP          308 PRCCSR_PGN005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PGN005
+NEDS 2020 IP          309 PRCCSR_PGN006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PGN006
+NEDS 2020 IP          310 PRCCSR_PGN007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PGN007
+NEDS 2020 IP          311 PRCCSR_PGN008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PGN008
+NEDS 2020 IP          312 PRCCSR_PGN009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PGN009
+NEDS 2020 IP          313 PRCCSR_PLC001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PLC001
+NEDS 2020 IP          314 PRCCSR_PLC002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PLC002
+NEDS 2020 IP          315 PRCCSR_PNS001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PNS001
+NEDS 2020 IP          316 PRCCSR_PNS002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PNS002
+NEDS 2020 IP          317 PRCCSR_PNS003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PNS003
+NEDS 2020 IP          318 PRCCSR_PNS004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PNS004
+NEDS 2020 IP          319 PRCCSR_PNS005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PNS005
+NEDS 2020 IP          320 PRCCSR_PNS006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR PNS006
+NEDS 2020 IP          321 PRCCSR_RAD001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RAD001
+NEDS 2020 IP          322 PRCCSR_RAD002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RAD002
+NEDS 2020 IP          323 PRCCSR_RAD003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RAD003
+NEDS 2020 IP          324 PRCCSR_RAD004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RAD004
+NEDS 2020 IP          325 PRCCSR_RES001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES001
+NEDS 2020 IP          326 PRCCSR_RES002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES002
+NEDS 2020 IP          327 PRCCSR_RES003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES003
+NEDS 2020 IP          328 PRCCSR_RES004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES004
+NEDS 2020 IP          329 PRCCSR_RES005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES005
+NEDS 2020 IP          330 PRCCSR_RES006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES006
+NEDS 2020 IP          331 PRCCSR_RES007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES007
+NEDS 2020 IP          332 PRCCSR_RES008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES008
+NEDS 2020 IP          333 PRCCSR_RES009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES009
+NEDS 2020 IP          334 PRCCSR_RES010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES010
+NEDS 2020 IP          335 PRCCSR_RES011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES011
+NEDS 2020 IP          336 PRCCSR_RES012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES012
+NEDS 2020 IP          337 PRCCSR_RES013        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES013
+NEDS 2020 IP          338 PRCCSR_RES014        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RES014
+NEDS 2020 IP          339 PRCCSR_RHB001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RHB001
+NEDS 2020 IP          340 PRCCSR_RHB002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RHB002
+NEDS 2020 IP          341 PRCCSR_RHB003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RHB003
+NEDS 2020 IP          342 PRCCSR_RHB004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR RHB004
+NEDS 2020 IP          343 PRCCSR_SKB001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SKB001
+NEDS 2020 IP          344 PRCCSR_SKB002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SKB002
+NEDS 2020 IP          345 PRCCSR_SKB003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SKB003
+NEDS 2020 IP          346 PRCCSR_SKB004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SKB004
+NEDS 2020 IP          347 PRCCSR_SKB005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SKB005
+NEDS 2020 IP          348 PRCCSR_SKB006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SKB006
+NEDS 2020 IP          349 PRCCSR_SKB007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SKB007
+NEDS 2020 IP          350 PRCCSR_SKB008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SKB008
+NEDS 2020 IP          351 PRCCSR_SKB009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SKB009
+NEDS 2020 IP          352 PRCCSR_SKB010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SKB010
+NEDS 2020 IP          353 PRCCSR_SUD001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SUD001
+NEDS 2020 IP          354 PRCCSR_SUD002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SUD002
+NEDS 2020 IP          355 PRCCSR_SUD003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SUD003
+NEDS 2020 IP          356 PRCCSR_SUD004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR SUD004
+NEDS 2020 IP          357 PRCCSR_URN001        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN001
+NEDS 2020 IP          358 PRCCSR_URN002        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN002
+NEDS 2020 IP          359 PRCCSR_URN003        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN003
+NEDS 2020 IP          360 PRCCSR_URN004        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN004
+NEDS 2020 IP          361 PRCCSR_URN005        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN005
+NEDS 2020 IP          362 PRCCSR_URN006        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN006
+NEDS 2020 IP          363 PRCCSR_URN007        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN007
+NEDS 2020 IP          364 PRCCSR_URN008        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN008
+NEDS 2020 IP          365 PRCCSR_URN009        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN009
+NEDS 2020 IP          366 PRCCSR_URN010        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN010
+NEDS 2020 IP          367 PRCCSR_URN011        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN011
+NEDS 2020 IP          368 PRCCSR_URN012        2   Num  Indication that at least one ICD-10-PCS procedure on the record is included in CCSR URN012
+NEDS 2020 IP          369 PRCCSR_VERSION       6   Char Version of CCSR for ICD-10-PCS procedures
+NEDS 2020 IP          370 TOTCHG_IP           12.2 Num  Total charge for ED and inpatient services

@@ -1,0 +1,225 @@
+database_name,discharge_year_of_data,file_name,data_element_number,data_element_name,length_of_data_element,non_zero_number_of_digits_after_decimal_point_for_numeric_data_element,data_element_type,data_element_label
+NEDS,2010,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2010,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2010,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2010,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2010,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2010,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2010,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2010,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2010,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2010,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2010,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2010,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2010,Hospital,13,S_HOSP_U,6,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2010,Hospital,14,TOTAL_EDVISITS,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2010,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2011,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2011,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2011,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2011,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2011,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2011,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2011,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2011,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2011,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2011,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2011,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2011,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2011,Hospital,13,S_HOSP_U,6,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2011,Hospital,14,TOTAL_EDVISITS,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2011,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2011,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2011,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2011,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2011,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2011,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2011,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2011,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2011,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2011,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2011,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2011,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2011,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2011,Hospital,13,S_HOSP_U,6,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2011,Hospital,14,TOTAL_EDVISITS,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2011,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2012,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2012,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2012,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2012,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2012,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2012,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2012,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2012,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2012,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2012,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2012,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2012,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2012,Hospital,13,S_HOSP_U,6,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2012,Hospital,14,TOTAL_EDVISITS,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2012,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2013,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2013,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2013,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2013,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2013,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2013,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2013,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2013,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2013,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2013,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2013,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2013,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2013,Hospital,13,S_HOSP_U,6,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2013,Hospital,14,TOTAL_EDVISITS,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2013,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2014,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2014,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2014,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2014,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2014,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2014,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2014,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2014,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2014,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2014,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2014,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2014,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2014,Hospital,13,S_HOSP_U,6,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2014,Hospital,14,TOTAL_EDVISITS,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2014,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2015,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2015,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2015,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2015,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2015,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2015,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2015,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2015,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2015,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2015,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2015,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2015,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2015,Hospital,13,S_HOSP_U,4,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2015,Hospital,14,TOTAL_EDVISITS,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2015,Hospital,15,YEAR,4,NA,Num,Calendar year
+NEDS,2016,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2016,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2016,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2016,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2016,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2016,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2016,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2016,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2016,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2016,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2016,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2016,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2016,Hospital,13,S_HOSP_U,4,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2016,Hospital,14,TOTAL_EDVisits,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2016,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2017,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2017,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2017,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2017,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2017,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2017,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2017,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2017,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2017,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2017,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2017,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2017,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2017,Hospital,13,S_HOSP_U,4,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2017,Hospital,14,TOTAL_EDVisits,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2017,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2018,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2018,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2018,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2018,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2018,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2018,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2018,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2018,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2018,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2018,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2018,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2018,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2018,Hospital,13,S_HOSP_U,4,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2018,Hospital,14,TOTAL_EDVisits,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2018,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2019,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2019,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2019,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2019,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2019,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2019,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2019,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2019,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2019,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2019,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2019,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2019,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2019,Hospital,13,S_HOSP_U,4,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2019,Hospital,14,TOTAL_EDVisits,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2019,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2020,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2020,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2020,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2020,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2020,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2020,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2020,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2020,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2020,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2020,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2020,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2020,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2020,Hospital,13,S_HOSP_U,4,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2020,Hospital,14,TOTAL_EDVisits,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2020,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2021,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2021,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2021,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2021,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2021,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2021,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2021,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2021,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2021,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2021,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2021,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2021,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2021,Hospital,13,S_HOSP_U,4,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2021,Hospital,14,TOTAL_EDVisits,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2021,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2022,Hospital,1,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2022,Hospital,2,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2022,Hospital,3,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital
+NEDS,2022,Hospital,4,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2022,Hospital,5,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2022,Hospital,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation
+NEDS,2022,Hospital,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation
+NEDS,2022,Hospital,8,HOSP_UR_TEACH,2,NA,Num,Teaching status of hospital
+NEDS,2022,Hospital,9,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2022,Hospital,10,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2022,Hospital,11,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2022,Hospital,12,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2022,Hospital,13,S_HOSP_U,4,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2022,Hospital,14,TOTAL_EDVisits,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2022,Hospital,15,YEAR,4,NA,Num,Calendar Year
+NEDS,2023,HOSPITAL,1,HOSP_ED,5,NA,Num,NEDS Hospital Number
+NEDS,2023,HOSPITAL,2,NEDS_STRATUM,5,NA,Num,NEDS Hospital Stratum Number
+NEDS,2023,HOSPITAL,3,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2023,HOSPITAL,4,HOSPWT,11,7,Num,Weight to hospitals in AHA universe
+NEDS,2023,HOSPITAL,5,HOSP_CONTROL,2,NA,Num,Control/ownership of hospital (original)
+NEDS,2023,HOSPITAL,6,HOSP_TRAUMA,2,NA,Num,Trauma level designation (original)
+NEDS,2023,HOSPITAL,7,HOSP_URCAT4,2,NA,Num,Hospital urban-rural designation (original)
+NEDS,2023,HOSPITAL,8,HOSP_UR_TEACH,2,NA,Num,Teaching status and urban/rural designation of hospital (original)
+NEDS,2023,HOSPITAL,9,N_DISC_U,8,NA,Num,Number of AHA universe ED visits in NEDS_STRATUM
+NEDS,2023,HOSPITAL,10,N_HOSP_U,4,NA,Num,Number of AHA universe hospitals in NEDS_STRATUM
+NEDS,2023,HOSPITAL,11,S_DISC_U,8,NA,Num,Number of sample discharges in NEDS_STRATUM
+NEDS,2023,HOSPITAL,12,S_HOSP_U,4,NA,Num,Number of sample hospitals in NEDS_STRATUM
+NEDS,2023,HOSPITAL,13,TOTAL_EDVisits,8,NA,Num,Total number of ED visits from this hospital in the NEDS
+NEDS,2023,HOSPITAL,14,YEAR,4,NA,Num,Calendar Year

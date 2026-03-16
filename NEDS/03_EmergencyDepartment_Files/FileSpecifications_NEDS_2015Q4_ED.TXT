@@ -1,0 +1,89 @@
+Data Set Name: NEDS_2015Q4_ED                  
+Number of Observations: 6534198
+Total Number of Data Elements: 71
+
+
+ Columns    Description
+========    ===========
+ 1 -   4    Database name
+ 6 -   9    Discharge year of data
+11 -  19    File name
+21 -  23    Data element number
+25 -  43    Data element name
+      45    Length of data element
+      48    Non-zero number of digits after decimal point for numeric data element
+50 -  53    Data element type (Num=numeric; Char=character)
+55 - 154    Data element label
+
+
+NEDS 2015 Q4 ED       1 CPT1                 5   Char CPT/HCPCS procedure code 1
+NEDS 2015 Q4 ED       2 CPT2                 5   Char CPT/HCPCS procedure code 2
+NEDS 2015 Q4 ED       3 CPT3                 5   Char CPT/HCPCS procedure code 3
+NEDS 2015 Q4 ED       4 CPT4                 5   Char CPT/HCPCS procedure code 4
+NEDS 2015 Q4 ED       5 CPT5                 5   Char CPT/HCPCS procedure code 5
+NEDS 2015 Q4 ED       6 CPT6                 5   Char CPT/HCPCS procedure code 6
+NEDS 2015 Q4 ED       7 CPT7                 5   Char CPT/HCPCS procedure code 7
+NEDS 2015 Q4 ED       8 CPT8                 5   Char CPT/HCPCS procedure code 8
+NEDS 2015 Q4 ED       9 CPT9                 5   Char CPT/HCPCS procedure code 9
+NEDS 2015 Q4 ED      10 CPT10                5   Char CPT/HCPCS procedure code 10
+NEDS 2015 Q4 ED      11 CPT11                5   Char CPT/HCPCS procedure code 11
+NEDS 2015 Q4 ED      12 CPT12                5   Char CPT/HCPCS procedure code 12
+NEDS 2015 Q4 ED      13 CPT13                5   Char CPT/HCPCS procedure code 13
+NEDS 2015 Q4 ED      14 CPT14                5   Char CPT/HCPCS procedure code 14
+NEDS 2015 Q4 ED      15 CPT15                5   Char CPT/HCPCS procedure code 15
+NEDS 2015 Q4 ED      16 CPTCCS1              4   Num  CCS: CPT 1
+NEDS 2015 Q4 ED      17 CPTCCS2              4   Num  CCS: CPT 2
+NEDS 2015 Q4 ED      18 CPTCCS3              4   Num  CCS: CPT 3
+NEDS 2015 Q4 ED      19 CPTCCS4              4   Num  CCS: CPT 4
+NEDS 2015 Q4 ED      20 CPTCCS5              4   Num  CCS: CPT 5
+NEDS 2015 Q4 ED      21 CPTCCS6              4   Num  CCS: CPT 6
+NEDS 2015 Q4 ED      22 CPTCCS7              4   Num  CCS: CPT 7
+NEDS 2015 Q4 ED      23 CPTCCS8              4   Num  CCS: CPT 8
+NEDS 2015 Q4 ED      24 CPTCCS9              4   Num  CCS: CPT 9
+NEDS 2015 Q4 ED      25 CPTCCS10             4   Num  CCS: CPT 10
+NEDS 2015 Q4 ED      26 CPTCCS11             4   Num  CCS: CPT 11
+NEDS 2015 Q4 ED      27 CPTCCS12             4   Num  CCS: CPT 12
+NEDS 2015 Q4 ED      28 CPTCCS13             4   Num  CCS: CPT 13
+NEDS 2015 Q4 ED      29 CPTCCS14             4   Num  CCS: CPT 14
+NEDS 2015 Q4 ED      30 CPTCCS15             4   Num  CCS: CPT 15
+NEDS 2015 Q4 ED      31 DXVER                2   Num  Diagnosis Version
+NEDS 2015 Q4 ED      32 HCUPFILE             4   Char Source of HCUP Record (SID or SEDD)
+NEDS 2015 Q4 ED      33 HOSP_ED              5   Num  HCUP ED hospital identifier
+NEDS 2015 Q4 ED      34 I10_DX1              7   Char ICD-10-CM Diagnosis 1
+NEDS 2015 Q4 ED      35 I10_DX2              7   Char ICD-10-CM Diagnosis 2
+NEDS 2015 Q4 ED      36 I10_DX3              7   Char ICD-10-CM Diagnosis 3
+NEDS 2015 Q4 ED      37 I10_DX4              7   Char ICD-10-CM Diagnosis 4
+NEDS 2015 Q4 ED      38 I10_DX5              7   Char ICD-10-CM Diagnosis 5
+NEDS 2015 Q4 ED      39 I10_DX6              7   Char ICD-10-CM Diagnosis 6
+NEDS 2015 Q4 ED      40 I10_DX7              7   Char ICD-10-CM Diagnosis 7
+NEDS 2015 Q4 ED      41 I10_DX8              7   Char ICD-10-CM Diagnosis 8
+NEDS 2015 Q4 ED      42 I10_DX9              7   Char ICD-10-CM Diagnosis 9
+NEDS 2015 Q4 ED      43 I10_DX10             7   Char ICD-10-CM Diagnosis 10
+NEDS 2015 Q4 ED      44 I10_DX11             7   Char ICD-10-CM Diagnosis 11
+NEDS 2015 Q4 ED      45 I10_DX12             7   Char ICD-10-CM Diagnosis 12
+NEDS 2015 Q4 ED      46 I10_DX13             7   Char ICD-10-CM Diagnosis 13
+NEDS 2015 Q4 ED      47 I10_DX14             7   Char ICD-10-CM Diagnosis 14
+NEDS 2015 Q4 ED      48 I10_DX15             7   Char ICD-10-CM Diagnosis 15
+NEDS 2015 Q4 ED      49 I10_DX16             7   Char ICD-10-CM Diagnosis 16
+NEDS 2015 Q4 ED      50 I10_DX17             7   Char ICD-10-CM Diagnosis 17
+NEDS 2015 Q4 ED      51 I10_DX18             7   Char ICD-10-CM Diagnosis 18
+NEDS 2015 Q4 ED      52 I10_DX19             7   Char ICD-10-CM Diagnosis 19
+NEDS 2015 Q4 ED      53 I10_DX20             7   Char ICD-10-CM Diagnosis 20
+NEDS 2015 Q4 ED      54 I10_DX21             7   Char ICD-10-CM Diagnosis 21
+NEDS 2015 Q4 ED      55 I10_DX22             7   Char ICD-10-CM Diagnosis 22
+NEDS 2015 Q4 ED      56 I10_DX23             7   Char ICD-10-CM Diagnosis 23
+NEDS 2015 Q4 ED      57 I10_DX24             7   Char ICD-10-CM Diagnosis 24
+NEDS 2015 Q4 ED      58 I10_DX25             7   Char ICD-10-CM Diagnosis 25
+NEDS 2015 Q4 ED      59 I10_DX26             7   Char ICD-10-CM Diagnosis 26
+NEDS 2015 Q4 ED      60 I10_DX27             7   Char ICD-10-CM Diagnosis 27
+NEDS 2015 Q4 ED      61 I10_DX28             7   Char ICD-10-CM Diagnosis 28
+NEDS 2015 Q4 ED      62 I10_DX29             7   Char ICD-10-CM Diagnosis 29
+NEDS 2015 Q4 ED      63 I10_DX30             7   Char ICD-10-CM Diagnosis 30
+NEDS 2015 Q4 ED      64 I10_ECAUSE1          7   Char ICD-10-CM External cause 1
+NEDS 2015 Q4 ED      65 I10_ECAUSE2          7   Char ICD-10-CM External cause 2
+NEDS 2015 Q4 ED      66 I10_ECAUSE3          7   Char ICD-10-CM External cause 3
+NEDS 2015 Q4 ED      67 I10_ECAUSE4          7   Char ICD-10-CM External cause 4
+NEDS 2015 Q4 ED      68 I10_NDX              3   Num  ICD-10-CM Number of diagnoses on this record
+NEDS 2015 Q4 ED      69 I10_NECAUSE          3   Num  ICD-10-CM Number of external cause codes on this record
+NEDS 2015 Q4 ED      70 KEY_ED              16   Num  HCUP NEDS record identifier
+NEDS 2015 Q4 ED      71 NCPT                 4   Num  Number of CPT/HCPCS procedures for this visit

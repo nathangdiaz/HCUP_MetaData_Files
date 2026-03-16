@@ -1,0 +1,348 @@
+---
+title: "Downloading HCUP-NEDS File Specification"
+author: "Nathan G. Diaz"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r preparation}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+knitr::opts_chunk$set(fig.width=8, fig.height=7) 
+
+packages = c("tidyverse", "readr", "here")
+
+# install missing packages
+missing_packages = packages[!(packages %in% installed.packages()[,"Package"])]
+if(length(missing_packages)) install.packages(missing_packages)
+
+# load packages
+lapply(packages, library, character.only = TRUE)
+```
+
+```{r clean names function}
+### Created Functions
+# clean names
+clean_names_str = function(x) {
+  x %>%
+    str_trim() %>%
+    str_to_lower() %>%
+    str_replace_all("[^A-Za-z0-9]+", "_") %>%
+    str_replace_all("_+", "_") %>%
+    str_replace_all("^_|_$", "")
+}
+```
+
+```{r download HCUP NIS data from internet function}
+# downloads files from the internent 
+download_files = function(file_names, out_dir, base_url) {
+  # Ensure output directory exists
+  if (!dir.exists(out_dir)) dir.create(out_dir, recursive = TRUE)
+  
+  for (file_name in file_names) {
+    cat("Processing:", file_name, "\n")
+    directory = file.path(out_dir, file_name)
+    url = paste0(base_url, "/", file_name)
+    
+    # Download if not already present
+    if (!file.exists(directory)) {
+      tryCatch({
+        download.file(url = url, destfile = directory, mode = "wb", quiet = TRUE)
+        cat("  Downloaded successfully\n")
+      }, error = function(e) {
+        cat("  ERROR downloading:", conditionMessage(e), "\n")
+      })
+    } else {
+      cat("  Already exists, skipping download\n")
+    }
+  }
+  
+  cat("All files processed.\n")
+}
+```
+
+```{r}
+import_neds_files = function(file_names, out_dir) {
+  library(dplyr)
+  library(stringr)
+  library(readr)
+  
+  # Empty dataframe to store all files
+  df = data.frame()
+  
+  for (file_name in file_names) {
+  
+  cat("Processing:", file_name, "\n")
+  directory = file.path(out_dir, file_name)
+  lines = readLines(directory)
+  
+  ### --- Metadata portion --- ###
+  # Isolate metadata portion
+  start_idx = which(str_detect(lines, "==+")) + 1
+  # cat("start_idx:", start_idx, "\n")
+  end_idx   = which(str_detect(lines, "^NEDS"))[1] - 3
+  # cat("end_idx:", end_idx, "\n")
+  data_lines = lines[start_idx:end_idx]
+  # print(data_lines)
+  
+  # Create Metadata dataframe
+  column_data = as.data.frame(data_lines, stringsAsFactors = FALSE) %>%
+    mutate(
+      data_lines = str_trim(data_lines),
+      column_name = if_else(
+        str_detect(data_lines, "([A-Z].+)$"),
+        str_extract(data_lines, "([A-Z].+)$"),
+        NA_character_
+      ),
+      start_index = if_else(
+        str_detect(data_lines, "^(\\d*)"),
+        str_extract(data_lines, "^(\\d*)"),
+        NA_character_
+      ),
+      end_index = case_when(
+        str_detect(data_lines, "\\d\\s+-\\s+\\d") ~ str_extract(data_lines, "-\\s+(\\d+)") %>% str_extract("\\d+"),
+        !str_detect(data_lines, "\\d\\s+-\\s+\\d") ~ str_extract(data_lines, "^(\\d+)"),
+        TRUE ~ NA_character_
+      )
+    ) %>%
+    select(-data_lines) %>%
+    mutate(
+      column_name = case_when(
+        str_detect(column_name, "Starting column")   ~ "Starting column",
+        str_detect(column_name, "Ending column")     ~ "Ending column",
+        str_detect(column_name, "Data element type") ~ "Data element type",
+        TRUE ~ column_name
+      ),
+      column_name = clean_names_str(column_name),
+      start_index = as.numeric(start_index),
+      end_index   = as.numeric(end_index)
+    ) %>%
+    # Extend end_index for length_of_data_element to capture 2-digit values e.g. "11", "12", "16"
+    mutate(
+      end_index = case_when(
+        column_name == "length_of_data_element" ~ start_index + 1,
+        TRUE ~ end_index
+      )
+    )
+  
+  ### --- Data portion --- ###
+  start_idx = which(str_detect(lines, "^NEDS"))[1]
+  end_idx   = length(lines)
+  data_lines = lines[start_idx:end_idx]
+  
+  # preform some data cleaning on the character vector 
+  data_lines = case_when(
+    
+    # Replace decimal point with space e.g. "11.7" -> "11 7"
+    str_detect(data_lines, "\\d\\.\\d") ~ str_replace(data_lines, "\\.", " "),
+    
+    # Replace trailing letters with equal number of spaces
+    str_detect(data_lines, "\\s(\\d+)[A-Z]+\\s") ~ str_replace(
+      # string being manipulated
+      data_lines,
+      # the condition to be replaced
+      "(\\d+)([A-Z]+)",
+      # the string being replaced 
+      paste0(
+        "\\1",                                          # Keep captured digits
+        strrep(" ", str_length(                         # Replace letters with spaces
+          str_extract(data_lines, "(?<=\\d)[A-Z]+")))   # Count only the letters e.g. "AL"=2, "N"=1
+      )
+    ),
+    TRUE ~ data_lines   # Leave all other lines unchanged
+  )
+  
+  # Create fwf object
+  fwf_cols = fwf_positions(
+    start = column_data$start_index, 
+    end   = column_data$end_index,
+    col_names = column_data$column_name
+  )
+  
+  # Read fixed-width data
+  temp = read_fwf(
+    file = I(data_lines),
+    col_positions = fwf_cols,
+    trim_ws = TRUE
+  )
+  
+  # Append to master dataframe
+  df = bind_rows(df, temp)
+}
+
+  
+  ### Add column length the start and end columns are not provided within the NIS data
+  # df = df %>%
+  # mutate(column_length = (end_index - start_index) + 1) %>%
+  # select(database_name:end_index,
+  #        column_length,
+  #        non_zero_number_of_digits_after_decimal_point_for_numeric_data_element:data_element_label)
+  
+  return(df)
+}
+```
+
+```{r, Core Files}
+### Defining Arguements
+file_names = c(
+  "FileSpecifications_NEDS_2010_Core.TXT",
+  
+  # the 2011 has two versions
+  "FileSpecifications_NEDS_2011_Core.TXT", # version one
+  "FileSpecifications_NEDS_2011v2_Core.TXT", 
+  
+  "FileSpecifications_NEDS_2012_Core.TXT", 
+  "FileSpecifications_NEDS_2013_Core.TXT", 
+  "FileSpecifications_NEDS_2014_Core.TXT", 
+  "FileSpecifications_NEDS_2015_Core.TXT", 
+  "FileSpecifications_NEDS_2016_Core.TXT", 
+  "FileSpecifications_NEDS_2017_Core.TXT", 
+  "FileSpecifications_NEDS_2018_Core.TXT", 
+  "FileSpecifications_NEDS_2019_Core.TXT", 
+  "FileSpecifications_NEDS_2020_Core.TXT", 
+  "FileSpecifications_NEDS_2021_Core.TXT", 
+  "FileSpecifications_NEDS_2022_Core.TXT", 
+  "FileSpecifications_NEDS_2023_CORE.TXT"
+)
+out_dir = "NEDS/01_Core_Files"
+base_url = "https://hcup-us.ahrq.gov/db/nation/neds/stats"
+
+### Downloading HCUP-NIS Core Files
+download_files(file_names, out_dir, base_url)
+
+### Creating MetaData Files for Core Files
+neds_df = import_neds_files(file_names, out_dir)
+
+### Saving the dataframe
+write_csv(neds_df, file = here(out_dir, "Core_FilesMetadata_030925.csv"))
+```
+
+```{r, Hospital Files}
+### Defining Arguements
+file_names = c(
+  "FileSpecifications_NEDS_2010_Hospital.TXT", 
+  
+  # the 2011 has two versions
+  "FileSpecifications_NEDS_2011_Hospital.TXT", # version one 
+  "FileSpecifications_NEDS_2011v2_Hospital.TXT",
+  
+  "FileSpecifications_NEDS_2012_Hospital.TXT", 
+  "FileSpecifications_NEDS_2013_Hospital.TXT", 
+  "FileSpecifications_NEDS_2014_Hospital.TXT", 
+  "FileSpecifications_NEDS_2015_Hospital.TXT",
+  "FileSpecifications_NEDS_2016_Hospital.TXT", 
+  "FileSpecifications_NEDS_2017_Hospital.TXT", 
+  "FileSpecifications_NEDS_2018_Hospital.TXT", 
+  "FileSpecifications_NEDS_2019_Hospital.TXT", 
+  "FileSpecifications_NEDS_2020_Hospital.TXT", 
+  "FileSpecifications_NEDS_2021_Hospital.TXT", 
+  "FileSpecifications_NEDS_2022_Hospital.TXT", 
+  "FileSpecifications_NEDS_2023_HOSPITAL.TXT"
+)
+out_dir = "NEDS/02_Hospital_Files"
+base_url = "https://hcup-us.ahrq.gov/db/nation/neds/stats"
+
+### Downloading HCUP-NIS Core Files
+download_files(file_names, out_dir, base_url)
+
+### Creating MetaData Files for Core Files
+neds_df = import_neds_files(file_names, out_dir)
+
+### Saving the dataframe
+write_csv(neds_df,  file = here(out_dir, "Hospital_FilesMetadata_030925.csv"))
+```
+
+```{r, Supplementary ED Files}
+### Defining Arguements
+file_names = c(
+  "FileSpecifications_NEDS_2010_ED.TXT", 
+  
+  # the 2011 has two versions
+  "FileSpecifications_NEDS_2011_ED.TXT", # version one
+  "FileSpecifications_NEDS_2011v2_ED.TXT", 
+  
+  "FileSpecifications_NEDS_2012_ED.TXT",
+  "FileSpecifications_NEDS_2013_ED.TXT", 
+  "FileSpecifications_NEDS_2014_ED.TXT", 
+  "FileSpecifications_NEDS_2015Q1Q3_ED.TXT", 
+  "FileSpecifications_NEDS_2015Q4_ED.TXT", 
+  "FileSpecifications_NEDS_2016_ED.TXT", 
+  "FileSpecifications_NEDS_2017_ED.TXT", 
+  "FileSpecifications_NEDS_2018_ED.TXT", 
+  "FileSpecifications_NEDS_2019_ED.TXT", 
+  "FileSpecifications_NEDS_2020_ED.TXT", 
+  "FileSpecifications_NEDS_2021_ED.TXT", 
+  "FileSpecifications_NEDS_2022_ED.TXT", 
+  "FileSpecifications_NEDS_2023_ED.TXT"
+)
+out_dir = "NEDS/03_EmergencyDepartment_Files"
+base_url = "https://hcup-us.ahrq.gov/db/nation/neds/stats"
+
+### Downloading HCUP-NIS Core Files
+download_files(file_names, out_dir, base_url)
+
+### Creating MetaData Files for Core Files
+neds_df = import_neds_files(file_names, out_dir)
+
+### Saving the dataframe
+write_csv(neds_df, file = here(out_dir, "Severity_FilesMetadata_030925.csv"))
+```
+
+```{r, Supplementary Inpatient Files}
+### Defining Arguements
+file_names = c(
+  "FileSpecifications_NEDS_2010_IP.TXT", 
+  
+  # the 2011 has two versions
+  "FileSpecifications_NEDS_2011_IP.TXT", # version one
+  "FileSpecifications_NEDSv2_2011_IP.TXT", 
+  
+  "FileSpecifications_NEDS_2012_IP.TXT",
+  "FileSpecifications_NEDS_2013_IP.TXT", 
+  "FileSpecifications_NEDS_2014_IP.TXT", 
+  "FileSpecifications_NEDS_2015Q1Q3_IP.TXT",
+  "FileSpecifications_NEDS_2015Q4_IP.TXT", 
+  "FileSpecifications_NEDS_2016_IP.TXT", 
+  "FileSpecifications_NEDS_2017_IP.TXT", 
+  "FileSpecifications_NEDS_2018_IP.TXT",
+  "FileSpecifications_NEDS_2019_IP.TXT", 
+  "FileSpecifications_NEDS_2020_IP.TXT", 
+  "FileSpecifications_NEDS_2021_IP.TXT",
+  "FileSpecifications_NEDS_2022_IP.TXT", 
+  "FileSpecifications_NEDS_2023_IP.TXT"
+  
+)
+out_dir = "NEDS/04_Inpatient_Files"
+base_url = "https://hcup-us.ahrq.gov/db/nation/neds/stats"
+
+### Downloading HCUP-NIS Core Files
+download_files(file_names, out_dir, base_url)
+
+### Creating MetaData Files for Core Files
+neds_df = import_neds_files(file_names, out_dir)
+
+### Saving the dataframe
+write_csv(neds_df,  file = here(out_dir, "SupplementaryInpatient_FilesMetadata_030925.csv"))
+```
+
+```{r, DX_PR_GRPS Files}
+### Defining Arguements
+file_names = c(
+  "FileSpecifications_NEDS_2018_DX_PR_GRPS.TXT", 
+  "FileSpecifications_NEDS_2019_DX_PR_GRPS.TXT", 
+  "FileSpecifications_NEDS_2020_DX_PR_GRPS.TXT", 
+  "FileSpecifications_NEDS_2021_DX_PR_GRPS.TXT", 
+  "FileSpecifications_NEDS_2022_DX_PR_GRPS.TXT",
+  "FileSpecifications_NEDS_2023_DX_PR_GRPS.TXT"
+)
+out_dir = "NEDS/05_DX_PR_GRPS_Files"
+base_url = "https://hcup-us.ahrq.gov/db/nation/neds/stats"
+
+### Downloading HCUP-NIS Core Files
+download_files(file_names, out_dir, base_url)
+
+### Creating MetaData Files for Core Files
+neds_df = import_neds_files(file_names, out_dir)
+
+### Saving the dataframe
+write_csv(neds_df, file = here(out_dir, "DX_PR_GRPS_FilesMetadata_030925.csv"))
+```

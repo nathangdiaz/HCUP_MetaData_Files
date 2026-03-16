@@ -167,7 +167,7 @@ file_names = c(
   "FileSpecifications_NIS_2022_Core.TXT",
   "FileSpecifications_NIS_2023_Core.TXT"
 )
-out_dir = "01_Core_Files"
+out_dir = "NIS/01_Core_Files"
 base_url = "https://hcup-us.ahrq.gov/db/nation/nis/tools/stats"
 
 ### Downloading HCUP-NIS Core Files
@@ -198,7 +198,7 @@ file_names = c(
   "FileSpecifications_NIS_2022_Hospital.TXT",
   "FileSpecifications_NIS_2023_Hospital.TXT"
 )
-out_dir = "02_Hospital_Files"
+out_dir = "NIS/02_Hospital_Files"
 base_url = "https://hcup-us.ahrq.gov/db/nation/nis/tools/stats"
 
 ### Downloading HCUP-NIS Core Files
@@ -233,7 +233,7 @@ file_names = c(
   "FileSpecifications_NIS_2022_Severity.TXT",
   "FileSpecifications_NIS_2023_Severity.TXT"
 )
-out_dir = "03_Severity_Files"
+out_dir = "NIS/03_Severity_Files"
 base_url = "https://hcup-us.ahrq.gov/db/nation/nis/tools/stats"
 
 ### Downloading HCUP-NIS Core Files
@@ -271,7 +271,7 @@ file_names = c(
   "FileSpecifications_NIS_2022_DX_PR_GRPS.TXT",
   "FileSpecifications_NIS_2023_DX_PR_GRPS.TXT"
 )
-out_dir = "04_DX_PR_GRPS_Files"
+out_dir = "NIS/04_DX_PR_GRPS_Files"
 base_url = "https://hcup-us.ahrq.gov/db/nation/nis/tools/stats"
 
 ### Downloading HCUP-NIS Core Files

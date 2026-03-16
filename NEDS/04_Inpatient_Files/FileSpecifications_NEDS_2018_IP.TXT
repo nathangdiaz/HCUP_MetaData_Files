@@ -1,0 +1,44 @@
+Data Set Name: NEDS_2018_IP                    
+Number of Observations: 5091286
+Total Number of Data Elements: 26
+
+
+ Columns    Description
+========    ===========
+ 1 -   4    Database name
+ 6 -   9    Discharge year of data
+11 -  21    File name
+23 -  25    Data element number
+27 -  45    Data element name
+      47    Length of data element
+      50    Non-zero number of digits after decimal point for numeric data element
+52 -  55    Data element type (Num=numeric; Char=character)
+57 - 156    Data element label
+
+
+NEDS 2018 IP            1 HOSP_ED              5   Num  HCUP ED hospital identifier
+NEDS 2018 IP            2 KEY_ED              16   Num  HCUP NEDS record identifier
+NEDS 2018 IP            3 DISP_IP              2   Num  Disposition of patient (uniform) from IP
+NEDS 2018 IP            4 DRG                  3   Num  DRG in effect on discharge date
+NEDS 2018 IP            5 DRGVER               2   Num  DRG grouper version used on discharge date
+NEDS 2018 IP            6 DRG_NoPOA            3   Num  DRG in use on discharge date, calculated without POA
+NEDS 2018 IP            7 I10_NPR_IP           3   Num  Number of ICD-10-PCS procedures from inpatient discharge record
+NEDS 2018 IP            8 I10_PR_IP1           7   Char ICD-10-PCS Procedure 1 from inpatient discharge record
+NEDS 2018 IP            9 I10_PR_IP2           7   Char ICD-10-PCS Procedure 2 from inpatient discharge record
+NEDS 2018 IP           10 I10_PR_IP3           7   Char ICD-10-PCS Procedure 3 from inpatient discharge record
+NEDS 2018 IP           11 I10_PR_IP4           7   Char ICD-10-PCS Procedure 4 from inpatient discharge record
+NEDS 2018 IP           12 I10_PR_IP5           7   Char ICD-10-PCS Procedure 5 from inpatient discharge record
+NEDS 2018 IP           13 I10_PR_IP6           7   Char ICD-10-PCS Procedure 6 from inpatient discharge record
+NEDS 2018 IP           14 I10_PR_IP7           7   Char ICD-10-PCS Procedure 7 from inpatient discharge record
+NEDS 2018 IP           15 I10_PR_IP8           7   Char ICD-10-PCS Procedure 8 from inpatient discharge record
+NEDS 2018 IP           16 I10_PR_IP9           7   Char ICD-10-PCS Procedure 9 from inpatient discharge record
+NEDS 2018 IP           17 I10_PR_IP10          7   Char ICD-10-PCS Procedure 10 from inpatient discharge record
+NEDS 2018 IP           18 I10_PR_IP11          7   Char ICD-10-PCS Procedure 11 from inpatient discharge record
+NEDS 2018 IP           19 I10_PR_IP12          7   Char ICD-10-PCS Procedure 12 from inpatient discharge record
+NEDS 2018 IP           20 I10_PR_IP13          7   Char ICD-10-PCS Procedure 13 from inpatient discharge record
+NEDS 2018 IP           21 I10_PR_IP14          7   Char ICD-10-PCS Procedure 14 from inpatient discharge record
+NEDS 2018 IP           22 I10_PR_IP15          7   Char ICD-10-PCS Procedure 15 from inpatient discharge record
+NEDS 2018 IP           23 LOS_IP               5   Num  Length of stay (cleaned) from IP
+NEDS 2018 IP           24 MDC                  2   Num  MDC in effect on discharge date
+NEDS 2018 IP           25 MDC_NoPOA            2   Num  MDC in use on discharge date, calculated without POA
+NEDS 2018 IP           26 TOTCHG_IP           12.2 Num  Total charge for ED and inpatient services

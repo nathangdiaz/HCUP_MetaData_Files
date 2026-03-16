@@ -1,0 +1,1177 @@
+database_name,discharge_year_of_data,file_name,data_element_number,data_element_name,length_of_data_element,non_zero_number_of_digits_after_decimal_point_for_numeric_data_element,data_element_type,data_element_label
+NEDS,2010,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2010,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2010,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2010,Core,4,CHRON1,3,NA,Num,Chronic condition indicator 1
+NEDS,2010,Core,5,CHRON2,3,NA,Num,Chronic condition indicator 2
+NEDS,2010,Core,6,CHRON3,3,NA,Num,Chronic condition indicator 3
+NEDS,2010,Core,7,CHRON4,3,NA,Num,Chronic condition indicator 4
+NEDS,2010,Core,8,CHRON5,3,NA,Num,Chronic condition indicator 5
+NEDS,2010,Core,9,CHRON6,3,NA,Num,Chronic condition indicator 6
+NEDS,2010,Core,10,CHRON7,3,NA,Num,Chronic condition indicator 7
+NEDS,2010,Core,11,CHRON8,3,NA,Num,Chronic condition indicator 8
+NEDS,2010,Core,12,CHRON9,3,NA,Num,Chronic condition indicator 9
+NEDS,2010,Core,13,CHRON10,3,NA,Num,Chronic condition indicator 10
+NEDS,2010,Core,14,CHRON11,3,NA,Num,Chronic condition indicator 11
+NEDS,2010,Core,15,CHRON12,3,NA,Num,Chronic condition indicator 12
+NEDS,2010,Core,16,CHRON13,3,NA,Num,Chronic condition indicator 13
+NEDS,2010,Core,17,CHRON14,3,NA,Num,Chronic condition indicator 14
+NEDS,2010,Core,18,CHRON15,3,NA,Num,Chronic condition indicator 15
+NEDS,2010,Core,19,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2010,Core,20,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2010,Core,21,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2010,Core,22,DQTR,2,NA,Num,Discharge quarter
+NEDS,2010,Core,23,DX1,5,NA,Char,Diagnosis 1
+NEDS,2010,Core,24,DX2,5,NA,Char,Diagnosis 2
+NEDS,2010,Core,25,DX3,5,NA,Char,Diagnosis 3
+NEDS,2010,Core,26,DX4,5,NA,Char,Diagnosis 4
+NEDS,2010,Core,27,DX5,5,NA,Char,Diagnosis 5
+NEDS,2010,Core,28,DX6,5,NA,Char,Diagnosis 6
+NEDS,2010,Core,29,DX7,5,NA,Char,Diagnosis 7
+NEDS,2010,Core,30,DX8,5,NA,Char,Diagnosis 8
+NEDS,2010,Core,31,DX9,5,NA,Char,Diagnosis 9
+NEDS,2010,Core,32,DX10,5,NA,Char,Diagnosis 10
+NEDS,2010,Core,33,DX11,5,NA,Char,Diagnosis 11
+NEDS,2010,Core,34,DX12,5,NA,Char,Diagnosis 12
+NEDS,2010,Core,35,DX13,5,NA,Char,Diagnosis 13
+NEDS,2010,Core,36,DX14,5,NA,Char,Diagnosis 14
+NEDS,2010,Core,37,DX15,5,NA,Char,Diagnosis 15
+NEDS,2010,Core,38,DXCCS1,3,NA,Num,CCS: diagnosis 1
+NEDS,2010,Core,39,DXCCS2,3,NA,Num,CCS: diagnosis 2
+NEDS,2010,Core,40,DXCCS3,3,NA,Num,CCS: diagnosis 3
+NEDS,2010,Core,41,DXCCS4,3,NA,Num,CCS: diagnosis 4
+NEDS,2010,Core,42,DXCCS5,3,NA,Num,CCS: diagnosis 5
+NEDS,2010,Core,43,DXCCS6,3,NA,Num,CCS: diagnosis 6
+NEDS,2010,Core,44,DXCCS7,3,NA,Num,CCS: diagnosis 7
+NEDS,2010,Core,45,DXCCS8,3,NA,Num,CCS: diagnosis 8
+NEDS,2010,Core,46,DXCCS9,3,NA,Num,CCS: diagnosis 9
+NEDS,2010,Core,47,DXCCS10,3,NA,Num,CCS: diagnosis 10
+NEDS,2010,Core,48,DXCCS11,3,NA,Num,CCS: diagnosis 11
+NEDS,2010,Core,49,DXCCS12,3,NA,Num,CCS: diagnosis 12
+NEDS,2010,Core,50,DXCCS13,3,NA,Num,CCS: diagnosis 13
+NEDS,2010,Core,51,DXCCS14,3,NA,Num,CCS: diagnosis 14
+NEDS,2010,Core,52,DXCCS15,3,NA,Num,CCS: diagnosis 15
+NEDS,2010,Core,53,ECODE1,5,NA,Char,E code 1
+NEDS,2010,Core,54,ECODE2,5,NA,Char,E code 2
+NEDS,2010,Core,55,ECODE3,5,NA,Char,E code 3
+NEDS,2010,Core,56,ECODE4,5,NA,Char,E code 4
+NEDS,2010,Core,57,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2010,Core,58,E_CCS1,4,NA,Num,CCS: E Code 1
+NEDS,2010,Core,59,E_CCS2,4,NA,Num,CCS: E Code 2
+NEDS,2010,Core,60,E_CCS3,4,NA,Num,CCS: E Code 3
+NEDS,2010,Core,61,E_CCS4,4,NA,Num,CCS: E Code 4
+NEDS,2010,Core,62,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2010,Core,63,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2010,Core,64,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2010,Core,65,HOSP_REGION,2,NA,Num,Region of hospital
+NEDS,2010,Core,66,INJURY,2,NA,Num,Injury diagnosis reported on record (1:DX1 is an injury; 2:DX2+ is an injury; 0:No injury)
+NEDS,2010,Core,67,INJURY_CUT,2,NA,Num,Injury by cutting or piercing (by E codes)
+NEDS,2010,Core,68,INJURY_DROWN,2,NA,Num,Injury by drowning or submersion (by E codes)
+NEDS,2010,Core,69,INJURY_FALL,2,NA,Num,Injury by falling (by E codes)
+NEDS,2010,Core,70,INJURY_FIRE,2,NA,Num,"Injury by fire, flame or hot object (by E codes)"
+NEDS,2010,Core,71,INJURY_FIREARM,2,NA,Num,Injury by firearm (by E codes)
+NEDS,2010,Core,72,INJURY_MACHINERY,2,NA,Num,Injury by machinery (by E codes)
+NEDS,2010,Core,73,INJURY_MVT,2,NA,Num,Injury involving motor vehicle traffic (by E codes)
+NEDS,2010,Core,74,INJURY_NATURE,2,NA,Num,Injury involving nature or environmental factors (by E codes)
+NEDS,2010,Core,75,INJURY_POISON,2,NA,Num,Injury by poison (by E codes)
+NEDS,2010,Core,76,INJURY_SEVERITY,2,NA,Num,Injury severity score assigned by ICDPIC Stata program
+NEDS,2010,Core,77,INJURY_STRUCK,2,NA,Num,Injury from being struck by or against (by E codes)
+NEDS,2010,Core,78,INJURY_SUFFOCATION,2,NA,Num,Injury by suffocation (by E codes)
+NEDS,2010,Core,79,INTENT_ASSAULT,2,NA,Num,Injury by assault indicated on the record (by E codes)
+NEDS,2010,Core,80,INTENT_SELF_HARM,2,NA,Num,Intentional self harm indicated on the record (by diagnosis and/or E codes)
+NEDS,2010,Core,81,INTENT_UNINTENTIONA,2,NA,Num,Unintentional injury indicated on the record (by E codes)
+NEDS,2010,Core,82,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2010,Core,83,MULTINJURY,2,NA,Num,More than one injury diagnosis reported on record
+NEDS,2010,Core,84,NDX,3,NA,Num,Number of diagnoses on this record
+NEDS,2010,Core,85,NECODE,3,NA,Num,Number of E codes on this record
+NEDS,2010,Core,86,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2010,Core,87,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2010,Core,88,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2010,Core,89,PL_NCHS2006,3,NA,Num,Patient Location: NCHS Urban-Rural Code (V2006)
+NEDS,2010,Core,90,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2010,Core,91,YEAR,4,NA,Num,Calendar year
+NEDS,2010,Core,92,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2011,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2011,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2011,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2011,Core,4,CHRON1,3,NA,Num,Chronic condition indicator 1
+NEDS,2011,Core,5,CHRON2,3,NA,Num,Chronic condition indicator 2
+NEDS,2011,Core,6,CHRON3,3,NA,Num,Chronic condition indicator 3
+NEDS,2011,Core,7,CHRON4,3,NA,Num,Chronic condition indicator 4
+NEDS,2011,Core,8,CHRON5,3,NA,Num,Chronic condition indicator 5
+NEDS,2011,Core,9,CHRON6,3,NA,Num,Chronic condition indicator 6
+NEDS,2011,Core,10,CHRON7,3,NA,Num,Chronic condition indicator 7
+NEDS,2011,Core,11,CHRON8,3,NA,Num,Chronic condition indicator 8
+NEDS,2011,Core,12,CHRON9,3,NA,Num,Chronic condition indicator 9
+NEDS,2011,Core,13,CHRON10,3,NA,Num,Chronic condition indicator 10
+NEDS,2011,Core,14,CHRON11,3,NA,Num,Chronic condition indicator 11
+NEDS,2011,Core,15,CHRON12,3,NA,Num,Chronic condition indicator 12
+NEDS,2011,Core,16,CHRON13,3,NA,Num,Chronic condition indicator 13
+NEDS,2011,Core,17,CHRON14,3,NA,Num,Chronic condition indicator 14
+NEDS,2011,Core,18,CHRON15,3,NA,Num,Chronic condition indicator 15
+NEDS,2011,Core,19,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2011,Core,20,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2011,Core,21,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2011,Core,22,DQTR,2,NA,Num,Discharge quarter
+NEDS,2011,Core,23,DX1,5,NA,Char,Diagnosis 1
+NEDS,2011,Core,24,DX2,5,NA,Char,Diagnosis 2
+NEDS,2011,Core,25,DX3,5,NA,Char,Diagnosis 3
+NEDS,2011,Core,26,DX4,5,NA,Char,Diagnosis 4
+NEDS,2011,Core,27,DX5,5,NA,Char,Diagnosis 5
+NEDS,2011,Core,28,DX6,5,NA,Char,Diagnosis 6
+NEDS,2011,Core,29,DX7,5,NA,Char,Diagnosis 7
+NEDS,2011,Core,30,DX8,5,NA,Char,Diagnosis 8
+NEDS,2011,Core,31,DX9,5,NA,Char,Diagnosis 9
+NEDS,2011,Core,32,DX10,5,NA,Char,Diagnosis 10
+NEDS,2011,Core,33,DX11,5,NA,Char,Diagnosis 11
+NEDS,2011,Core,34,DX12,5,NA,Char,Diagnosis 12
+NEDS,2011,Core,35,DX13,5,NA,Char,Diagnosis 13
+NEDS,2011,Core,36,DX14,5,NA,Char,Diagnosis 14
+NEDS,2011,Core,37,DX15,5,NA,Char,Diagnosis 15
+NEDS,2011,Core,38,DXCCS1,3,NA,Num,CCS: diagnosis 1
+NEDS,2011,Core,39,DXCCS2,3,NA,Num,CCS: diagnosis 2
+NEDS,2011,Core,40,DXCCS3,3,NA,Num,CCS: diagnosis 3
+NEDS,2011,Core,41,DXCCS4,3,NA,Num,CCS: diagnosis 4
+NEDS,2011,Core,42,DXCCS5,3,NA,Num,CCS: diagnosis 5
+NEDS,2011,Core,43,DXCCS6,3,NA,Num,CCS: diagnosis 6
+NEDS,2011,Core,44,DXCCS7,3,NA,Num,CCS: diagnosis 7
+NEDS,2011,Core,45,DXCCS8,3,NA,Num,CCS: diagnosis 8
+NEDS,2011,Core,46,DXCCS9,3,NA,Num,CCS: diagnosis 9
+NEDS,2011,Core,47,DXCCS10,3,NA,Num,CCS: diagnosis 10
+NEDS,2011,Core,48,DXCCS11,3,NA,Num,CCS: diagnosis 11
+NEDS,2011,Core,49,DXCCS12,3,NA,Num,CCS: diagnosis 12
+NEDS,2011,Core,50,DXCCS13,3,NA,Num,CCS: diagnosis 13
+NEDS,2011,Core,51,DXCCS14,3,NA,Num,CCS: diagnosis 14
+NEDS,2011,Core,52,DXCCS15,3,NA,Num,CCS: diagnosis 15
+NEDS,2011,Core,53,ECODE1,5,NA,Char,E code 1
+NEDS,2011,Core,54,ECODE2,5,NA,Char,E code 2
+NEDS,2011,Core,55,ECODE3,5,NA,Char,E code 3
+NEDS,2011,Core,56,ECODE4,5,NA,Char,E code 4
+NEDS,2011,Core,57,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2011,Core,58,E_CCS1,4,NA,Num,CCS: E Code 1
+NEDS,2011,Core,59,E_CCS2,4,NA,Num,CCS: E Code 2
+NEDS,2011,Core,60,E_CCS3,4,NA,Num,CCS: E Code 3
+NEDS,2011,Core,61,E_CCS4,4,NA,Num,CCS: E Code 4
+NEDS,2011,Core,62,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2011,Core,63,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2011,Core,64,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2011,Core,65,INJURY,2,NA,Num,Injury diagnosis reported on record (1:DX1 is an injury; 2:DX2+ is an injury; 0:No injury)
+NEDS,2011,Core,66,INJURY_CUT,2,NA,Num,Injury by cutting or piercing (by E codes)
+NEDS,2011,Core,67,INJURY_DROWN,2,NA,Num,Injury by drowning or submersion (by E codes)
+NEDS,2011,Core,68,INJURY_FALL,2,NA,Num,Injury by falling (by E codes)
+NEDS,2011,Core,69,INJURY_FIRE,2,NA,Num,"Injury by fire, flame or hot object (by E codes)"
+NEDS,2011,Core,70,INJURY_FIREARM,2,NA,Num,Injury by firearm (by E codes)
+NEDS,2011,Core,71,INJURY_MACHINERY,2,NA,Num,Injury by machinery (by E codes)
+NEDS,2011,Core,72,INJURY_MVT,2,NA,Num,Injury involving motor vehicle traffic (by E codes)
+NEDS,2011,Core,73,INJURY_NATURE,2,NA,Num,Injury involving nature or environmental factors (by E codes)
+NEDS,2011,Core,74,INJURY_POISON,2,NA,Num,Injury by poison (by E codes)
+NEDS,2011,Core,75,INJURY_SEVERITY,2,NA,Num,Injury severity score assigned by ICDPIC Stata program
+NEDS,2011,Core,76,INJURY_STRUCK,2,NA,Num,Injury from being struck by or against (by E codes)
+NEDS,2011,Core,77,INJURY_SUFFOCATION,2,NA,Num,Injury by suffocation (by E codes)
+NEDS,2011,Core,78,INTENT_ASSAULT,2,NA,Num,Injury by assault indicated on the record (by E codes)
+NEDS,2011,Core,79,INTENT_SELF_HARM,2,NA,Num,Intentional self harm indicated on the record (by diagnosis and/or E codes)
+NEDS,2011,Core,80,INTENT_UNINTENTIONA,2,NA,Num,Unintentional injury indicated on the record (by E codes)
+NEDS,2011,Core,81,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2011,Core,82,MULTINJURY,2,NA,Num,More than one injury diagnosis reported on record
+NEDS,2011,Core,83,NDX,3,NA,Num,Number of diagnoses on this record
+NEDS,2011,Core,84,NECODE,3,NA,Num,Number of E codes on this record
+NEDS,2011,Core,85,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2011,Core,86,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2011,Core,87,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2011,Core,88,PL_NCHS2006,3,NA,Num,Patient Location: NCHS Urban-Rural Code (V2006)
+NEDS,2011,Core,89,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2011,Core,90,YEAR,4,NA,Num,Calendar year
+NEDS,2011,Core,91,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2011,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2011,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2011,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2011,Core,4,CHRON1,3,NA,Num,Chronic condition indicator 1
+NEDS,2011,Core,5,CHRON2,3,NA,Num,Chronic condition indicator 2
+NEDS,2011,Core,6,CHRON3,3,NA,Num,Chronic condition indicator 3
+NEDS,2011,Core,7,CHRON4,3,NA,Num,Chronic condition indicator 4
+NEDS,2011,Core,8,CHRON5,3,NA,Num,Chronic condition indicator 5
+NEDS,2011,Core,9,CHRON6,3,NA,Num,Chronic condition indicator 6
+NEDS,2011,Core,10,CHRON7,3,NA,Num,Chronic condition indicator 7
+NEDS,2011,Core,11,CHRON8,3,NA,Num,Chronic condition indicator 8
+NEDS,2011,Core,12,CHRON9,3,NA,Num,Chronic condition indicator 9
+NEDS,2011,Core,13,CHRON10,3,NA,Num,Chronic condition indicator 10
+NEDS,2011,Core,14,CHRON11,3,NA,Num,Chronic condition indicator 11
+NEDS,2011,Core,15,CHRON12,3,NA,Num,Chronic condition indicator 12
+NEDS,2011,Core,16,CHRON13,3,NA,Num,Chronic condition indicator 13
+NEDS,2011,Core,17,CHRON14,3,NA,Num,Chronic condition indicator 14
+NEDS,2011,Core,18,CHRON15,3,NA,Num,Chronic condition indicator 15
+NEDS,2011,Core,19,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2011,Core,20,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2011,Core,21,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2011,Core,22,DQTR,2,NA,Num,Discharge quarter
+NEDS,2011,Core,23,DX1,5,NA,Char,Diagnosis 1
+NEDS,2011,Core,24,DX2,5,NA,Char,Diagnosis 2
+NEDS,2011,Core,25,DX3,5,NA,Char,Diagnosis 3
+NEDS,2011,Core,26,DX4,5,NA,Char,Diagnosis 4
+NEDS,2011,Core,27,DX5,5,NA,Char,Diagnosis 5
+NEDS,2011,Core,28,DX6,5,NA,Char,Diagnosis 6
+NEDS,2011,Core,29,DX7,5,NA,Char,Diagnosis 7
+NEDS,2011,Core,30,DX8,5,NA,Char,Diagnosis 8
+NEDS,2011,Core,31,DX9,5,NA,Char,Diagnosis 9
+NEDS,2011,Core,32,DX10,5,NA,Char,Diagnosis 10
+NEDS,2011,Core,33,DX11,5,NA,Char,Diagnosis 11
+NEDS,2011,Core,34,DX12,5,NA,Char,Diagnosis 12
+NEDS,2011,Core,35,DX13,5,NA,Char,Diagnosis 13
+NEDS,2011,Core,36,DX14,5,NA,Char,Diagnosis 14
+NEDS,2011,Core,37,DX15,5,NA,Char,Diagnosis 15
+NEDS,2011,Core,38,DXCCS1,3,NA,Num,CCS: diagnosis 1
+NEDS,2011,Core,39,DXCCS2,3,NA,Num,CCS: diagnosis 2
+NEDS,2011,Core,40,DXCCS3,3,NA,Num,CCS: diagnosis 3
+NEDS,2011,Core,41,DXCCS4,3,NA,Num,CCS: diagnosis 4
+NEDS,2011,Core,42,DXCCS5,3,NA,Num,CCS: diagnosis 5
+NEDS,2011,Core,43,DXCCS6,3,NA,Num,CCS: diagnosis 6
+NEDS,2011,Core,44,DXCCS7,3,NA,Num,CCS: diagnosis 7
+NEDS,2011,Core,45,DXCCS8,3,NA,Num,CCS: diagnosis 8
+NEDS,2011,Core,46,DXCCS9,3,NA,Num,CCS: diagnosis 9
+NEDS,2011,Core,47,DXCCS10,3,NA,Num,CCS: diagnosis 10
+NEDS,2011,Core,48,DXCCS11,3,NA,Num,CCS: diagnosis 11
+NEDS,2011,Core,49,DXCCS12,3,NA,Num,CCS: diagnosis 12
+NEDS,2011,Core,50,DXCCS13,3,NA,Num,CCS: diagnosis 13
+NEDS,2011,Core,51,DXCCS14,3,NA,Num,CCS: diagnosis 14
+NEDS,2011,Core,52,DXCCS15,3,NA,Num,CCS: diagnosis 15
+NEDS,2011,Core,53,ECODE1,5,NA,Char,E code 1
+NEDS,2011,Core,54,ECODE2,5,NA,Char,E code 2
+NEDS,2011,Core,55,ECODE3,5,NA,Char,E code 3
+NEDS,2011,Core,56,ECODE4,5,NA,Char,E code 4
+NEDS,2011,Core,57,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2011,Core,58,E_CCS1,4,NA,Num,CCS: E Code 1
+NEDS,2011,Core,59,E_CCS2,4,NA,Num,CCS: E Code 2
+NEDS,2011,Core,60,E_CCS3,4,NA,Num,CCS: E Code 3
+NEDS,2011,Core,61,E_CCS4,4,NA,Num,CCS: E Code 4
+NEDS,2011,Core,62,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2011,Core,63,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2011,Core,64,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2011,Core,65,INJURY,2,NA,Num,Injury diagnosis reported on record (1:DX1 is an injury; 2:DX2+ is an injury; 0:No injury)
+NEDS,2011,Core,66,INJURY_CUT,2,NA,Num,Injury by cutting or piercing (by E codes)
+NEDS,2011,Core,67,INJURY_DROWN,2,NA,Num,Injury by drowning or submersion (by E codes)
+NEDS,2011,Core,68,INJURY_FALL,2,NA,Num,Injury by falling (by E codes)
+NEDS,2011,Core,69,INJURY_FIRE,2,NA,Num,"Injury by fire, flame or hot object (by E codes)"
+NEDS,2011,Core,70,INJURY_FIREARM,2,NA,Num,Injury by firearm (by E codes)
+NEDS,2011,Core,71,INJURY_MACHINERY,2,NA,Num,Injury by machinery (by E codes)
+NEDS,2011,Core,72,INJURY_MVT,2,NA,Num,Injury involving motor vehicle traffic (by E codes)
+NEDS,2011,Core,73,INJURY_NATURE,2,NA,Num,Injury involving nature or environmental factors (by E codes)
+NEDS,2011,Core,74,INJURY_POISON,2,NA,Num,Injury by poison (by E codes)
+NEDS,2011,Core,75,INJURY_SEVERITY,2,NA,Num,Injury severity score assigned by ICDPIC Stata program
+NEDS,2011,Core,76,INJURY_STRUCK,2,NA,Num,Injury from being struck by or against (by E codes)
+NEDS,2011,Core,77,INJURY_SUFFOCATION,2,NA,Num,Injury by suffocation (by E codes)
+NEDS,2011,Core,78,INTENT_ASSAULT,2,NA,Num,Injury by assault indicated on the record (by E codes)
+NEDS,2011,Core,79,INTENT_SELF_HARM,2,NA,Num,Intentional self harm indicated on the record (by diagnosis and/or E codes)
+NEDS,2011,Core,80,INTENT_UNINTENTIONA,2,NA,Num,Unintentional injury indicated on the record (by E codes)
+NEDS,2011,Core,81,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2011,Core,82,MULTINJURY,2,NA,Num,More than one injury diagnosis reported on record
+NEDS,2011,Core,83,NDX,3,NA,Num,Number of diagnoses on this record
+NEDS,2011,Core,84,NECODE,3,NA,Num,Number of E codes on this record
+NEDS,2011,Core,85,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2011,Core,86,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2011,Core,87,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2011,Core,88,PL_NCHS2006,3,NA,Num,Patient Location: NCHS Urban-Rural Code (V2006)
+NEDS,2011,Core,89,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2011,Core,90,YEAR,4,NA,Num,Calendar year
+NEDS,2011,Core,91,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2012,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2012,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2012,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2012,Core,4,CHRON1,3,NA,Num,Chronic condition indicator 1
+NEDS,2012,Core,5,CHRON2,3,NA,Num,Chronic condition indicator 2
+NEDS,2012,Core,6,CHRON3,3,NA,Num,Chronic condition indicator 3
+NEDS,2012,Core,7,CHRON4,3,NA,Num,Chronic condition indicator 4
+NEDS,2012,Core,8,CHRON5,3,NA,Num,Chronic condition indicator 5
+NEDS,2012,Core,9,CHRON6,3,NA,Num,Chronic condition indicator 6
+NEDS,2012,Core,10,CHRON7,3,NA,Num,Chronic condition indicator 7
+NEDS,2012,Core,11,CHRON8,3,NA,Num,Chronic condition indicator 8
+NEDS,2012,Core,12,CHRON9,3,NA,Num,Chronic condition indicator 9
+NEDS,2012,Core,13,CHRON10,3,NA,Num,Chronic condition indicator 10
+NEDS,2012,Core,14,CHRON11,3,NA,Num,Chronic condition indicator 11
+NEDS,2012,Core,15,CHRON12,3,NA,Num,Chronic condition indicator 12
+NEDS,2012,Core,16,CHRON13,3,NA,Num,Chronic condition indicator 13
+NEDS,2012,Core,17,CHRON14,3,NA,Num,Chronic condition indicator 14
+NEDS,2012,Core,18,CHRON15,3,NA,Num,Chronic condition indicator 15
+NEDS,2012,Core,19,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2012,Core,20,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2012,Core,21,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2012,Core,22,DQTR,2,NA,Num,Discharge quarter
+NEDS,2012,Core,23,DX1,5,NA,Char,Diagnosis 1
+NEDS,2012,Core,24,DX2,5,NA,Char,Diagnosis 2
+NEDS,2012,Core,25,DX3,5,NA,Char,Diagnosis 3
+NEDS,2012,Core,26,DX4,5,NA,Char,Diagnosis 4
+NEDS,2012,Core,27,DX5,5,NA,Char,Diagnosis 5
+NEDS,2012,Core,28,DX6,5,NA,Char,Diagnosis 6
+NEDS,2012,Core,29,DX7,5,NA,Char,Diagnosis 7
+NEDS,2012,Core,30,DX8,5,NA,Char,Diagnosis 8
+NEDS,2012,Core,31,DX9,5,NA,Char,Diagnosis 9
+NEDS,2012,Core,32,DX10,5,NA,Char,Diagnosis 10
+NEDS,2012,Core,33,DX11,5,NA,Char,Diagnosis 11
+NEDS,2012,Core,34,DX12,5,NA,Char,Diagnosis 12
+NEDS,2012,Core,35,DX13,5,NA,Char,Diagnosis 13
+NEDS,2012,Core,36,DX14,5,NA,Char,Diagnosis 14
+NEDS,2012,Core,37,DX15,5,NA,Char,Diagnosis 15
+NEDS,2012,Core,38,DXCCS1,3,NA,Num,CCS: diagnosis 1
+NEDS,2012,Core,39,DXCCS2,3,NA,Num,CCS: diagnosis 2
+NEDS,2012,Core,40,DXCCS3,3,NA,Num,CCS: diagnosis 3
+NEDS,2012,Core,41,DXCCS4,3,NA,Num,CCS: diagnosis 4
+NEDS,2012,Core,42,DXCCS5,3,NA,Num,CCS: diagnosis 5
+NEDS,2012,Core,43,DXCCS6,3,NA,Num,CCS: diagnosis 6
+NEDS,2012,Core,44,DXCCS7,3,NA,Num,CCS: diagnosis 7
+NEDS,2012,Core,45,DXCCS8,3,NA,Num,CCS: diagnosis 8
+NEDS,2012,Core,46,DXCCS9,3,NA,Num,CCS: diagnosis 9
+NEDS,2012,Core,47,DXCCS10,3,NA,Num,CCS: diagnosis 10
+NEDS,2012,Core,48,DXCCS11,3,NA,Num,CCS: diagnosis 11
+NEDS,2012,Core,49,DXCCS12,3,NA,Num,CCS: diagnosis 12
+NEDS,2012,Core,50,DXCCS13,3,NA,Num,CCS: diagnosis 13
+NEDS,2012,Core,51,DXCCS14,3,NA,Num,CCS: diagnosis 14
+NEDS,2012,Core,52,DXCCS15,3,NA,Num,CCS: diagnosis 15
+NEDS,2012,Core,53,ECODE1,5,NA,Char,E code 1
+NEDS,2012,Core,54,ECODE2,5,NA,Char,E code 2
+NEDS,2012,Core,55,ECODE3,5,NA,Char,E code 3
+NEDS,2012,Core,56,ECODE4,5,NA,Char,E code 4
+NEDS,2012,Core,57,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2012,Core,58,E_CCS1,4,NA,Num,CCS: E Code 1
+NEDS,2012,Core,59,E_CCS2,4,NA,Num,CCS: E Code 2
+NEDS,2012,Core,60,E_CCS3,4,NA,Num,CCS: E Code 3
+NEDS,2012,Core,61,E_CCS4,4,NA,Num,CCS: E Code 4
+NEDS,2012,Core,62,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2012,Core,63,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2012,Core,64,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2012,Core,65,INJURY,2,NA,Num,Injury diagnosis reported on record (1:DX1 is an injury; 2:DX2+ is an injury; 0:No injury)
+NEDS,2012,Core,66,INJURY_CUT,2,NA,Num,Injury by cutting or piercing (by E codes)
+NEDS,2012,Core,67,INJURY_DROWN,2,NA,Num,Injury by drowning or submersion (by E codes)
+NEDS,2012,Core,68,INJURY_FALL,2,NA,Num,Injury by falling (by E codes)
+NEDS,2012,Core,69,INJURY_FIRE,2,NA,Num,"Injury by fire, flame or hot object (by E codes)"
+NEDS,2012,Core,70,INJURY_FIREARM,2,NA,Num,Injury by firearm (by E codes)
+NEDS,2012,Core,71,INJURY_MACHINERY,2,NA,Num,Injury by machinery (by E codes)
+NEDS,2012,Core,72,INJURY_MVT,2,NA,Num,Injury involving motor vehicle traffic (by E codes)
+NEDS,2012,Core,73,INJURY_NATURE,2,NA,Num,Injury involving nature or environmental factors (by E codes)
+NEDS,2012,Core,74,INJURY_POISON,2,NA,Num,Injury by poison (by E codes)
+NEDS,2012,Core,75,INJURY_SEVERITY,2,NA,Num,Injury severity score assigned by ICDPIC Stata program
+NEDS,2012,Core,76,INJURY_STRUCK,2,NA,Num,Injury from being struck by or against (by E codes)
+NEDS,2012,Core,77,INJURY_SUFFOCATION,2,NA,Num,Injury by suffocation (by E codes)
+NEDS,2012,Core,78,INTENT_ASSAULT,2,NA,Num,Injury by assault indicated on the record (by E codes)
+NEDS,2012,Core,79,INTENT_SELF_HARM,2,NA,Num,Intentional self harm indicated on the record (by diagnosis and/or E codes)
+NEDS,2012,Core,80,INTENT_UNINTENTIONA,2,NA,Num,Unintentional injury indicated on the record (by E codes)
+NEDS,2012,Core,81,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2012,Core,82,MULTINJURY,2,NA,Num,More than one injury diagnosis reported on record
+NEDS,2012,Core,83,NDX,3,NA,Num,Number of diagnoses on this record
+NEDS,2012,Core,84,NECODE,3,NA,Num,Number of E codes on this record
+NEDS,2012,Core,85,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2012,Core,86,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2012,Core,87,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2012,Core,88,PL_NCHS2006,3,NA,Num,Patient Location: NCHS Urban-Rural Code (V2006)
+NEDS,2012,Core,89,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2012,Core,90,YEAR,4,NA,Num,Calendar year
+NEDS,2012,Core,91,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2013,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2013,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2013,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2013,Core,4,CHRON1,3,NA,Num,Chronic condition indicator 1
+NEDS,2013,Core,5,CHRON2,3,NA,Num,Chronic condition indicator 2
+NEDS,2013,Core,6,CHRON3,3,NA,Num,Chronic condition indicator 3
+NEDS,2013,Core,7,CHRON4,3,NA,Num,Chronic condition indicator 4
+NEDS,2013,Core,8,CHRON5,3,NA,Num,Chronic condition indicator 5
+NEDS,2013,Core,9,CHRON6,3,NA,Num,Chronic condition indicator 6
+NEDS,2013,Core,10,CHRON7,3,NA,Num,Chronic condition indicator 7
+NEDS,2013,Core,11,CHRON8,3,NA,Num,Chronic condition indicator 8
+NEDS,2013,Core,12,CHRON9,3,NA,Num,Chronic condition indicator 9
+NEDS,2013,Core,13,CHRON10,3,NA,Num,Chronic condition indicator 10
+NEDS,2013,Core,14,CHRON11,3,NA,Num,Chronic condition indicator 11
+NEDS,2013,Core,15,CHRON12,3,NA,Num,Chronic condition indicator 12
+NEDS,2013,Core,16,CHRON13,3,NA,Num,Chronic condition indicator 13
+NEDS,2013,Core,17,CHRON14,3,NA,Num,Chronic condition indicator 14
+NEDS,2013,Core,18,CHRON15,3,NA,Num,Chronic condition indicator 15
+NEDS,2013,Core,19,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2013,Core,20,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2013,Core,21,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2013,Core,22,DQTR,2,NA,Num,Discharge quarter
+NEDS,2013,Core,23,DX1,5,NA,Char,Diagnosis 1
+NEDS,2013,Core,24,DX2,5,NA,Char,Diagnosis 2
+NEDS,2013,Core,25,DX3,5,NA,Char,Diagnosis 3
+NEDS,2013,Core,26,DX4,5,NA,Char,Diagnosis 4
+NEDS,2013,Core,27,DX5,5,NA,Char,Diagnosis 5
+NEDS,2013,Core,28,DX6,5,NA,Char,Diagnosis 6
+NEDS,2013,Core,29,DX7,5,NA,Char,Diagnosis 7
+NEDS,2013,Core,30,DX8,5,NA,Char,Diagnosis 8
+NEDS,2013,Core,31,DX9,5,NA,Char,Diagnosis 9
+NEDS,2013,Core,32,DX10,5,NA,Char,Diagnosis 10
+NEDS,2013,Core,33,DX11,5,NA,Char,Diagnosis 11
+NEDS,2013,Core,34,DX12,5,NA,Char,Diagnosis 12
+NEDS,2013,Core,35,DX13,5,NA,Char,Diagnosis 13
+NEDS,2013,Core,36,DX14,5,NA,Char,Diagnosis 14
+NEDS,2013,Core,37,DX15,5,NA,Char,Diagnosis 15
+NEDS,2013,Core,38,DXCCS1,3,NA,Num,CCS: diagnosis 1
+NEDS,2013,Core,39,DXCCS2,3,NA,Num,CCS: diagnosis 2
+NEDS,2013,Core,40,DXCCS3,3,NA,Num,CCS: diagnosis 3
+NEDS,2013,Core,41,DXCCS4,3,NA,Num,CCS: diagnosis 4
+NEDS,2013,Core,42,DXCCS5,3,NA,Num,CCS: diagnosis 5
+NEDS,2013,Core,43,DXCCS6,3,NA,Num,CCS: diagnosis 6
+NEDS,2013,Core,44,DXCCS7,3,NA,Num,CCS: diagnosis 7
+NEDS,2013,Core,45,DXCCS8,3,NA,Num,CCS: diagnosis 8
+NEDS,2013,Core,46,DXCCS9,3,NA,Num,CCS: diagnosis 9
+NEDS,2013,Core,47,DXCCS10,3,NA,Num,CCS: diagnosis 10
+NEDS,2013,Core,48,DXCCS11,3,NA,Num,CCS: diagnosis 11
+NEDS,2013,Core,49,DXCCS12,3,NA,Num,CCS: diagnosis 12
+NEDS,2013,Core,50,DXCCS13,3,NA,Num,CCS: diagnosis 13
+NEDS,2013,Core,51,DXCCS14,3,NA,Num,CCS: diagnosis 14
+NEDS,2013,Core,52,DXCCS15,3,NA,Num,CCS: diagnosis 15
+NEDS,2013,Core,53,ECODE1,5,NA,Char,E code 1
+NEDS,2013,Core,54,ECODE2,5,NA,Char,E code 2
+NEDS,2013,Core,55,ECODE3,5,NA,Char,E code 3
+NEDS,2013,Core,56,ECODE4,5,NA,Char,E code 4
+NEDS,2013,Core,57,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2013,Core,58,E_CCS1,4,NA,Num,CCS: E Code 1
+NEDS,2013,Core,59,E_CCS2,4,NA,Num,CCS: E Code 2
+NEDS,2013,Core,60,E_CCS3,4,NA,Num,CCS: E Code 3
+NEDS,2013,Core,61,E_CCS4,4,NA,Num,CCS: E Code 4
+NEDS,2013,Core,62,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2013,Core,63,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2013,Core,64,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2013,Core,65,INJURY,2,NA,Num,Injury diagnosis reported on record (1:DX1 is an injury; 2:DX2+ is an injury; 0:No injury)
+NEDS,2013,Core,66,INJURY_CUT,2,NA,Num,Injury by cutting or piercing (by E codes)
+NEDS,2013,Core,67,INJURY_DROWN,2,NA,Num,Injury by drowning or submersion (by E codes)
+NEDS,2013,Core,68,INJURY_FALL,2,NA,Num,Injury by falling (by E codes)
+NEDS,2013,Core,69,INJURY_FIRE,2,NA,Num,"Injury by fire, flame or hot object (by E codes)"
+NEDS,2013,Core,70,INJURY_FIREARM,2,NA,Num,Injury by firearm (by E codes)
+NEDS,2013,Core,71,INJURY_MACHINERY,2,NA,Num,Injury by machinery (by E codes)
+NEDS,2013,Core,72,INJURY_MVT,2,NA,Num,Injury involving motor vehicle traffic (by E codes)
+NEDS,2013,Core,73,INJURY_NATURE,2,NA,Num,Injury involving nature or environmental factors (by E codes)
+NEDS,2013,Core,74,INJURY_POISON,2,NA,Num,Injury by poison (by E codes)
+NEDS,2013,Core,75,INJURY_SEVERITY,2,NA,Num,Injury severity score assigned by ICDPIC Stata program
+NEDS,2013,Core,76,INJURY_STRUCK,2,NA,Num,Injury from being struck by or against (by E codes)
+NEDS,2013,Core,77,INJURY_SUFFOCATION,2,NA,Num,Injury by suffocation (by E codes)
+NEDS,2013,Core,78,INTENT_ASSAULT,2,NA,Num,Injury by assault indicated on the record (by E codes)
+NEDS,2013,Core,79,INTENT_SELF_HARM,2,NA,Num,Intentional self harm indicated on the record (by diagnosis and/or E codes)
+NEDS,2013,Core,80,INTENT_UNINTENTIONA,2,NA,Num,Unintentional injury indicated on the record (by E codes)
+NEDS,2013,Core,81,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2013,Core,82,MULTINJURY,2,NA,Num,More than one injury diagnosis reported on record
+NEDS,2013,Core,83,NDX,3,NA,Num,Number of diagnoses on this record
+NEDS,2013,Core,84,NECODE,3,NA,Num,Number of E codes on this record
+NEDS,2013,Core,85,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2013,Core,86,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2013,Core,87,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2013,Core,88,PL_NCHS,3,NA,Num,Patient Location: NCHS Urban-Rural Code
+NEDS,2013,Core,89,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2013,Core,90,YEAR,4,NA,Num,Calendar year
+NEDS,2013,Core,91,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2014,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2014,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2014,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2014,Core,4,CHRON1,3,NA,Num,Chronic condition indicator 1
+NEDS,2014,Core,5,CHRON2,3,NA,Num,Chronic condition indicator 2
+NEDS,2014,Core,6,CHRON3,3,NA,Num,Chronic condition indicator 3
+NEDS,2014,Core,7,CHRON4,3,NA,Num,Chronic condition indicator 4
+NEDS,2014,Core,8,CHRON5,3,NA,Num,Chronic condition indicator 5
+NEDS,2014,Core,9,CHRON6,3,NA,Num,Chronic condition indicator 6
+NEDS,2014,Core,10,CHRON7,3,NA,Num,Chronic condition indicator 7
+NEDS,2014,Core,11,CHRON8,3,NA,Num,Chronic condition indicator 8
+NEDS,2014,Core,12,CHRON9,3,NA,Num,Chronic condition indicator 9
+NEDS,2014,Core,13,CHRON10,3,NA,Num,Chronic condition indicator 10
+NEDS,2014,Core,14,CHRON11,3,NA,Num,Chronic condition indicator 11
+NEDS,2014,Core,15,CHRON12,3,NA,Num,Chronic condition indicator 12
+NEDS,2014,Core,16,CHRON13,3,NA,Num,Chronic condition indicator 13
+NEDS,2014,Core,17,CHRON14,3,NA,Num,Chronic condition indicator 14
+NEDS,2014,Core,18,CHRON15,3,NA,Num,Chronic condition indicator 15
+NEDS,2014,Core,19,CHRON16,3,NA,Num,Chronic condition indicator 16
+NEDS,2014,Core,20,CHRON17,3,NA,Num,Chronic condition indicator 17
+NEDS,2014,Core,21,CHRON18,3,NA,Num,Chronic condition indicator 18
+NEDS,2014,Core,22,CHRON19,3,NA,Num,Chronic condition indicator 19
+NEDS,2014,Core,23,CHRON20,3,NA,Num,Chronic condition indicator 20
+NEDS,2014,Core,24,CHRON21,3,NA,Num,Chronic condition indicator 21
+NEDS,2014,Core,25,CHRON22,3,NA,Num,Chronic condition indicator 22
+NEDS,2014,Core,26,CHRON23,3,NA,Num,Chronic condition indicator 23
+NEDS,2014,Core,27,CHRON24,3,NA,Num,Chronic condition indicator 24
+NEDS,2014,Core,28,CHRON25,3,NA,Num,Chronic condition indicator 25
+NEDS,2014,Core,29,CHRON26,3,NA,Num,Chronic condition indicator 26
+NEDS,2014,Core,30,CHRON27,3,NA,Num,Chronic condition indicator 27
+NEDS,2014,Core,31,CHRON28,3,NA,Num,Chronic condition indicator 28
+NEDS,2014,Core,32,CHRON29,3,NA,Num,Chronic condition indicator 29
+NEDS,2014,Core,33,CHRON30,3,NA,Num,Chronic condition indicator 30
+NEDS,2014,Core,34,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2014,Core,35,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2014,Core,36,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2014,Core,37,DQTR,2,NA,Num,Discharge quarter
+NEDS,2014,Core,38,DX1,5,NA,Char,Diagnosis 1
+NEDS,2014,Core,39,DX2,5,NA,Char,Diagnosis 2
+NEDS,2014,Core,40,DX3,5,NA,Char,Diagnosis 3
+NEDS,2014,Core,41,DX4,5,NA,Char,Diagnosis 4
+NEDS,2014,Core,42,DX5,5,NA,Char,Diagnosis 5
+NEDS,2014,Core,43,DX6,5,NA,Char,Diagnosis 6
+NEDS,2014,Core,44,DX7,5,NA,Char,Diagnosis 7
+NEDS,2014,Core,45,DX8,5,NA,Char,Diagnosis 8
+NEDS,2014,Core,46,DX9,5,NA,Char,Diagnosis 9
+NEDS,2014,Core,47,DX10,5,NA,Char,Diagnosis 10
+NEDS,2014,Core,48,DX11,5,NA,Char,Diagnosis 11
+NEDS,2014,Core,49,DX12,5,NA,Char,Diagnosis 12
+NEDS,2014,Core,50,DX13,5,NA,Char,Diagnosis 13
+NEDS,2014,Core,51,DX14,5,NA,Char,Diagnosis 14
+NEDS,2014,Core,52,DX15,5,NA,Char,Diagnosis 15
+NEDS,2014,Core,53,DX16,5,NA,Char,Diagnosis 16
+NEDS,2014,Core,54,DX17,5,NA,Char,Diagnosis 17
+NEDS,2014,Core,55,DX18,5,NA,Char,Diagnosis 18
+NEDS,2014,Core,56,DX19,5,NA,Char,Diagnosis 19
+NEDS,2014,Core,57,DX20,5,NA,Char,Diagnosis 20
+NEDS,2014,Core,58,DX21,5,NA,Char,Diagnosis 21
+NEDS,2014,Core,59,DX22,5,NA,Char,Diagnosis 22
+NEDS,2014,Core,60,DX23,5,NA,Char,Diagnosis 23
+NEDS,2014,Core,61,DX24,5,NA,Char,Diagnosis 24
+NEDS,2014,Core,62,DX25,5,NA,Char,Diagnosis 25
+NEDS,2014,Core,63,DX26,5,NA,Char,Diagnosis 26
+NEDS,2014,Core,64,DX27,5,NA,Char,Diagnosis 27
+NEDS,2014,Core,65,DX28,5,NA,Char,Diagnosis 28
+NEDS,2014,Core,66,DX29,5,NA,Char,Diagnosis 29
+NEDS,2014,Core,67,DX30,5,NA,Char,Diagnosis 30
+NEDS,2014,Core,68,DXCCS1,3,NA,Num,CCS: diagnosis 1
+NEDS,2014,Core,69,DXCCS2,3,NA,Num,CCS: diagnosis 2
+NEDS,2014,Core,70,DXCCS3,3,NA,Num,CCS: diagnosis 3
+NEDS,2014,Core,71,DXCCS4,3,NA,Num,CCS: diagnosis 4
+NEDS,2014,Core,72,DXCCS5,3,NA,Num,CCS: diagnosis 5
+NEDS,2014,Core,73,DXCCS6,3,NA,Num,CCS: diagnosis 6
+NEDS,2014,Core,74,DXCCS7,3,NA,Num,CCS: diagnosis 7
+NEDS,2014,Core,75,DXCCS8,3,NA,Num,CCS: diagnosis 8
+NEDS,2014,Core,76,DXCCS9,3,NA,Num,CCS: diagnosis 9
+NEDS,2014,Core,77,DXCCS10,3,NA,Num,CCS: diagnosis 10
+NEDS,2014,Core,78,DXCCS11,3,NA,Num,CCS: diagnosis 11
+NEDS,2014,Core,79,DXCCS12,3,NA,Num,CCS: diagnosis 12
+NEDS,2014,Core,80,DXCCS13,3,NA,Num,CCS: diagnosis 13
+NEDS,2014,Core,81,DXCCS14,3,NA,Num,CCS: diagnosis 14
+NEDS,2014,Core,82,DXCCS15,3,NA,Num,CCS: diagnosis 15
+NEDS,2014,Core,83,DXCCS16,3,NA,Num,CCS: diagnosis 16
+NEDS,2014,Core,84,DXCCS17,3,NA,Num,CCS: diagnosis 17
+NEDS,2014,Core,85,DXCCS18,3,NA,Num,CCS: diagnosis 18
+NEDS,2014,Core,86,DXCCS19,3,NA,Num,CCS: diagnosis 19
+NEDS,2014,Core,87,DXCCS20,3,NA,Num,CCS: diagnosis 20
+NEDS,2014,Core,88,DXCCS21,3,NA,Num,CCS: diagnosis 21
+NEDS,2014,Core,89,DXCCS22,3,NA,Num,CCS: diagnosis 22
+NEDS,2014,Core,90,DXCCS23,3,NA,Num,CCS: diagnosis 23
+NEDS,2014,Core,91,DXCCS24,3,NA,Num,CCS: diagnosis 24
+NEDS,2014,Core,92,DXCCS25,3,NA,Num,CCS: diagnosis 25
+NEDS,2014,Core,93,DXCCS26,3,NA,Num,CCS: diagnosis 26
+NEDS,2014,Core,94,DXCCS27,3,NA,Num,CCS: diagnosis 27
+NEDS,2014,Core,95,DXCCS28,3,NA,Num,CCS: diagnosis 28
+NEDS,2014,Core,96,DXCCS29,3,NA,Num,CCS: diagnosis 29
+NEDS,2014,Core,97,DXCCS30,3,NA,Num,CCS: diagnosis 30
+NEDS,2014,Core,98,ECODE1,5,NA,Char,E code 1
+NEDS,2014,Core,99,ECODE2,5,NA,Char,E code 2
+NEDS,2014,Core,100,ECODE3,5,NA,Char,E code 3
+NEDS,2014,Core,101,ECODE4,5,NA,Char,E code 4
+NEDS,2014,Core,102,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2014,Core,103,E_CCS1,4,NA,Num,CCS: E Code 1
+NEDS,2014,Core,104,E_CCS2,4,NA,Num,CCS: E Code 2
+NEDS,2014,Core,105,E_CCS3,4,NA,Num,CCS: E Code 3
+NEDS,2014,Core,106,E_CCS4,4,NA,Num,CCS: E Code 4
+NEDS,2014,Core,107,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2014,Core,108,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2014,Core,109,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2014,Core,110,INJURY,2,NA,Num,Injury diagnosis reported on record (1:DX1 is an injury; 2:DX2+ is an injury; 0:No injury)
+NEDS,2014,Core,111,INJURY_CUT,2,NA,Num,Injury by cutting or piercing (by E codes)
+NEDS,2014,Core,112,INJURY_DROWN,2,NA,Num,Injury by drowning or submersion (by E codes)
+NEDS,2014,Core,113,INJURY_FALL,2,NA,Num,Injury by falling (by E codes)
+NEDS,2014,Core,114,INJURY_FIRE,2,NA,Num,"Injury by fire, flame or hot object (by E codes)"
+NEDS,2014,Core,115,INJURY_FIREARM,2,NA,Num,Injury by firearm (by E codes)
+NEDS,2014,Core,116,INJURY_MACHINERY,2,NA,Num,Injury by machinery (by E codes)
+NEDS,2014,Core,117,INJURY_MVT,2,NA,Num,Injury involving motor vehicle traffic (by E codes)
+NEDS,2014,Core,118,INJURY_NATURE,2,NA,Num,Injury involving nature or environmental factors (by E codes)
+NEDS,2014,Core,119,INJURY_POISON,2,NA,Num,Injury by poison (by E codes)
+NEDS,2014,Core,120,INJURY_SEVERITY,2,NA,Num,Injury severity score assigned by ICDPIC Stata program
+NEDS,2014,Core,121,INJURY_STRUCK,2,NA,Num,Injury from being struck by or against (by E codes)
+NEDS,2014,Core,122,INJURY_SUFFOCATION,2,NA,Num,Injury by suffocation (by E codes)
+NEDS,2014,Core,123,INTENT_ASSAULT,2,NA,Num,Injury by assault indicated on the record (by E codes)
+NEDS,2014,Core,124,INTENT_SELF_HARM,2,NA,Num,Intentional self harm indicated on the record (by diagnosis and/or E codes)
+NEDS,2014,Core,125,INTENT_UNINTENTIONA,2,NA,Num,Unintentional injury indicated on the record (by E codes)
+NEDS,2014,Core,126,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2014,Core,127,MULTINJURY,2,NA,Num,More than one injury diagnosis reported on record
+NEDS,2014,Core,128,NDX,3,NA,Num,Number of diagnoses on this record
+NEDS,2014,Core,129,NECODE,3,NA,Num,Number of E codes on this record
+NEDS,2014,Core,130,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2014,Core,131,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2014,Core,132,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2014,Core,133,PL_NCHS,3,NA,Num,Patient Location: NCHS Urban-Rural Code
+NEDS,2014,Core,134,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2014,Core,135,YEAR,4,NA,Num,Calendar year
+NEDS,2014,Core,136,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2015,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2015,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2015,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2015,Core,4,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2015,Core,5,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2015,Core,6,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2015,Core,7,DQTR,2,NA,Num,Discharge quarter
+NEDS,2015,Core,8,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2015,Core,9,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2015,Core,10,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2015,Core,11,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2015,Core,12,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2015,Core,13,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2015,Core,14,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2015,Core,15,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2015,Core,16,PL_NCHS,3,NA,Num,Patient Location: NCHS Urban-Rural Code
+NEDS,2015,Core,17,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2015,Core,18,YEAR,4,NA,Num,Calendar year
+NEDS,2015,Core,19,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2016,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2016,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2016,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2016,Core,4,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2016,Core,5,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2016,Core,6,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2016,Core,7,DQTR,2,NA,Num,Discharge quarter
+NEDS,2016,Core,8,DXVER,2,NA,Num,Diagnosis Version
+NEDS,2016,Core,9,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2016,Core,10,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2016,Core,11,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2016,Core,12,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2016,Core,13,I10_DX1,7,NA,Char,ICD-10-CM Diagnosis 1
+NEDS,2016,Core,14,I10_DX2,7,NA,Char,ICD-10-CM Diagnosis 2
+NEDS,2016,Core,15,I10_DX3,7,NA,Char,ICD-10-CM Diagnosis 3
+NEDS,2016,Core,16,I10_DX4,7,NA,Char,ICD-10-CM Diagnosis 4
+NEDS,2016,Core,17,I10_DX5,7,NA,Char,ICD-10-CM Diagnosis 5
+NEDS,2016,Core,18,I10_DX6,7,NA,Char,ICD-10-CM Diagnosis 6
+NEDS,2016,Core,19,I10_DX7,7,NA,Char,ICD-10-CM Diagnosis 7
+NEDS,2016,Core,20,I10_DX8,7,NA,Char,ICD-10-CM Diagnosis 8
+NEDS,2016,Core,21,I10_DX9,7,NA,Char,ICD-10-CM Diagnosis 9
+NEDS,2016,Core,22,I10_DX10,7,NA,Char,ICD-10-CM Diagnosis 10
+NEDS,2016,Core,23,I10_DX11,7,NA,Char,ICD-10-CM Diagnosis 11
+NEDS,2016,Core,24,I10_DX12,7,NA,Char,ICD-10-CM Diagnosis 12
+NEDS,2016,Core,25,I10_DX13,7,NA,Char,ICD-10-CM Diagnosis 13
+NEDS,2016,Core,26,I10_DX14,7,NA,Char,ICD-10-CM Diagnosis 14
+NEDS,2016,Core,27,I10_DX15,7,NA,Char,ICD-10-CM Diagnosis 15
+NEDS,2016,Core,28,I10_DX16,7,NA,Char,ICD-10-CM Diagnosis 16
+NEDS,2016,Core,29,I10_DX17,7,NA,Char,ICD-10-CM Diagnosis 17
+NEDS,2016,Core,30,I10_DX18,7,NA,Char,ICD-10-CM Diagnosis 18
+NEDS,2016,Core,31,I10_DX19,7,NA,Char,ICD-10-CM Diagnosis 19
+NEDS,2016,Core,32,I10_DX20,7,NA,Char,ICD-10-CM Diagnosis 20
+NEDS,2016,Core,33,I10_DX21,7,NA,Char,ICD-10-CM Diagnosis 21
+NEDS,2016,Core,34,I10_DX22,7,NA,Char,ICD-10-CM Diagnosis 22
+NEDS,2016,Core,35,I10_DX23,7,NA,Char,ICD-10-CM Diagnosis 23
+NEDS,2016,Core,36,I10_DX24,7,NA,Char,ICD-10-CM Diagnosis 24
+NEDS,2016,Core,37,I10_DX25,7,NA,Char,ICD-10-CM Diagnosis 25
+NEDS,2016,Core,38,I10_DX26,7,NA,Char,ICD-10-CM Diagnosis 26
+NEDS,2016,Core,39,I10_DX27,7,NA,Char,ICD-10-CM Diagnosis 27
+NEDS,2016,Core,40,I10_DX28,7,NA,Char,ICD-10-CM Diagnosis 28
+NEDS,2016,Core,41,I10_DX29,7,NA,Char,ICD-10-CM Diagnosis 29
+NEDS,2016,Core,42,I10_DX30,7,NA,Char,ICD-10-CM Diagnosis 30
+NEDS,2016,Core,43,I10_ECAUSE1,7,NA,Char,ICD-10-CM E Cause 1
+NEDS,2016,Core,44,I10_ECAUSE2,7,NA,Char,ICD-10-CM E Cause 2
+NEDS,2016,Core,45,I10_ECAUSE3,7,NA,Char,ICD-10-CM E Cause 3
+NEDS,2016,Core,46,I10_ECAUSE4,7,NA,Char,ICD-10-CM E Cause 4
+NEDS,2016,Core,47,I10_NDX,3,NA,Num,ICD-10-CM Number of diagnoses on this record
+NEDS,2016,Core,48,I10_NECAUSE,3,NA,Num,ICD-10-CM Number of E Causes on this record
+NEDS,2016,Core,49,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2016,Core,50,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2016,Core,51,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2016,Core,52,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2016,Core,53,PL_NCHS,3,NA,Num,Patient Location: NCHS Urban-Rural Code
+NEDS,2016,Core,54,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2016,Core,55,YEAR,4,NA,Num,Calendar year
+NEDS,2016,Core,56,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2017,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2017,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2017,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2017,Core,4,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2017,Core,5,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2017,Core,6,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2017,Core,7,DQTR,2,NA,Num,Discharge quarter
+NEDS,2017,Core,8,DXVER,2,NA,Num,Diagnosis Version
+NEDS,2017,Core,9,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2017,Core,10,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2017,Core,11,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2017,Core,12,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2017,Core,13,I10_DX1,7,NA,Char,ICD-10-CM Diagnosis 1
+NEDS,2017,Core,14,I10_DX2,7,NA,Char,ICD-10-CM Diagnosis 2
+NEDS,2017,Core,15,I10_DX3,7,NA,Char,ICD-10-CM Diagnosis 3
+NEDS,2017,Core,16,I10_DX4,7,NA,Char,ICD-10-CM Diagnosis 4
+NEDS,2017,Core,17,I10_DX5,7,NA,Char,ICD-10-CM Diagnosis 5
+NEDS,2017,Core,18,I10_DX6,7,NA,Char,ICD-10-CM Diagnosis 6
+NEDS,2017,Core,19,I10_DX7,7,NA,Char,ICD-10-CM Diagnosis 7
+NEDS,2017,Core,20,I10_DX8,7,NA,Char,ICD-10-CM Diagnosis 8
+NEDS,2017,Core,21,I10_DX9,7,NA,Char,ICD-10-CM Diagnosis 9
+NEDS,2017,Core,22,I10_DX10,7,NA,Char,ICD-10-CM Diagnosis 10
+NEDS,2017,Core,23,I10_DX11,7,NA,Char,ICD-10-CM Diagnosis 11
+NEDS,2017,Core,24,I10_DX12,7,NA,Char,ICD-10-CM Diagnosis 12
+NEDS,2017,Core,25,I10_DX13,7,NA,Char,ICD-10-CM Diagnosis 13
+NEDS,2017,Core,26,I10_DX14,7,NA,Char,ICD-10-CM Diagnosis 14
+NEDS,2017,Core,27,I10_DX15,7,NA,Char,ICD-10-CM Diagnosis 15
+NEDS,2017,Core,28,I10_DX16,7,NA,Char,ICD-10-CM Diagnosis 16
+NEDS,2017,Core,29,I10_DX17,7,NA,Char,ICD-10-CM Diagnosis 17
+NEDS,2017,Core,30,I10_DX18,7,NA,Char,ICD-10-CM Diagnosis 18
+NEDS,2017,Core,31,I10_DX19,7,NA,Char,ICD-10-CM Diagnosis 19
+NEDS,2017,Core,32,I10_DX20,7,NA,Char,ICD-10-CM Diagnosis 20
+NEDS,2017,Core,33,I10_DX21,7,NA,Char,ICD-10-CM Diagnosis 21
+NEDS,2017,Core,34,I10_DX22,7,NA,Char,ICD-10-CM Diagnosis 22
+NEDS,2017,Core,35,I10_DX23,7,NA,Char,ICD-10-CM Diagnosis 23
+NEDS,2017,Core,36,I10_DX24,7,NA,Char,ICD-10-CM Diagnosis 24
+NEDS,2017,Core,37,I10_DX25,7,NA,Char,ICD-10-CM Diagnosis 25
+NEDS,2017,Core,38,I10_DX26,7,NA,Char,ICD-10-CM Diagnosis 26
+NEDS,2017,Core,39,I10_DX27,7,NA,Char,ICD-10-CM Diagnosis 27
+NEDS,2017,Core,40,I10_DX28,7,NA,Char,ICD-10-CM Diagnosis 28
+NEDS,2017,Core,41,I10_DX29,7,NA,Char,ICD-10-CM Diagnosis 29
+NEDS,2017,Core,42,I10_DX30,7,NA,Char,ICD-10-CM Diagnosis 30
+NEDS,2017,Core,43,I10_DX31,7,NA,Char,ICD-10-CM Diagnosis 31
+NEDS,2017,Core,44,I10_DX32,7,NA,Char,ICD-10-CM Diagnosis 32
+NEDS,2017,Core,45,I10_DX33,7,NA,Char,ICD-10-CM Diagnosis 33
+NEDS,2017,Core,46,I10_DX34,7,NA,Char,ICD-10-CM Diagnosis 34
+NEDS,2017,Core,47,I10_DX35,7,NA,Char,ICD-10-CM Diagnosis 35
+NEDS,2017,Core,48,I10_INJURY,2,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NEDS,2017,Core,49,I10_MULTINJURY,2,NA,Num,Multiple ICD-10-CM injuries reported on record
+NEDS,2017,Core,50,I10_NDX,3,NA,Num,ICD-10-CM Number of diagnoses on this record
+NEDS,2017,Core,51,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2017,Core,52,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2017,Core,53,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2017,Core,54,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2017,Core,55,PL_NCHS,3,NA,Num,Patient Location: NCHS Urban-Rural Code
+NEDS,2017,Core,56,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2017,Core,57,YEAR,4,NA,Num,Calendar year
+NEDS,2017,Core,58,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2018,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2018,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2018,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2018,Core,4,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2018,Core,5,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2018,Core,6,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2018,Core,7,DQTR,2,NA,Num,Discharge quarter
+NEDS,2018,Core,8,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2018,Core,9,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2018,Core,10,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2018,Core,11,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2018,Core,12,I10_DX1,7,NA,Char,ICD-10-CM Diagnosis 1
+NEDS,2018,Core,13,I10_DX2,7,NA,Char,ICD-10-CM Diagnosis 2
+NEDS,2018,Core,14,I10_DX3,7,NA,Char,ICD-10-CM Diagnosis 3
+NEDS,2018,Core,15,I10_DX4,7,NA,Char,ICD-10-CM Diagnosis 4
+NEDS,2018,Core,16,I10_DX5,7,NA,Char,ICD-10-CM Diagnosis 5
+NEDS,2018,Core,17,I10_DX6,7,NA,Char,ICD-10-CM Diagnosis 6
+NEDS,2018,Core,18,I10_DX7,7,NA,Char,ICD-10-CM Diagnosis 7
+NEDS,2018,Core,19,I10_DX8,7,NA,Char,ICD-10-CM Diagnosis 8
+NEDS,2018,Core,20,I10_DX9,7,NA,Char,ICD-10-CM Diagnosis 9
+NEDS,2018,Core,21,I10_DX10,7,NA,Char,ICD-10-CM Diagnosis 10
+NEDS,2018,Core,22,I10_DX11,7,NA,Char,ICD-10-CM Diagnosis 11
+NEDS,2018,Core,23,I10_DX12,7,NA,Char,ICD-10-CM Diagnosis 12
+NEDS,2018,Core,24,I10_DX13,7,NA,Char,ICD-10-CM Diagnosis 13
+NEDS,2018,Core,25,I10_DX14,7,NA,Char,ICD-10-CM Diagnosis 14
+NEDS,2018,Core,26,I10_DX15,7,NA,Char,ICD-10-CM Diagnosis 15
+NEDS,2018,Core,27,I10_DX16,7,NA,Char,ICD-10-CM Diagnosis 16
+NEDS,2018,Core,28,I10_DX17,7,NA,Char,ICD-10-CM Diagnosis 17
+NEDS,2018,Core,29,I10_DX18,7,NA,Char,ICD-10-CM Diagnosis 18
+NEDS,2018,Core,30,I10_DX19,7,NA,Char,ICD-10-CM Diagnosis 19
+NEDS,2018,Core,31,I10_DX20,7,NA,Char,ICD-10-CM Diagnosis 20
+NEDS,2018,Core,32,I10_DX21,7,NA,Char,ICD-10-CM Diagnosis 21
+NEDS,2018,Core,33,I10_DX22,7,NA,Char,ICD-10-CM Diagnosis 22
+NEDS,2018,Core,34,I10_DX23,7,NA,Char,ICD-10-CM Diagnosis 23
+NEDS,2018,Core,35,I10_DX24,7,NA,Char,ICD-10-CM Diagnosis 24
+NEDS,2018,Core,36,I10_DX25,7,NA,Char,ICD-10-CM Diagnosis 25
+NEDS,2018,Core,37,I10_DX26,7,NA,Char,ICD-10-CM Diagnosis 26
+NEDS,2018,Core,38,I10_DX27,7,NA,Char,ICD-10-CM Diagnosis 27
+NEDS,2018,Core,39,I10_DX28,7,NA,Char,ICD-10-CM Diagnosis 28
+NEDS,2018,Core,40,I10_DX29,7,NA,Char,ICD-10-CM Diagnosis 29
+NEDS,2018,Core,41,I10_DX30,7,NA,Char,ICD-10-CM Diagnosis 30
+NEDS,2018,Core,42,I10_DX31,7,NA,Char,ICD-10-CM Diagnosis 31
+NEDS,2018,Core,43,I10_DX32,7,NA,Char,ICD-10-CM Diagnosis 32
+NEDS,2018,Core,44,I10_DX33,7,NA,Char,ICD-10-CM Diagnosis 33
+NEDS,2018,Core,45,I10_DX34,7,NA,Char,ICD-10-CM Diagnosis 34
+NEDS,2018,Core,46,I10_DX35,7,NA,Char,ICD-10-CM Diagnosis 35
+NEDS,2018,Core,47,I10_INJURY,2,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NEDS,2018,Core,48,I10_INJURY_CUT,2,NA,Num,Mechanism of injury: cut or pierce
+NEDS,2018,Core,49,I10_INJURY_DROWN,2,NA,Num,Mechanism of injury: drowning or submersion
+NEDS,2018,Core,50,I10_INJURY_FALL,2,NA,Num,Mechanism of injury: fall
+NEDS,2018,Core,51,I10_INJURY_FIRE,2,NA,Num,"Mechanism of injury: fire, flame, hot object, or hot substance"
+NEDS,2018,Core,52,I10_INJURY_FIREARM,2,NA,Num,Mechanism of injury: firearm
+NEDS,2018,Core,53,I10_INJURY_MACHINER,2,NA,Num,Mechanism of injury: machinery
+NEDS,2018,Core,54,I10_INJURY_MVT,2,NA,Num,"Mechanism of injury: motor vehicle traffic, including the occupant of a car, motorcyclist, pedal cyc"
+NEDS,2018,Core,55,I10_INJURY_NATURE,2,NA,Num,"Mechanism of injury: natural or environmental, included venomous and nonvenomous bites and stings"
+NEDS,2018,Core,56,I10_INJURY_OVEREXER,2,NA,Num,Mechanism of injury: overexertion
+NEDS,2018,Core,57,I10_INJURY_POISON,2,NA,Num,"Mechanism of injury: poisoning, including drugs and nondrugs"
+NEDS,2018,Core,58,I10_INJURY_STRUCK,2,NA,Num,Mechanism of injury: struck by or against
+NEDS,2018,Core,59,I10_INJURY_SUFFOCAT,2,NA,Num,Mechanism of injury: suffocation
+NEDS,2018,Core,60,I10_INTENT_ASSAULT,2,NA,Num,Intent of injury: assault
+NEDS,2018,Core,61,I10_INTENT_SELF_HAR,2,NA,Num,Intent of injury: intentional self-harm
+NEDS,2018,Core,62,I10_INTENT_UNINTENT,2,NA,Num,Intent of injury: unintentional
+NEDS,2018,Core,63,I10_MULTINJURY,2,NA,Num,Multiple ICD-10-CM injuries reported on record
+NEDS,2018,Core,64,I10_NDX,3,NA,Num,ICD-10-CM Number of diagnoses on this record
+NEDS,2018,Core,65,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2018,Core,66,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2018,Core,67,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2018,Core,68,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2018,Core,69,PL_NCHS,3,NA,Num,Patient Location: NCHS Urban-Rural Code
+NEDS,2018,Core,70,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2018,Core,71,YEAR,4,NA,Num,Calendar year
+NEDS,2018,Core,72,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2019,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2019,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2019,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2019,Core,4,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2019,Core,5,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2019,Core,6,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2019,Core,7,DQTR,2,NA,Num,Discharge quarter
+NEDS,2019,Core,8,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2019,Core,9,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2019,Core,10,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2019,Core,11,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2019,Core,12,I10_DX1,7,NA,Char,ICD-10-CM Diagnosis 1
+NEDS,2019,Core,13,I10_DX2,7,NA,Char,ICD-10-CM Diagnosis 2
+NEDS,2019,Core,14,I10_DX3,7,NA,Char,ICD-10-CM Diagnosis 3
+NEDS,2019,Core,15,I10_DX4,7,NA,Char,ICD-10-CM Diagnosis 4
+NEDS,2019,Core,16,I10_DX5,7,NA,Char,ICD-10-CM Diagnosis 5
+NEDS,2019,Core,17,I10_DX6,7,NA,Char,ICD-10-CM Diagnosis 6
+NEDS,2019,Core,18,I10_DX7,7,NA,Char,ICD-10-CM Diagnosis 7
+NEDS,2019,Core,19,I10_DX8,7,NA,Char,ICD-10-CM Diagnosis 8
+NEDS,2019,Core,20,I10_DX9,7,NA,Char,ICD-10-CM Diagnosis 9
+NEDS,2019,Core,21,I10_DX10,7,NA,Char,ICD-10-CM Diagnosis 10
+NEDS,2019,Core,22,I10_DX11,7,NA,Char,ICD-10-CM Diagnosis 11
+NEDS,2019,Core,23,I10_DX12,7,NA,Char,ICD-10-CM Diagnosis 12
+NEDS,2019,Core,24,I10_DX13,7,NA,Char,ICD-10-CM Diagnosis 13
+NEDS,2019,Core,25,I10_DX14,7,NA,Char,ICD-10-CM Diagnosis 14
+NEDS,2019,Core,26,I10_DX15,7,NA,Char,ICD-10-CM Diagnosis 15
+NEDS,2019,Core,27,I10_DX16,7,NA,Char,ICD-10-CM Diagnosis 16
+NEDS,2019,Core,28,I10_DX17,7,NA,Char,ICD-10-CM Diagnosis 17
+NEDS,2019,Core,29,I10_DX18,7,NA,Char,ICD-10-CM Diagnosis 18
+NEDS,2019,Core,30,I10_DX19,7,NA,Char,ICD-10-CM Diagnosis 19
+NEDS,2019,Core,31,I10_DX20,7,NA,Char,ICD-10-CM Diagnosis 20
+NEDS,2019,Core,32,I10_DX21,7,NA,Char,ICD-10-CM Diagnosis 21
+NEDS,2019,Core,33,I10_DX22,7,NA,Char,ICD-10-CM Diagnosis 22
+NEDS,2019,Core,34,I10_DX23,7,NA,Char,ICD-10-CM Diagnosis 23
+NEDS,2019,Core,35,I10_DX24,7,NA,Char,ICD-10-CM Diagnosis 24
+NEDS,2019,Core,36,I10_DX25,7,NA,Char,ICD-10-CM Diagnosis 25
+NEDS,2019,Core,37,I10_DX26,7,NA,Char,ICD-10-CM Diagnosis 26
+NEDS,2019,Core,38,I10_DX27,7,NA,Char,ICD-10-CM Diagnosis 27
+NEDS,2019,Core,39,I10_DX28,7,NA,Char,ICD-10-CM Diagnosis 28
+NEDS,2019,Core,40,I10_DX29,7,NA,Char,ICD-10-CM Diagnosis 29
+NEDS,2019,Core,41,I10_DX30,7,NA,Char,ICD-10-CM Diagnosis 30
+NEDS,2019,Core,42,I10_DX31,7,NA,Char,ICD-10-CM Diagnosis 31
+NEDS,2019,Core,43,I10_DX32,7,NA,Char,ICD-10-CM Diagnosis 32
+NEDS,2019,Core,44,I10_DX33,7,NA,Char,ICD-10-CM Diagnosis 33
+NEDS,2019,Core,45,I10_DX34,7,NA,Char,ICD-10-CM Diagnosis 34
+NEDS,2019,Core,46,I10_DX35,7,NA,Char,ICD-10-CM Diagnosis 35
+NEDS,2019,Core,47,I10_INJURY,2,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NEDS,2019,Core,48,I10_INJURY_CUT,2,NA,Num,Mechanism of injury: cut or pierce
+NEDS,2019,Core,49,I10_INJURY_DROWN,2,NA,Num,Mechanism of injury: drowning or submersion
+NEDS,2019,Core,50,I10_INJURY_FALL,2,NA,Num,Mechanism of injury: fall
+NEDS,2019,Core,51,I10_INJURY_FIRE,2,NA,Num,"Mechanism of injury: fire, flame, hot object, or hot substance"
+NEDS,2019,Core,52,I10_INJURY_FIREARM,2,NA,Num,Mechanism of injury: firearm
+NEDS,2019,Core,53,I10_INJURY_MACHINER,2,NA,Num,Mechanism of injury: machinery
+NEDS,2019,Core,54,I10_INJURY_MVT,2,NA,Num,"Mechanism of injury: motor vehicle traffic, including the occupant of a car, motorcyclist, pedal cyc"
+NEDS,2019,Core,55,I10_INJURY_NATURE,2,NA,Num,"Mechanism of injury: natural or environmental, included venomous and nonvenomous bites and stings"
+NEDS,2019,Core,56,I10_INJURY_OVEREXER,2,NA,Num,Mechanism of injury: overexertion
+NEDS,2019,Core,57,I10_INJURY_POISON,2,NA,Num,"Mechanism of injury: poisoning, including drugs and nondrugs"
+NEDS,2019,Core,58,I10_INJURY_STRUCK,2,NA,Num,Mechanism of injury: struck by or against
+NEDS,2019,Core,59,I10_INJURY_SUFFOCAT,2,NA,Num,Mechanism of injury: suffocation
+NEDS,2019,Core,60,I10_INTENT_ASSAULT,2,NA,Num,Intent of injury: assault
+NEDS,2019,Core,61,I10_INTENT_SELF_HAR,2,NA,Num,Intent of injury: intentional self-harm
+NEDS,2019,Core,62,I10_INTENT_UNINTENT,2,NA,Num,Intent of injury: unintentional
+NEDS,2019,Core,63,I10_MULTINJURY,2,NA,Num,Multiple ICD-10-CM injuries reported on record
+NEDS,2019,Core,64,I10_NDX,3,NA,Num,ICD-10-CM Number of diagnoses on this record
+NEDS,2019,Core,65,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2019,Core,66,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2019,Core,67,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2019,Core,68,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2019,Core,69,PL_NCHS,3,NA,Num,Patient Location: NCHS Urban-Rural Code
+NEDS,2019,Core,70,RACE,2,NA,Num,Race (uniform)
+NEDS,2019,Core,71,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2019,Core,72,YEAR,4,NA,Num,Calendar year
+NEDS,2019,Core,73,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2020,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2020,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2020,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2020,Core,4,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2020,Core,5,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2020,Core,6,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2020,Core,7,DQTR,2,NA,Num,Discharge quarter
+NEDS,2020,Core,8,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2020,Core,9,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2020,Core,10,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2020,Core,11,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2020,Core,12,I10_DX1,7,NA,Char,ICD-10-CM Diagnosis 1
+NEDS,2020,Core,13,I10_DX2,7,NA,Char,ICD-10-CM Diagnosis 2
+NEDS,2020,Core,14,I10_DX3,7,NA,Char,ICD-10-CM Diagnosis 3
+NEDS,2020,Core,15,I10_DX4,7,NA,Char,ICD-10-CM Diagnosis 4
+NEDS,2020,Core,16,I10_DX5,7,NA,Char,ICD-10-CM Diagnosis 5
+NEDS,2020,Core,17,I10_DX6,7,NA,Char,ICD-10-CM Diagnosis 6
+NEDS,2020,Core,18,I10_DX7,7,NA,Char,ICD-10-CM Diagnosis 7
+NEDS,2020,Core,19,I10_DX8,7,NA,Char,ICD-10-CM Diagnosis 8
+NEDS,2020,Core,20,I10_DX9,7,NA,Char,ICD-10-CM Diagnosis 9
+NEDS,2020,Core,21,I10_DX10,7,NA,Char,ICD-10-CM Diagnosis 10
+NEDS,2020,Core,22,I10_DX11,7,NA,Char,ICD-10-CM Diagnosis 11
+NEDS,2020,Core,23,I10_DX12,7,NA,Char,ICD-10-CM Diagnosis 12
+NEDS,2020,Core,24,I10_DX13,7,NA,Char,ICD-10-CM Diagnosis 13
+NEDS,2020,Core,25,I10_DX14,7,NA,Char,ICD-10-CM Diagnosis 14
+NEDS,2020,Core,26,I10_DX15,7,NA,Char,ICD-10-CM Diagnosis 15
+NEDS,2020,Core,27,I10_DX16,7,NA,Char,ICD-10-CM Diagnosis 16
+NEDS,2020,Core,28,I10_DX17,7,NA,Char,ICD-10-CM Diagnosis 17
+NEDS,2020,Core,29,I10_DX18,7,NA,Char,ICD-10-CM Diagnosis 18
+NEDS,2020,Core,30,I10_DX19,7,NA,Char,ICD-10-CM Diagnosis 19
+NEDS,2020,Core,31,I10_DX20,7,NA,Char,ICD-10-CM Diagnosis 20
+NEDS,2020,Core,32,I10_DX21,7,NA,Char,ICD-10-CM Diagnosis 21
+NEDS,2020,Core,33,I10_DX22,7,NA,Char,ICD-10-CM Diagnosis 22
+NEDS,2020,Core,34,I10_DX23,7,NA,Char,ICD-10-CM Diagnosis 23
+NEDS,2020,Core,35,I10_DX24,7,NA,Char,ICD-10-CM Diagnosis 24
+NEDS,2020,Core,36,I10_DX25,7,NA,Char,ICD-10-CM Diagnosis 25
+NEDS,2020,Core,37,I10_DX26,7,NA,Char,ICD-10-CM Diagnosis 26
+NEDS,2020,Core,38,I10_DX27,7,NA,Char,ICD-10-CM Diagnosis 27
+NEDS,2020,Core,39,I10_DX28,7,NA,Char,ICD-10-CM Diagnosis 28
+NEDS,2020,Core,40,I10_DX29,7,NA,Char,ICD-10-CM Diagnosis 29
+NEDS,2020,Core,41,I10_DX30,7,NA,Char,ICD-10-CM Diagnosis 30
+NEDS,2020,Core,42,I10_DX31,7,NA,Char,ICD-10-CM Diagnosis 31
+NEDS,2020,Core,43,I10_DX32,7,NA,Char,ICD-10-CM Diagnosis 32
+NEDS,2020,Core,44,I10_DX33,7,NA,Char,ICD-10-CM Diagnosis 33
+NEDS,2020,Core,45,I10_DX34,7,NA,Char,ICD-10-CM Diagnosis 34
+NEDS,2020,Core,46,I10_DX35,7,NA,Char,ICD-10-CM Diagnosis 35
+NEDS,2020,Core,47,I10_INJURY,2,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NEDS,2020,Core,48,I10_INJURY_CUT,2,NA,Num,Mechanism of injury: cut or pierce
+NEDS,2020,Core,49,I10_INJURY_DROWN,2,NA,Num,Mechanism of injury: drowning or submersion
+NEDS,2020,Core,50,I10_INJURY_FALL,2,NA,Num,Mechanism of injury: fall
+NEDS,2020,Core,51,I10_INJURY_FIRE,2,NA,Num,"Mechanism of injury: fire, flame, hot object, or hot substance"
+NEDS,2020,Core,52,I10_INJURY_FIREARM,2,NA,Num,Mechanism of injury: firearm
+NEDS,2020,Core,53,I10_INJURY_MACHINER,2,NA,Num,Mechanism of injury: machinery
+NEDS,2020,Core,54,I10_INJURY_MVT,2,NA,Num,"Mechanism of injury: motor vehicle traffic, including the occupant of a car, motorcyclist, pedal cyc"
+NEDS,2020,Core,55,I10_INJURY_NATURE,2,NA,Num,"Mechanism of injury: natural or environmental, included venomous and nonvenomous bites and stings"
+NEDS,2020,Core,56,I10_INJURY_OVEREXER,2,NA,Num,Mechanism of injury: overexertion
+NEDS,2020,Core,57,I10_INJURY_POISON,2,NA,Num,"Mechanism of injury: poisoning, including drugs and nondrugs"
+NEDS,2020,Core,58,I10_INJURY_STRUCK,2,NA,Num,Mechanism of injury: struck by or against
+NEDS,2020,Core,59,I10_INJURY_SUFFOCAT,2,NA,Num,Mechanism of injury: suffocation
+NEDS,2020,Core,60,I10_INTENT_ASSAULT,2,NA,Num,Intent of injury: assault
+NEDS,2020,Core,61,I10_INTENT_SELF_HAR,2,NA,Num,Intent of injury: intentional self-harm
+NEDS,2020,Core,62,I10_INTENT_UNINTENT,2,NA,Num,Intent of injury: unintentional
+NEDS,2020,Core,63,I10_MULTINJURY,2,NA,Num,Multiple ICD-10-CM injuries reported on record
+NEDS,2020,Core,64,I10_NDX,3,NA,Num,ICD-10-CM Number of diagnoses on this record
+NEDS,2020,Core,65,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2020,Core,66,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2020,Core,67,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2020,Core,68,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2020,Core,69,PL_NCHS,3,NA,Num,Patient Location: NCHS Urban-Rural Code
+NEDS,2020,Core,70,RACE,2,NA,Num,Race (uniform)
+NEDS,2020,Core,71,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2020,Core,72,YEAR,4,NA,Num,Calendar year
+NEDS,2020,Core,73,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2021,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2021,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2021,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2021,Core,4,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2021,Core,5,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2021,Core,6,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2021,Core,7,DQTR,2,NA,Num,Discharge quarter
+NEDS,2021,Core,8,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2021,Core,9,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2021,Core,10,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2021,Core,11,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2021,Core,12,I10_DX1,7,NA,Char,ICD-10-CM Diagnosis 1
+NEDS,2021,Core,13,I10_DX2,7,NA,Char,ICD-10-CM Diagnosis 2
+NEDS,2021,Core,14,I10_DX3,7,NA,Char,ICD-10-CM Diagnosis 3
+NEDS,2021,Core,15,I10_DX4,7,NA,Char,ICD-10-CM Diagnosis 4
+NEDS,2021,Core,16,I10_DX5,7,NA,Char,ICD-10-CM Diagnosis 5
+NEDS,2021,Core,17,I10_DX6,7,NA,Char,ICD-10-CM Diagnosis 6
+NEDS,2021,Core,18,I10_DX7,7,NA,Char,ICD-10-CM Diagnosis 7
+NEDS,2021,Core,19,I10_DX8,7,NA,Char,ICD-10-CM Diagnosis 8
+NEDS,2021,Core,20,I10_DX9,7,NA,Char,ICD-10-CM Diagnosis 9
+NEDS,2021,Core,21,I10_DX10,7,NA,Char,ICD-10-CM Diagnosis 10
+NEDS,2021,Core,22,I10_DX11,7,NA,Char,ICD-10-CM Diagnosis 11
+NEDS,2021,Core,23,I10_DX12,7,NA,Char,ICD-10-CM Diagnosis 12
+NEDS,2021,Core,24,I10_DX13,7,NA,Char,ICD-10-CM Diagnosis 13
+NEDS,2021,Core,25,I10_DX14,7,NA,Char,ICD-10-CM Diagnosis 14
+NEDS,2021,Core,26,I10_DX15,7,NA,Char,ICD-10-CM Diagnosis 15
+NEDS,2021,Core,27,I10_DX16,7,NA,Char,ICD-10-CM Diagnosis 16
+NEDS,2021,Core,28,I10_DX17,7,NA,Char,ICD-10-CM Diagnosis 17
+NEDS,2021,Core,29,I10_DX18,7,NA,Char,ICD-10-CM Diagnosis 18
+NEDS,2021,Core,30,I10_DX19,7,NA,Char,ICD-10-CM Diagnosis 19
+NEDS,2021,Core,31,I10_DX20,7,NA,Char,ICD-10-CM Diagnosis 20
+NEDS,2021,Core,32,I10_DX21,7,NA,Char,ICD-10-CM Diagnosis 21
+NEDS,2021,Core,33,I10_DX22,7,NA,Char,ICD-10-CM Diagnosis 22
+NEDS,2021,Core,34,I10_DX23,7,NA,Char,ICD-10-CM Diagnosis 23
+NEDS,2021,Core,35,I10_DX24,7,NA,Char,ICD-10-CM Diagnosis 24
+NEDS,2021,Core,36,I10_DX25,7,NA,Char,ICD-10-CM Diagnosis 25
+NEDS,2021,Core,37,I10_DX26,7,NA,Char,ICD-10-CM Diagnosis 26
+NEDS,2021,Core,38,I10_DX27,7,NA,Char,ICD-10-CM Diagnosis 27
+NEDS,2021,Core,39,I10_DX28,7,NA,Char,ICD-10-CM Diagnosis 28
+NEDS,2021,Core,40,I10_DX29,7,NA,Char,ICD-10-CM Diagnosis 29
+NEDS,2021,Core,41,I10_DX30,7,NA,Char,ICD-10-CM Diagnosis 30
+NEDS,2021,Core,42,I10_DX31,7,NA,Char,ICD-10-CM Diagnosis 31
+NEDS,2021,Core,43,I10_DX32,7,NA,Char,ICD-10-CM Diagnosis 32
+NEDS,2021,Core,44,I10_DX33,7,NA,Char,ICD-10-CM Diagnosis 33
+NEDS,2021,Core,45,I10_DX34,7,NA,Char,ICD-10-CM Diagnosis 34
+NEDS,2021,Core,46,I10_DX35,7,NA,Char,ICD-10-CM Diagnosis 35
+NEDS,2021,Core,47,I10_DX36,7,NA,Char,ICD-10-CM Diagnosis 36
+NEDS,2021,Core,48,I10_DX37,7,NA,Char,ICD-10-CM Diagnosis 37
+NEDS,2021,Core,49,I10_DX38,7,NA,Char,ICD-10-CM Diagnosis 38
+NEDS,2021,Core,50,I10_DX39,7,NA,Char,ICD-10-CM Diagnosis 39
+NEDS,2021,Core,51,I10_DX40,7,NA,Char,ICD-10-CM Diagnosis 40
+NEDS,2021,Core,52,I10_INJURY,2,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NEDS,2021,Core,53,I10_INJURY_CUT,2,NA,Num,Mechanism of injury: cut or pierce
+NEDS,2021,Core,54,I10_INJURY_DROWN,2,NA,Num,Mechanism of injury: drowning or submersion
+NEDS,2021,Core,55,I10_INJURY_FALL,2,NA,Num,Mechanism of injury: fall
+NEDS,2021,Core,56,I10_INJURY_FIRE,2,NA,Num,"Mechanism of injury: fire, flame, hot object, or hot substance"
+NEDS,2021,Core,57,I10_INJURY_FIREARM,2,NA,Num,Mechanism of injury: firearm
+NEDS,2021,Core,58,I10_INJURY_MACHINER,2,NA,Num,Mechanism of injury: machinery
+NEDS,2021,Core,59,I10_INJURY_MVT,2,NA,Num,"Mechanism of injury: motor vehicle traffic, including the occupant of a car, motorcyclist, pedal cyc"
+NEDS,2021,Core,60,I10_INJURY_NATURE,2,NA,Num,"Mechanism of injury: natural or environmental, included venomous and nonvenomous bites and stings"
+NEDS,2021,Core,61,I10_INJURY_OVEREXER,2,NA,Num,Mechanism of injury: overexertion
+NEDS,2021,Core,62,I10_INJURY_POISON,2,NA,Num,"Mechanism of injury: poisoning, including drugs and nondrugs"
+NEDS,2021,Core,63,I10_INJURY_STRUCK,2,NA,Num,Mechanism of injury: struck by or against
+NEDS,2021,Core,64,I10_INJURY_SUFFOCAT,2,NA,Num,Mechanism of injury: suffocation
+NEDS,2021,Core,65,I10_INTENT_ASSAULT,2,NA,Num,Intent of injury: assault
+NEDS,2021,Core,66,I10_INTENT_SELF_HAR,2,NA,Num,Intent of injury: intentional self-harm
+NEDS,2021,Core,67,I10_INTENT_UNINTENT,2,NA,Num,Intent of injury: unintentional
+NEDS,2021,Core,68,I10_MULTINJURY,2,NA,Num,Multiple ICD-10-CM injuries reported on record
+NEDS,2021,Core,69,I10_NDX,3,NA,Num,ICD-10-CM Number of diagnoses on this record
+NEDS,2021,Core,70,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2021,Core,71,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2021,Core,72,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2021,Core,73,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2021,Core,74,PL_NCHS,3,NA,Num,Patient Location: NCHS Urban-Rural Code
+NEDS,2021,Core,75,RACE,2,NA,Num,Race (uniform)
+NEDS,2021,Core,76,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2021,Core,77,YEAR,4,NA,Num,Calendar year
+NEDS,2021,Core,78,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2022,Core,1,AGE,3,NA,Num,Age in years at admission
+NEDS,2022,Core,2,AMONTH,2,NA,Num,Admission month
+NEDS,2022,Core,3,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2022,Core,4,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2022,Core,5,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2022,Core,6,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2022,Core,7,DQTR,2,NA,Num,Discharge quarter
+NEDS,2022,Core,8,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2022,Core,9,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2022,Core,10,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2022,Core,11,HOSP_ED,5,NA,Num,HCUP ED hospital identifier
+NEDS,2022,Core,12,I10_DX1,7,NA,Char,ICD-10-CM Diagnosis 1
+NEDS,2022,Core,13,I10_DX2,7,NA,Char,ICD-10-CM Diagnosis 2
+NEDS,2022,Core,14,I10_DX3,7,NA,Char,ICD-10-CM Diagnosis 3
+NEDS,2022,Core,15,I10_DX4,7,NA,Char,ICD-10-CM Diagnosis 4
+NEDS,2022,Core,16,I10_DX5,7,NA,Char,ICD-10-CM Diagnosis 5
+NEDS,2022,Core,17,I10_DX6,7,NA,Char,ICD-10-CM Diagnosis 6
+NEDS,2022,Core,18,I10_DX7,7,NA,Char,ICD-10-CM Diagnosis 7
+NEDS,2022,Core,19,I10_DX8,7,NA,Char,ICD-10-CM Diagnosis 8
+NEDS,2022,Core,20,I10_DX9,7,NA,Char,ICD-10-CM Diagnosis 9
+NEDS,2022,Core,21,I10_DX10,7,NA,Char,ICD-10-CM Diagnosis 10
+NEDS,2022,Core,22,I10_DX11,7,NA,Char,ICD-10-CM Diagnosis 11
+NEDS,2022,Core,23,I10_DX12,7,NA,Char,ICD-10-CM Diagnosis 12
+NEDS,2022,Core,24,I10_DX13,7,NA,Char,ICD-10-CM Diagnosis 13
+NEDS,2022,Core,25,I10_DX14,7,NA,Char,ICD-10-CM Diagnosis 14
+NEDS,2022,Core,26,I10_DX15,7,NA,Char,ICD-10-CM Diagnosis 15
+NEDS,2022,Core,27,I10_DX16,7,NA,Char,ICD-10-CM Diagnosis 16
+NEDS,2022,Core,28,I10_DX17,7,NA,Char,ICD-10-CM Diagnosis 17
+NEDS,2022,Core,29,I10_DX18,7,NA,Char,ICD-10-CM Diagnosis 18
+NEDS,2022,Core,30,I10_DX19,7,NA,Char,ICD-10-CM Diagnosis 19
+NEDS,2022,Core,31,I10_DX20,7,NA,Char,ICD-10-CM Diagnosis 20
+NEDS,2022,Core,32,I10_DX21,7,NA,Char,ICD-10-CM Diagnosis 21
+NEDS,2022,Core,33,I10_DX22,7,NA,Char,ICD-10-CM Diagnosis 22
+NEDS,2022,Core,34,I10_DX23,7,NA,Char,ICD-10-CM Diagnosis 23
+NEDS,2022,Core,35,I10_DX24,7,NA,Char,ICD-10-CM Diagnosis 24
+NEDS,2022,Core,36,I10_DX25,7,NA,Char,ICD-10-CM Diagnosis 25
+NEDS,2022,Core,37,I10_DX26,7,NA,Char,ICD-10-CM Diagnosis 26
+NEDS,2022,Core,38,I10_DX27,7,NA,Char,ICD-10-CM Diagnosis 27
+NEDS,2022,Core,39,I10_DX28,7,NA,Char,ICD-10-CM Diagnosis 28
+NEDS,2022,Core,40,I10_DX29,7,NA,Char,ICD-10-CM Diagnosis 29
+NEDS,2022,Core,41,I10_DX30,7,NA,Char,ICD-10-CM Diagnosis 30
+NEDS,2022,Core,42,I10_DX31,7,NA,Char,ICD-10-CM Diagnosis 31
+NEDS,2022,Core,43,I10_DX32,7,NA,Char,ICD-10-CM Diagnosis 32
+NEDS,2022,Core,44,I10_DX33,7,NA,Char,ICD-10-CM Diagnosis 33
+NEDS,2022,Core,45,I10_DX34,7,NA,Char,ICD-10-CM Diagnosis 34
+NEDS,2022,Core,46,I10_DX35,7,NA,Char,ICD-10-CM Diagnosis 35
+NEDS,2022,Core,47,I10_DX36,7,NA,Char,ICD-10-CM Diagnosis 36
+NEDS,2022,Core,48,I10_DX37,7,NA,Char,ICD-10-CM Diagnosis 37
+NEDS,2022,Core,49,I10_DX38,7,NA,Char,ICD-10-CM Diagnosis 38
+NEDS,2022,Core,50,I10_DX39,7,NA,Char,ICD-10-CM Diagnosis 39
+NEDS,2022,Core,51,I10_DX40,7,NA,Char,ICD-10-CM Diagnosis 40
+NEDS,2022,Core,52,I10_INJURY,2,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NEDS,2022,Core,53,I10_INJURY_CUT,2,NA,Num,Mechanism of injury: cut or pierce
+NEDS,2022,Core,54,I10_INJURY_DROWN,2,NA,Num,Mechanism of injury: drowning or submersion
+NEDS,2022,Core,55,I10_INJURY_FALL,2,NA,Num,Mechanism of injury: fall
+NEDS,2022,Core,56,I10_INJURY_FIRE,2,NA,Num,"Mechanism of injury: fire, flame, hot object, or hot substance"
+NEDS,2022,Core,57,I10_INJURY_FIREARM,2,NA,Num,Mechanism of injury: firearm
+NEDS,2022,Core,58,I10_INJURY_MACHINER,2,NA,Num,Mechanism of injury: machinery
+NEDS,2022,Core,59,I10_INJURY_MVT,2,NA,Num,"Mechanism of injury: motor vehicle traffic, including the occupant of a car, motorcyclist, pedal cyc"
+NEDS,2022,Core,60,I10_INJURY_NATURE,2,NA,Num,"Mechanism of injury: natural or environmental, included venomous and nonvenomous bites and stings"
+NEDS,2022,Core,61,I10_INJURY_OVEREXER,2,NA,Num,Mechanism of injury: overexertion
+NEDS,2022,Core,62,I10_INJURY_POISON,2,NA,Num,"Mechanism of injury: poisoning, including drugs and nondrugs"
+NEDS,2022,Core,63,I10_INJURY_STRUCK,2,NA,Num,Mechanism of injury: struck by or against
+NEDS,2022,Core,64,I10_INJURY_SUFFOCAT,2,NA,Num,Mechanism of injury: suffocation
+NEDS,2022,Core,65,I10_INTENT_ASSAULT,2,NA,Num,Intent of injury: assault
+NEDS,2022,Core,66,I10_INTENT_SELF_HAR,2,NA,Num,Intent of injury: intentional self-harm
+NEDS,2022,Core,67,I10_INTENT_UNINTENT,2,NA,Num,Intent of injury: unintentional
+NEDS,2022,Core,68,I10_MULTINJURY,2,NA,Num,Multiple ICD-10-CM injuries reported on record
+NEDS,2022,Core,69,I10_NDX,3,NA,Num,ICD-10-CM Number of diagnoses on this record
+NEDS,2022,Core,70,KEY_ED,16,NA,Num,HCUP NEDS record identifier
+NEDS,2022,Core,71,NEDS_STRATUM,5,NA,Num,Stratum used to sample hospital
+NEDS,2022,Core,72,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2022,Core,73,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2022,Core,74,PL_NCHS,3,NA,Num,Patient Location: NCHS Urban-Rural Code
+NEDS,2022,Core,75,RACE,2,NA,Num,Race (uniform)
+NEDS,2022,Core,76,TOTCHG_ED,12,2,Num,Total charge for ED services
+NEDS,2022,Core,77,YEAR,4,NA,Num,Calendar year
+NEDS,2022,Core,78,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2023,CORE,1,HOSP_ED,5,NA,Num,NEDS Hospital Number
+NEDS,2023,CORE,2,KEY_ED,16,NA,Num,NEDS Record Number
+NEDS,2023,CORE,3,NEDS_STRATUM,5,NA,Num,NEDS Stratum Number
+NEDS,2023,CORE,4,AGE,3,NA,Num,Age in years at admission
+NEDS,2023,CORE,5,AMONTH,2,NA,Num,Admission month
+NEDS,2023,CORE,6,AWEEKEND,2,NA,Num,Admission day is a weekend
+NEDS,2023,CORE,7,DIED_VISIT,2,NA,Num,"Died in the ED (1), Died in the hospital (2), did not die (0)"
+NEDS,2023,CORE,8,DISCWT,11,7,Num,Weight to ED Visits in AHA universe
+NEDS,2023,CORE,9,DISP_ED,2,NA,Num,Disposition of patient (uniform) from ED
+NEDS,2023,CORE,10,DQTR,2,NA,Num,Discharge quarter
+NEDS,2023,CORE,11,EDEVENT,2,NA,Num,Type of ED Event
+NEDS,2023,CORE,12,FEMALE,2,NA,Num,Indicator of sex
+NEDS,2023,CORE,13,HCUPFILE,4,NA,Char,Source of HCUP Record (SID or SEDD)
+NEDS,2023,CORE,14,I10_DX1,7,NA,Char,ICD-10-CM Diagnosis 1
+NEDS,2023,CORE,15,I10_DX2,7,NA,Char,ICD-10-CM Diagnosis 2
+NEDS,2023,CORE,16,I10_DX3,7,NA,Char,ICD-10-CM Diagnosis 3
+NEDS,2023,CORE,17,I10_DX4,7,NA,Char,ICD-10-CM Diagnosis 4
+NEDS,2023,CORE,18,I10_DX5,7,NA,Char,ICD-10-CM Diagnosis 5
+NEDS,2023,CORE,19,I10_DX6,7,NA,Char,ICD-10-CM Diagnosis 6
+NEDS,2023,CORE,20,I10_DX7,7,NA,Char,ICD-10-CM Diagnosis 7
+NEDS,2023,CORE,21,I10_DX8,7,NA,Char,ICD-10-CM Diagnosis 8
+NEDS,2023,CORE,22,I10_DX9,7,NA,Char,ICD-10-CM Diagnosis 9
+NEDS,2023,CORE,23,I10_DX10,7,NA,Char,ICD-10-CM Diagnosis 10
+NEDS,2023,CORE,24,I10_DX11,7,NA,Char,ICD-10-CM Diagnosis 11
+NEDS,2023,CORE,25,I10_DX12,7,NA,Char,ICD-10-CM Diagnosis 12
+NEDS,2023,CORE,26,I10_DX13,7,NA,Char,ICD-10-CM Diagnosis 13
+NEDS,2023,CORE,27,I10_DX14,7,NA,Char,ICD-10-CM Diagnosis 14
+NEDS,2023,CORE,28,I10_DX15,7,NA,Char,ICD-10-CM Diagnosis 15
+NEDS,2023,CORE,29,I10_DX16,7,NA,Char,ICD-10-CM Diagnosis 16
+NEDS,2023,CORE,30,I10_DX17,7,NA,Char,ICD-10-CM Diagnosis 17
+NEDS,2023,CORE,31,I10_DX18,7,NA,Char,ICD-10-CM Diagnosis 18
+NEDS,2023,CORE,32,I10_DX19,7,NA,Char,ICD-10-CM Diagnosis 19
+NEDS,2023,CORE,33,I10_DX20,7,NA,Char,ICD-10-CM Diagnosis 20
+NEDS,2023,CORE,34,I10_DX21,7,NA,Char,ICD-10-CM Diagnosis 21
+NEDS,2023,CORE,35,I10_DX22,7,NA,Char,ICD-10-CM Diagnosis 22
+NEDS,2023,CORE,36,I10_DX23,7,NA,Char,ICD-10-CM Diagnosis 23
+NEDS,2023,CORE,37,I10_DX24,7,NA,Char,ICD-10-CM Diagnosis 24
+NEDS,2023,CORE,38,I10_DX25,7,NA,Char,ICD-10-CM Diagnosis 25
+NEDS,2023,CORE,39,I10_DX26,7,NA,Char,ICD-10-CM Diagnosis 26
+NEDS,2023,CORE,40,I10_DX27,7,NA,Char,ICD-10-CM Diagnosis 27
+NEDS,2023,CORE,41,I10_DX28,7,NA,Char,ICD-10-CM Diagnosis 28
+NEDS,2023,CORE,42,I10_DX29,7,NA,Char,ICD-10-CM Diagnosis 29
+NEDS,2023,CORE,43,I10_DX30,7,NA,Char,ICD-10-CM Diagnosis 30
+NEDS,2023,CORE,44,I10_DX31,7,NA,Char,ICD-10-CM Diagnosis 31
+NEDS,2023,CORE,45,I10_DX32,7,NA,Char,ICD-10-CM Diagnosis 32
+NEDS,2023,CORE,46,I10_DX33,7,NA,Char,ICD-10-CM Diagnosis 33
+NEDS,2023,CORE,47,I10_DX34,7,NA,Char,ICD-10-CM Diagnosis 34
+NEDS,2023,CORE,48,I10_DX35,7,NA,Char,ICD-10-CM Diagnosis 35
+NEDS,2023,CORE,49,I10_DX36,7,NA,Char,ICD-10-CM Diagnosis 36
+NEDS,2023,CORE,50,I10_DX37,7,NA,Char,ICD-10-CM Diagnosis 37
+NEDS,2023,CORE,51,I10_DX38,7,NA,Char,ICD-10-CM Diagnosis 38
+NEDS,2023,CORE,52,I10_DX39,7,NA,Char,ICD-10-CM Diagnosis 39
+NEDS,2023,CORE,53,I10_DX40,7,NA,Char,ICD-10-CM Diagnosis 40
+NEDS,2023,CORE,54,I10_INJURY,2,NA,Num,Injury ICD-10-CM diagnosis reported on record (1: First-listed injury; 2: Other than first-listed in
+NEDS,2023,CORE,55,I10_INJURY_CUT,2,NA,Num,Mechanism of injury: cut or pierce
+NEDS,2023,CORE,56,I10_INJURY_DROWN,2,NA,Num,Mechanism of injury: drowning or submersion
+NEDS,2023,CORE,57,I10_INJURY_FALL,2,NA,Num,Mechanism of injury: fall
+NEDS,2023,CORE,58,I10_INJURY_FIRE,2,NA,Num,"Mechanism of injury: fire, flame, hot object, or hot substance"
+NEDS,2023,CORE,59,I10_INJURY_FIREARM,2,NA,Num,Mechanism of injury: firearm
+NEDS,2023,CORE,60,I10_INJURY_MACHINER,2,NA,Num,Mechanism of injury: machinery
+NEDS,2023,CORE,61,I10_INJURY_MVT,2,NA,Num,"Mechanism of injury: motor vehicle traffic, including the occupant of a car, motorcyclist, pedal cyc"
+NEDS,2023,CORE,62,I10_INJURY_NATURE,2,NA,Num,"Mechanism of injury: natural or environmental, included venomous and nonvenomous bites and stings"
+NEDS,2023,CORE,63,I10_INJURY_OVEREXER,2,NA,Num,Mechanism of injury: overexertion
+NEDS,2023,CORE,64,I10_INJURY_POISON,2,NA,Num,"Mechanism of injury: poisoning, including drugs and nondrugs"
+NEDS,2023,CORE,65,I10_INJURY_STRUCK,2,NA,Num,Mechanism of injury: struck by or against
+NEDS,2023,CORE,66,I10_INJURY_SUFFOCAT,2,NA,Num,Mechanism of injury: suffocation
+NEDS,2023,CORE,67,I10_INTENT_ASSAULT,2,NA,Num,Intent of injury: assault
+NEDS,2023,CORE,68,I10_INTENT_SELF_HAR,2,NA,Num,Intent of injury: intentional self-harm
+NEDS,2023,CORE,69,I10_INTENT_UNINTENT,2,NA,Num,Intent of injury: unintentional
+NEDS,2023,CORE,70,I10_MULTINJURY,2,NA,Num,Multiple ICD-10-CM injuries reported on record
+NEDS,2023,CORE,71,I10_NDX,3,NA,Num,ICD-10-CM Number of diagnoses on this record
+NEDS,2023,CORE,72,PAY1,2,NA,Num,Primary expected payer (uniform)
+NEDS,2023,CORE,73,PAY2,2,NA,Num,Secondary expected payer (uniform)
+NEDS,2023,CORE,74,YEAR,4,NA,Num,Calendar year
+NEDS,2023,CORE,75,ZIPINC_QRTL,2,NA,Num,Median household income national quartile for patient ZIP Code
+NEDS,2023,CORE,76,PL_NCHS2,3,NA,Num,Patient Location: NCHS Urban-Rural Code (collapsed)
+NEDS,2023,CORE,77,TOTCHG_ED_2023,12,2,Num,"Total charges for treat-and-release ED visits, adjusted for national estimates"

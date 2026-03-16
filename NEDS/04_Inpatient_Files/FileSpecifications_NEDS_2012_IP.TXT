@@ -1,0 +1,56 @@
+Data Set Name: NEDS_2012_IP                    
+Number of Observations: 4473479
+Total Number of Data Elements: 38
+
+
+ Columns    Description
+========    ===========
+ 1 -   4    Database name
+ 6 -   9    Discharge year of data
+11 -  19    File name
+21 -  23    Data element number
+25 -  43    Data element name
+      45    Length of data element
+      48    Non-zero number of digits after decimal point for numeric data element
+50 -  53    Data element type (Num=numeric; Char=character)
+55 - 154    Data element label
+
+
+NEDS 2012 IP          1 HOSP_ED              5   Num  HCUP ED hospital identifier
+NEDS 2012 IP          2 KEY_ED              16   Num  HCUP NEDS record identifier
+NEDS 2012 IP          3 DISP_IP              2   Num  Disposition of patient (uniform) from IP
+NEDS 2012 IP          4 DRG                  3   Num  DRG in effect on discharge date
+NEDS 2012 IP          5 DRGVER               2   Num  DRG grouper version used on discharge date
+NEDS 2012 IP          6 DRG_NOPOA            3   Num  DRG in use on discharge date, calculated without POA
+NEDS 2012 IP          7 LOS_IP               5   Num  Length of stay (cleaned) from IP
+NEDS 2012 IP          8 MDC                  2   Num  MDC in effect on discharge date
+NEDS 2012 IP          9 MDC_NOPOA            2   Num  MDC in use on discharge date, calculated without POA
+NEDS 2012 IP         10 NPR_IP               3   Num  Number of procedures from inpatient discharge record
+NEDS 2012 IP         11 PCLASS_IP1           3   Num  Principal procedure class for inpatient procedure
+NEDS 2012 IP         12 PCLASS_IP2           3   Num  Procedure class 2 for inpatient procedure
+NEDS 2012 IP         13 PCLASS_IP3           3   Num  Procedure class 3 for inpatient procedure
+NEDS 2012 IP         14 PCLASS_IP4           3   Num  Procedure class 4 for inpatient procedure
+NEDS 2012 IP         15 PCLASS_IP5           3   Num  Procedure class 5 for inpatient procedure
+NEDS 2012 IP         16 PCLASS_IP6           3   Num  Procedure class 6 for inpatient procedure
+NEDS 2012 IP         17 PCLASS_IP7           3   Num  Procedure class 7 for inpatient procedure
+NEDS 2012 IP         18 PCLASS_IP8           3   Num  Procedure class 8 for inpatient procedure
+NEDS 2012 IP         19 PCLASS_IP9           3   Num  Procedure class 9 for inpatient procedure
+NEDS 2012 IP         20 PR_IP1               4   Char Principal procedure from inpatient discharge record
+NEDS 2012 IP         21 PR_IP2               4   Char Procedure 2 from inpatient discharge record
+NEDS 2012 IP         22 PR_IP3               4   Char Procedure 3 from inpatient discharge record
+NEDS 2012 IP         23 PR_IP4               4   Char Procedure 4 from inpatient discharge record
+NEDS 2012 IP         24 PR_IP5               4   Char Procedure 5 from inpatient discharge record
+NEDS 2012 IP         25 PR_IP6               4   Char Procedure 6 from inpatient discharge record
+NEDS 2012 IP         26 PR_IP7               4   Char Procedure 7 from inpatient discharge record
+NEDS 2012 IP         27 PR_IP8               4   Char Procedure 8 from inpatient discharge record
+NEDS 2012 IP         28 PR_IP9               4   Char Procedure 9 from inpatient discharge record
+NEDS 2012 IP         29 PRCCS_IP1            3   Num  CCS: principal procedure from inpatient discharge record
+NEDS 2012 IP         30 PRCCS_IP2            3   Num  CCS: procedure 2 from inpatient discharge record
+NEDS 2012 IP         31 PRCCS_IP3            3   Num  CCS: procedure 3 from inpatient discharge record
+NEDS 2012 IP         32 PRCCS_IP4            3   Num  CCS: procedure 4 from inpatient discharge record
+NEDS 2012 IP         33 PRCCS_IP5            3   Num  CCS: procedure 5 from inpatient discharge record
+NEDS 2012 IP         34 PRCCS_IP6            3   Num  CCS: procedure 6 from inpatient discharge record
+NEDS 2012 IP         35 PRCCS_IP7            3   Num  CCS: procedure 7 from inpatient discharge record
+NEDS 2012 IP         36 PRCCS_IP8            3   Num  CCS: procedure 8 from inpatient discharge record
+NEDS 2012 IP         37 PRCCS_IP9            3   Num  CCS: procedure 9 from inpatient discharge record
+NEDS 2012 IP         38 TOTCHG_IP           12.2 Num  Total charge for ED and inpatient services

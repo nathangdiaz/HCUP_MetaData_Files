@@ -1,0 +1,32 @@
+Data Set Name: NEDS_2023_HOSPITAL              
+Number of Observations: 963
+Total Number of Data Elements: 14
+
+
+ Columns    Description
+========    ===========
+ 1 -   4    Database name
+ 6 -   9    Discharge year of data
+11 -  21    File name
+23 -  25    Data element number
+27 -  45    Data element name
+      47    Length of data element
+      50    Non-zero number of digits after decimal point for numeric data element
+52 -  55    Data element type (Num=numeric; Char=character)
+57 - 156    Data element label
+
+
+NEDS 2023 HOSPITAL      1 HOSP_ED              5   Num  NEDS Hospital Number
+NEDS 2023 HOSPITAL      2 NEDS_STRATUM         5   Num  NEDS Hospital Stratum Number
+NEDS 2023 HOSPITAL      3 DISCWT              11.7 Num  Weight to ED Visits in AHA universe
+NEDS 2023 HOSPITAL      4 HOSPWT              11.7 Num  Weight to hospitals in AHA universe
+NEDS 2023 HOSPITAL      5 HOSP_CONTROL         2   Num  Control/ownership of hospital (original)
+NEDS 2023 HOSPITAL      6 HOSP_TRAUMA          2   Num  Trauma level designation (original)
+NEDS 2023 HOSPITAL      7 HOSP_URCAT4          2   Num  Hospital urban-rural designation (original)
+NEDS 2023 HOSPITAL      8 HOSP_UR_TEACH        2   Num  Teaching status and urban/rural designation of hospital (original)
+NEDS 2023 HOSPITAL      9 N_DISC_U             8   Num  Number of AHA universe ED visits in NEDS_STRATUM
+NEDS 2023 HOSPITAL     10 N_HOSP_U             4   Num  Number of AHA universe hospitals in NEDS_STRATUM
+NEDS 2023 HOSPITAL     11 S_DISC_U             8   Num  Number of sample discharges in NEDS_STRATUM
+NEDS 2023 HOSPITAL     12 S_HOSP_U             4   Num  Number of sample hospitals in NEDS_STRATUM
+NEDS 2023 HOSPITAL     13 TOTAL_EDVisits       8   Num  Total number of ED visits from this hospital in the NEDS
+NEDS 2023 HOSPITAL     14 YEAR                 4   Num  Calendar Year
